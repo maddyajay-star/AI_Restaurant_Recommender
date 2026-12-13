@@ -5,7 +5,7 @@ Four searches that show the product: a normal ranking, a search that has to be w
 ## Before you start
 
 1. `python scripts/check_setup.py` prints `Ready` (it checks the key, the settings, the packages and the data).
-2. `streamlit run app/streamlit_app.py` and open <http://localhost:8501>.
+2. `streamlit run app/streamlit_app.py --server.address localhost` and open <http://localhost:8501>.
 3. Know the limits of the free Groq tier: **about one uncached AI search a minute** and about 35 a day. Leave a minute between steps 1, 2 and 3, or talk through the results while you wait. A search you repeat is answered from the cache and costs nothing.
 4. Nothing here needs a key to *work*. Without one, every step shows the rule-based ranking, which is also what step 4 shows. See "If the AI is not available" below.
 

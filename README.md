@@ -60,6 +60,8 @@ Needs Python 3.11 or later and Git (a ZIP download of the code works too). A new
 
    It opens at <http://localhost:8501>. On a fresh clone, before step 4, the page says the data has not been built and which command to run.
 
+   By default Streamlit listens on every network interface, so other machines on your network can reach the app (and use your Groq quota). To keep it to your own computer, add `--server.address localhost`.
+
 `pip install -e ".[dev]"` also works and installs the newest versions the ranges in `pyproject.toml` allow, which may be newer than the tested ones.
 
 ### Credentials
