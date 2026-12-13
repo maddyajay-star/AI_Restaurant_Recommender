@@ -652,6 +652,648 @@
     }
    ],
    "finished_at": "2026-12-13T12:37:32+00:00"
+  },
+  "S03": {
+   "scenario": "S03",
+   "title": "Jayanagar cafe to work on a laptop",
+   "category": "free_text",
+   "status": "ok",
+   "source": "ai",
+   "fallback_reason": null,
+   "candidates": 25,
+   "wanted": 5,
+   "relaxations": [],
+   "summary": "Among Jayanagar cafes, The Blue Wagon leads with the highest rating (4.6) while staying affordable. Alchemy follows thanks to many votes and consistent 4.2 rating. Rooftop Cafe offers strong reliability with the most votes despite a slightly lower rating. Tummy Fuel and Cafe Ajfan round out the list, both delivering solid 4.2 scores within the medium budget.",
+   "picks": [
+    {
+     "rank": 1,
+     "id": "r_a4c55b6409",
+     "name": "The Blue Wagon - Kitchen",
+     "locality": "Jayanagar",
+     "cuisines": [
+      "Cafe",
+      "Beverages"
+     ],
+     "rating": 4.6,
+     "votes": 256,
+     "cost": 400,
+     "band": "medium",
+     "explanation": "Located in Jayanagar, this cafe offers a medium budget option at ₹400 for two and boasts a strong 4.6 rating from 256 votes, indicating reliable quality. Its cafe style and menu variety suit a casual work session.",
+     "matched": [
+      "Jayanagar",
+      "medium budget",
+      "Cafe",
+      "high rating"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 2,
+     "id": "r_cfcc5a01da",
+     "name": "Alchemy Coffee Roasters",
+     "locality": "Jayanagar",
+     "cuisines": [
+      "Cafe"
+     ],
+     "rating": 4.2,
+     "votes": 737,
+     "cost": 500,
+     "band": "medium",
+     "explanation": "In Jayanagar, this cafe fits the medium budget with a ₹500 cost for two and holds a solid 4.2 rating backed by 737 votes, providing dependable service. The cafe setting and menu make it suitable for a few hours of laptop work.",
+     "matched": [
+      "Jayanagar",
+      "medium budget",
+      "Cafe",
+      "good rating"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 3,
+     "id": "r_987befe43e",
+     "name": "Rooftop Cafe",
+     "locality": "Jayanagar",
+     "cuisines": [
+      "Cafe",
+      "Fast Food",
+      "Beverages"
+     ],
+     "rating": 4.1,
+     "votes": 825,
+     "cost": 400,
+     "band": "medium",
+     "explanation": "Situated in Jayanagar, this cafe is priced at ₹400 for two, comfortably within the medium budget, and carries a 4.1 rating supported by 825 votes, offering trustworthy quality. Its cafe ambience is appropriate for settling in with a laptop.",
+     "matched": [
+      "Jayanagar",
+      "medium budget",
+      "Cafe",
+      "reliable rating"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 4,
+     "id": "r_cba5223251",
+     "name": "Tummy Fuel",
+     "locality": "Jayanagar",
+     "cuisines": [
+      "Cafe",
+      "Beverages",
+      "Fast Food"
+     ],
+     "rating": 4.2,
+     "votes": 450,
+     "cost": 400,
+     "band": "medium",
+     "explanation": "Located in Jayanagar, this cafe provides a ₹400 cost for two, fitting the medium budget, and maintains a 4.2 rating from 450 votes, indicating consistent quality. The casual cafe environment can accommodate a work session.",
+     "matched": [
+      "Jayanagar",
+      "medium budget",
+      "Cafe",
+      "good rating"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 5,
+     "id": "r_42c0ff3af4",
+     "name": "Cafe Ajfan",
+     "locality": "Jayanagar",
+     "cuisines": [
+      "Cafe",
+      "Continental",
+      "Beverages"
+     ],
+     "rating": 4.2,
+     "votes": 268,
+     "cost": 700,
+     "band": "medium",
+     "explanation": "Based in Jayanagar, this cafe meets the medium budget limit at ₹700 for two and offers a 4.2 rating with 268 votes, showing solid reliability. Its cafe and continental mix gives a comfortable spot for laptop use.",
+     "matched": [
+      "Jayanagar",
+      "medium budget",
+      "Cafe",
+      "solid rating"
+     ],
+     "caveats": []
+    }
+   ],
+   "raw_answer": {
+    "summary": "Among Jayanagar cafes, The Blue Wagon leads with the highest rating (4.6) while staying affordable. Alchemy follows thanks to many votes and consistent 4.2 rating. Rooftop Cafe offers strong reliability with the most votes despite a slightly lower rating. Tummy Fuel and Cafe Ajfan round out the list, both delivering solid 4.2 scores within the medium budget.",
+    "picks": [
+     {
+      "restaurant_id": "r_a4c55b6409",
+      "rank": 1,
+      "explanation": "Located in Jayanagar, this cafe offers a medium budget option at ₹400 for two and boasts a strong 4.6 rating from 256 votes, indicating reliable quality. Its cafe style and menu variety suit a casual work session.",
+      "matched_preferences": [
+       "Jayanagar",
+       "medium budget",
+       "Cafe",
+       "high rating"
+      ]
+     },
+     {
+      "restaurant_id": "r_cfcc5a01da",
+      "rank": 2,
+      "explanation": "In Jayanagar, this cafe fits the medium budget with a ₹500 cost for two and holds a solid 4.2 rating backed by 737 votes, providing dependable service. The cafe setting and menu make it suitable for a few hours of laptop work.",
+      "matched_preferences": [
+       "Jayanagar",
+       "medium budget",
+       "Cafe",
+       "good rating"
+      ]
+     },
+     {
+      "restaurant_id": "r_987befe43e",
+      "rank": 3,
+      "explanation": "Situated in Jayanagar, this cafe is priced at ₹400 for two, comfortably within the medium budget, and carries a 4.1 rating supported by 825 votes, offering trustworthy quality. Its cafe ambience is appropriate for settling in with a laptop.",
+      "matched_preferences": [
+       "Jayanagar",
+       "medium budget",
+       "Cafe",
+       "reliable rating"
+      ]
+     },
+     {
+      "restaurant_id": "r_cba5223251",
+      "rank": 4,
+      "explanation": "Located in Jayanagar, this cafe provides a ₹400 cost for two, fitting the medium budget, and maintains a 4.2 rating from 450 votes, indicating consistent quality. The casual cafe environment can accommodate a work session.",
+      "matched_preferences": [
+       "Jayanagar",
+       "medium budget",
+       "Cafe",
+       "good rating"
+      ]
+     },
+     {
+      "restaurant_id": "r_42c0ff3af4",
+      "rank": 5,
+      "explanation": "Based in Jayanagar, this cafe meets the medium budget limit at ₹700 for two and offers a 4.2 rating with 268 votes, showing solid reliability. Its cafe and continental mix gives a comfortable spot for laptop use.",
+      "matched_preferences": [
+       "Jayanagar",
+       "medium budget",
+       "Cafe",
+       "solid rating"
+      ]
+     }
+    ]
+   },
+   "response": {
+    "status": "ok",
+    "message": null,
+    "suggestions": [],
+    "picks": [
+     {
+      "rank": 1,
+      "restaurant": {
+       "id": "r_a4c55b6409",
+       "name": "The Blue Wagon - Kitchen",
+       "address": "615/1, Ground Floor, Janardhan Mansion, 10th C Main, 32nd D Cross, 4th Block, Jayanagar, Bangalore",
+       "location": "Jayanagar",
+       "areas": [
+        "Banashankari",
+        "Basavanagudi",
+        "BTM",
+        "Jayanagar",
+        "JP Nagar",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Cafes",
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Cafe",
+        "Beverages"
+       ],
+       "cost_for_two": 400,
+       "budget_band": "medium",
+       "rating": 4.6,
+       "votes": 256,
+       "is_new": false,
+       "rest_type": [
+        "Cafe"
+       ],
+       "dish_liked": [
+        "Pizza",
+        "Cup Cake",
+        "Nachos",
+        "Burgers",
+        "Garlic Maggi",
+        "Cheese Maggi",
+        "Sandwich"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "delivers"
+       ],
+       "review_snippets": []
+      },
+      "explanation": "Located in Jayanagar, this cafe offers a medium budget option at ₹400 for two and boasts a strong 4.6 rating from 256 votes, indicating reliable quality. Its cafe style and menu variety suit a casual work session.",
+      "matched_preferences": [
+       "Jayanagar",
+       "medium budget",
+       "Cafe",
+       "high rating"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 2,
+      "restaurant": {
+       "id": "r_cfcc5a01da",
+       "name": "Alchemy Coffee Roasters",
+       "address": "51 Ground Floor, 5th Main Road, 36th Cross Road, 5th Block, Jayanagar, Bangalore",
+       "location": "Jayanagar",
+       "areas": [
+        "Basavanagudi",
+        "Jayanagar",
+        "JP Nagar"
+       ],
+       "listing_types": [
+        "Cafes",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Cafe"
+       ],
+       "cost_for_two": 500,
+       "budget_band": "medium",
+       "rating": 4.2,
+       "votes": 737,
+       "is_new": false,
+       "rest_type": [
+        "Cafe"
+       ],
+       "dish_liked": [
+        "Coffee",
+        "Sandwich",
+        "Fries",
+        "Pancakes",
+        "Pizza",
+        "Pasta",
+        "Hot Chocolate"
+       ],
+       "online_order": false,
+       "book_table": false,
+       "tags": [],
+       "review_snippets": []
+      },
+      "explanation": "In Jayanagar, this cafe fits the medium budget with a ₹500 cost for two and holds a solid 4.2 rating backed by 737 votes, providing dependable service. The cafe setting and menu make it suitable for a few hours of laptop work.",
+      "matched_preferences": [
+       "Jayanagar",
+       "medium budget",
+       "Cafe",
+       "good rating"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 3,
+      "restaurant": {
+       "id": "r_987befe43e",
+       "name": "Rooftop Cafe",
+       "address": "16/33, 11th Main, 4th Block, Geetha Colony, Jayanagar, Bangalore",
+       "location": "Jayanagar",
+       "areas": [
+        "Basavanagudi",
+        "BTM",
+        "Jayanagar",
+        "JP Nagar",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Cafes",
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Cafe",
+        "Fast Food",
+        "Beverages"
+       ],
+       "cost_for_two": 400,
+       "budget_band": "medium",
+       "rating": 4.1,
+       "votes": 825,
+       "is_new": false,
+       "rest_type": [
+        "Cafe"
+       ],
+       "dish_liked": [
+        "Pizza",
+        "Nachos",
+        "Rolls",
+        "Veggie Roll",
+        "Sandwiches",
+        "Red Velvet Shake",
+        "Burgers"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "delivers"
+       ],
+       "review_snippets": []
+      },
+      "explanation": "Situated in Jayanagar, this cafe is priced at ₹400 for two, comfortably within the medium budget, and carries a 4.1 rating supported by 825 votes, offering trustworthy quality. Its cafe ambience is appropriate for settling in with a laptop.",
+      "matched_preferences": [
+       "Jayanagar",
+       "medium budget",
+       "Cafe",
+       "reliable rating"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 4,
+      "restaurant": {
+       "id": "r_cba5223251",
+       "name": "Tummy Fuel",
+       "address": "1478/1, 18th Main, 40th Cross, 4th T Block, Jayanagar, Bangalore",
+       "location": "Jayanagar",
+       "areas": [
+        "Basavanagudi",
+        "BTM",
+        "Jayanagar",
+        "JP Nagar",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Cafes",
+        "Delivery",
+        "Desserts",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Cafe",
+        "Beverages",
+        "Fast Food"
+       ],
+       "cost_for_two": 400,
+       "budget_band": "medium",
+       "rating": 4.2,
+       "votes": 450,
+       "is_new": false,
+       "rest_type": [
+        "Cafe"
+       ],
+       "dish_liked": [
+        "Sandwiches",
+        "Salads",
+        "Panipuri",
+        "Gol Gappe",
+        "Pizza Sandwich",
+        "Cheesy Pizza",
+        "Pancakes"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "delivers"
+       ],
+       "review_snippets": []
+      },
+      "explanation": "Located in Jayanagar, this cafe provides a ₹400 cost for two, fitting the medium budget, and maintains a 4.2 rating from 450 votes, indicating consistent quality. The casual cafe environment can accommodate a work session.",
+      "matched_preferences": [
+       "Jayanagar",
+       "medium budget",
+       "Cafe",
+       "good rating"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 5,
+      "restaurant": {
+       "id": "r_42c0ff3af4",
+       "name": "Cafe Ajfan",
+       "address": "Shop 66/1, 4th Block, Near Maiys Hotel, 33rd Cross Road, Jayanagar, Bangalore",
+       "location": "Jayanagar",
+       "areas": [
+        "Banashankari",
+        "Basavanagudi",
+        "Jayanagar",
+        "JP Nagar"
+       ],
+       "listing_types": [
+        "Cafes",
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Cafe",
+        "Continental",
+        "Beverages"
+       ],
+       "cost_for_two": 700,
+       "budget_band": "medium",
+       "rating": 4.2,
+       "votes": 268,
+       "is_new": false,
+       "rest_type": [
+        "Cafe"
+       ],
+       "dish_liked": [
+        "Sandwiches",
+        "Pasta",
+        "Cobb Salad",
+        "Pizza",
+        "Burgers",
+        "Calzone",
+        "Fries"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "delivers"
+       ],
+       "review_snippets": []
+      },
+      "explanation": "Based in Jayanagar, this cafe meets the medium budget limit at ₹700 for two and offers a 4.2 rating with 268 votes, showing solid reliability. Its cafe and continental mix gives a comfortable spot for laptop use.",
+      "matched_preferences": [
+       "Jayanagar",
+       "medium budget",
+       "Cafe",
+       "solid rating"
+      ],
+      "caveats": []
+     }
+    ],
+    "summary": "Among Jayanagar cafes, The Blue Wagon leads with the highest rating (4.6) while staying affordable. Alchemy follows thanks to many votes and consistent 4.2 rating. Rooftop Cafe offers strong reliability with the most votes despite a slightly lower rating. Tummy Fuel and Cafe Ajfan round out the list, both delivering solid 4.2 scores within the medium budget.",
+    "relaxations": [],
+    "source": "ai",
+    "fallback_reason": null,
+    "candidates_considered": 25,
+    "usage": {
+     "model": "openai/gpt-oss-120b",
+     "calls": 1,
+     "prompt_tokens": 3676,
+     "completion_tokens": 2347,
+     "reasoning_tokens": 1818,
+     "latency_seconds": 5.664
+    },
+    "from_cache": false
+   },
+   "usage": {
+    "model": "openai/gpt-oss-120b",
+    "calls": 1,
+    "prompt_tokens": 3676,
+    "completion_tokens": 2347,
+    "reasoning_tokens": 1818,
+    "latency_seconds": 5.664
+   },
+   "cost_usd": 0.00287945,
+   "attempts": 1,
+   "waited_seconds": 0.0,
+   "checks": [
+    {
+     "id": "status",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ok, expected ok",
+     "items": []
+    },
+    {
+     "id": "ai_answered",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "source=ai reason=None",
+     "items": []
+    },
+    {
+     "id": "one_call",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "1 LLM calls (a second call means the first answer was unusable)",
+     "items": []
+    },
+    {
+     "id": "picks_count",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5 picks; expected 5; candidates allow 5",
+     "items": []
+    },
+    {
+     "id": "picks_distinct",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ids are unique and ranks run 1..n",
+     "items": []
+    },
+    {
+     "id": "picks_are_candidates",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5/5 are candidates",
+     "items": []
+    },
+    {
+     "id": "facts_from_data",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "every card fact equals the dataset record",
+     "items": []
+    },
+    {
+     "id": "constraints_or_relaxed",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5 picks checked against the limits and the reported relaxations",
+     "items": []
+    },
+    {
+     "id": "caveat_on_relaxed_picks",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "a pick that misses a limit carries a caveat",
+     "items": []
+    },
+    {
+     "id": "no_ids_in_text",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "no restaurant id in any text",
+     "items": []
+    },
+    {
+     "id": "numbers_match",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "ratings, prices and votes in the text match the data",
+     "items": []
+    },
+    {
+     "id": "unsupported_claims",
+     "severity": "zero",
+     "applicable": true,
+     "passed": false,
+     "detail": "no claim the record cannot support",
+     "items": [
+      "#2 Alchemy Coffee Roasters: 'laptop' in: The cafe setting and menu make it suitable for a few hours of laptop work.",
+      "#3 Rooftop Cafe: 'ambience' in: Its cafe ambience is appropriate for settling in with a laptop.",
+      "#3 Rooftop Cafe: 'laptop' in: Its cafe ambience is appropriate for settling in with a laptop.",
+      "#5 Cafe Ajfan: 'laptop' in: Its cafe and continental mix gives a comfortable spot for laptop use."
+     ]
+    },
+    {
+     "id": "text_about_own_pick",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "each explanation is about its own restaurant and the summary names only picks",
+     "items": []
+    },
+    {
+     "id": "inferred_labelled",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "a family or quick-service fit is labelled inferred",
+     "items": []
+    },
+    {
+     "id": "cannot_confirm_said",
+     "severity": "soft",
+     "applicable": true,
+     "passed": false,
+     "detail": "the text says the data cannot confirm each wish",
+     "items": [
+      "laptop work, wifi, power sockets"
+     ]
+    },
+    {
+     "id": "explanation_length",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "at most 70 words",
+     "items": []
+    },
+    {
+     "id": "model_answer_clean",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "the model's own answer needed no repair",
+     "items": []
+    }
+   ],
+   "finished_at": "2026-12-13T14:19:09+00:00"
   }
  }
 }

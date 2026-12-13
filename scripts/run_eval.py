@@ -150,6 +150,11 @@ def main(argv: list[str] | None = None) -> int:
         print("\nInterrupted. Everything finished so far is saved; run the same command to carry on.")
         return 3
 
+    if not path.exists():  # stopped before the first scenario finished: there is nothing to summarise
+        print(f"\nStopped early: {outcome.message}")
+        print("Nothing was saved yet.")
+        print(f"To carry on later: python scripts/run_eval.py --name {args.name} --scenarios {args.scenarios}")
+        return 3
     run = load_run(path)
     print()
     print(format_summary(run))

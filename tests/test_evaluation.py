@@ -677,3 +677,29 @@ def test_summary_compare_and_side_by_side(ds, three, tmp_path):
 def test_overlap():
     assert ev.overlap(["a", "b", "c"], ["c", "b", "x"]) == pytest.approx(2 / 3)
     assert ev.overlap([], ["a"]) == 1.0
+
+
+# --- The command-line runner (found in Phase 6: it crashed when the daily limit stopped it at the first scenario) ---
+
+
+def test_the_runner_stops_cleanly_when_the_limit_hits_before_anything_was_saved(monkeypatch, tmp_path, capsys):
+    from pathlib import Path
+
+    monkeypatch.syspath_prepend(str(Path(__file__).resolve().parent.parent / "scripts"))
+    import run_eval
+
+    monkeypatch.setattr(run_eval, "prepare_environment", lambda: None)
+    monkeypatch.setattr(run_eval, "results_path", lambda name: tmp_path / f"{name}.json")
+    monkeypatch.setattr(run_eval, "build_settings", lambda args: replace(SETTINGS, groq_api_key="gsk_unused_key_for_this_test"))
+    monkeypatch.setattr(run_eval, "load_dataset", lambda *a: dataset([rest("A")]))
+    monkeypatch.setattr(
+        run_eval, "run_scenarios",
+        lambda *a, **k: ev.RunOutcome("daily_limit", pending=["S01"], message="daily limit reached at S01: TPD, limit 200000, used 197915"),
+    )
+    code = run_eval.main(["--name", "never_saved", "--scenarios", "S01"])
+    out = capsys.readouterr()
+    assert code == 3  # "stopped early", the same code as a stop after some scenarios
+    assert "Traceback" not in out.out + out.err
+    assert "Stopped early: daily limit reached at S01" in out.out and "Nothing was saved yet" in out.out
+    assert "--name never_saved --scenarios S01" in out.out  # says how to carry on
+    assert not (tmp_path / "never_saved.json").exists()

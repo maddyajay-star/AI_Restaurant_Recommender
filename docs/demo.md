@@ -74,7 +74,7 @@ Point out:
 
 ## If the AI is not available during the demo
 
-That is step 4 happening early. Say so, and carry on: the app keeps working with the rule-based ranking and a plain note. A daily allowance used up (about 200,000 tokens) behaves the same way, until it frees up (a rolling 24 hours). Check the key and network beforehand with `python scripts/check_setup.py --live` (one small call).
+That is step 4 happening early. Say so, and carry on: the app keeps working with the rule-based ranking and a plain note. A daily allowance used up (about 200,000 tokens) behaves the same way, until it refills (about 8,300 tokens an hour, so roughly one search an hour). Check the key and network beforehand with `python scripts/check_setup.py --live` (one small call).
 
 ## What the AI does less well (say it before you are asked)
 
