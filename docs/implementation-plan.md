@@ -366,7 +366,9 @@ Each takes an estimated 36,000 to 90,000 tokens; the allowance is about 200,000 
 
 *How it was checked beyond the unit tests.* A copy of exactly the files Git would commit (no `.env`, no data) was given a fresh virtual environment and set up by the README. `pip install -r requirements-dev.txt` installed 62 packages; `check_setup.py` listed the two expected problems with their fixes; the web app showed the "data has not been built" message and no form; `build_dataset.py` (with the CSV copied in, not downloaded again) produced a dataset with the same version hash as the original (`c3abbe21760d8e6f`), so the build is reproducible under the pins; `check_setup.py --no-ai` said Ready; a search in the web app, run headless, returned five cards with the fallback note; the app also ran after the project was uninstalled from that environment; a real server started from the copy answered `/_stcore/health` with `ok` and was stopped by its process id. The suite passed there (650 passed, 2 skipped). This found one bug, fixed: a portability test assumed a Git checkout and failed on a copy without `.git` (a ZIP download); it now skips.
 
-*Not verified.* macOS and Linux, and Python 3.11 (only 3.12 on Windows is available here); a real `git clone` (nothing is committed yet, so the history part of the release check has not had a real history to look at, only temporary repositories in the tests); a deployment; any live Groq call with the Phase 6 code (the key's daily allowance for `gpt-oss-120b` was used up in Phase 5, so the demo's AI steps and `check_setup.py --live` were not run, only their fallback and offline paths); the pre-commit hook was run on this machine only inside temporary repositories, and it is not switched on in this repository (that is `git config core.hooksPath .githooks`). One optional test (escaped text against a real Markdown parser) stays skipped because `markdown-it-py` is not installed.
+*Not verified.* macOS and Linux, and Python 3.11 (only 3.12 on Windows is available here); a real `git clone` from a remote (the work was committed locally on 2026-12-13 and the release check, history included, passed on those commits); a deployment; demo steps 2 and 3 with the AI (only step 1 was run live, see the next paragraph); the pre-commit hook was run on this machine only inside temporary repositories, and it is not switched on in this repository (that is `git config core.hooksPath .githooks`). One optional test (escaped text against a real Markdown parser) stays skipped because `markdown-it-py` is not installed.
+
+*Live check after the commit (new key, 2026-12-13).* `check_setup.py --live` passed (128 tokens in, 45 out). `scripts/demo.py --step normal` returned source `ai` in 6.5 s (3,032 tokens in, 2,919 out) with five picks, all candidates, every card fact from the data. Two of the five explanations name dishes the data does not give ("pasta", "pizza"): the known text-quality weakness, not caught by the checks. The new key had allowance for `gpt-oss-120b`, so the open Phase 5 experiments can be run now.
 
 *Still open from Phase 5* (unchanged): four experiments and the prompt v2 verification; the commands are in the Phase 5 note.
 
@@ -374,7 +376,7 @@ Each takes an estimated 36,000 to 90,000 tokens; the allowance is about 200,000 
 
 - A new developer can go from cloning the repo to a running app by following only the README. **Met in a fresh copy and a fresh environment on one machine; not on a second machine or another OS.**
 - All tests pass, and the evaluation results are in the README. **Met.**
-- The demo runs end to end. **Met for the offline and simulated-outage paths (`scripts/demo.py --offline`, `--step fallback`) and by tests; the AI steps depend on quota that was not available.**
+- The demo runs end to end. **Met for the offline path, the simulated outage (`--step fallback`) and step 1 with the live AI, and by tests; steps 2 and 3 with the AI were not run live.**
 
 ---
 

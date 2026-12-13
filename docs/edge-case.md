@@ -337,7 +337,7 @@ Some of these cases needed small changes to the architecture and plan. They are 
 4. `scripts/check_setup.py --no-ai` said "Ready"; the web app answered a search with five cards and the fallback note, without a key.
 5. The full test suite passed in the copy (count in the plan's Phase 6 note).
 
-Not done: a run on macOS or Linux, or on Python 3.11 (only 3.12 on Windows is available here); a real `git clone` (nothing has been committed yet); a deployment; a live Groq call with the new code (the key's daily allowance for the model was spent in Phase 5).
+Not done: a run on macOS or Linux, or on Python 3.11 (only 3.12 on Windows is available here); a real `git clone` from a remote (the work was committed locally afterwards and the release check, history included, passed); a deployment; the AI steps of the demo beyond step 1 (step 1 and `check_setup.py --live` were run live with a new key).
 
 **Found while doing Phase 6:**
 
