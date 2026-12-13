@@ -1,0 +1,163 @@
+/* Card surfaces and layout from the Stitch design. Colours, fonts and badges come from
+   .streamlit/config.toml; this file only styles what the theme cannot. It is a fixed file:
+   no text from the model or the dataset ever goes into it. */
+
+.block-container {
+  max-width: 1240px;
+  padding-top: 4.5rem; /* clears Streamlit's 60px header, which sits on top of the page */
+  padding-bottom: 2rem;
+}
+
+/* Streamlit gives every heading 1rem of bottom padding and cancels it with a -1rem margin on the
+   wrapper. Where a rule below changes a heading's padding, it keeps that 1rem so the box keeps its height. */
+
+/* Top bar */
+.st-key-topbar {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 0.85rem 1.5rem 1.1rem;
+  box-shadow: 0 4px 16px rgba(32, 27, 24, 0.06);
+  margin-bottom: 0.75rem;
+}
+div.st-key-topbar {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 1rem;
+  row-gap: 0.1rem;
+}
+.st-key-topbar > div { width: auto; }
+.st-key-topbar h3 { margin: 0; padding: 0 0 1rem 0; }
+.st-key-topbar p { margin: 0; }
+
+/* Preferences panel */
+.st-key-prefs_panel {
+  background: #ffffff;
+  border: 1px solid rgba(225, 191, 182, 0.55);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 16px rgba(32, 27, 24, 0.06);
+}
+.st-key-prefs_panel h3 { padding: 0 0 1.25rem 0; }
+.st-key-prefs_panel div[data-testid="stVerticalBlock"] { gap: 0.7rem; } /* a compact form fits more screens */
+
+/* Result cards */
+[class*="st-key-card_"] {
+  background: #ffffff;
+  border: 1px solid rgba(225, 191, 182, 0.55);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 16px rgba(32, 27, 24, 0.06);
+  transition: box-shadow 0.2s ease;
+  gap: 0.6rem;
+}
+[class*="st-key-card_"]:hover { box-shadow: 0 8px 24px rgba(32, 27, 24, 0.12); }
+[class*="st-key-card_"] h3 { padding: 0 0 0.75rem 0; margin: 0; line-height: 1.25; overflow-wrap: anywhere; }
+
+/* Right-hand columns (rating and price on a card, the source badge) are right-aligned.
+   Streamlit sets text-align on every element inside a column, so the children must inherit it. */
+.st-key-results_head [data-testid="stColumn"]:last-child,
+[class*="st-key-card_"] [data-testid="stColumn"]:last-child { text-align: right; }
+.st-key-results_head [data-testid="stColumn"]:last-child :is([data-testid="stElementContainer"], [data-testid="stMarkdown"]),
+[class*="st-key-card_"] [data-testid="stColumn"]:last-child :is([data-testid="stElementContainer"], [data-testid="stMarkdown"]) {
+  text-align: inherit;
+}
+
+/* AI summary and notices */
+.st-key-summary_card {
+  background: #fdf1ec;
+  border: 1px solid rgba(225, 191, 182, 0.6);
+  border-radius: 12px;
+  padding: 1.1rem 1.4rem 1.6rem; /* Streamlit's markdown has a negative bottom margin, so the bottom needs extra */
+}
+.st-key-summary_card p { font-size: 1.0625rem; line-height: 1.6; margin: 0; }
+
+.st-progress {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  background: #ffffff;
+  border: 1px solid rgba(225, 191, 182, 0.55);
+  border-radius: 16px;
+  padding: 1.1rem 1.4rem;
+  box-shadow: 0 4px 16px rgba(32, 27, 24, 0.06);
+}
+.st-progress strong { font-size: 1.05rem; }
+.st-progress div span { color: #59413b; }
+.st-spinner {
+  flex: none;
+  width: 1.4rem;
+  height: 1.4rem;
+  border: 3px solid #f1d9d0;
+  border-top-color: #c8431d;
+  border-radius: 50%;
+  animation: st-spin 0.9s linear infinite;
+}
+@keyframes st-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .st-spinner { animation: none; } }
+
+/* Empty state (no matches, city not covered) */
+.st-key-empty_state {
+  background: #ffffff;
+  border: 1px solid rgba(225, 191, 182, 0.55);
+  border-radius: 16px;
+  padding: 2rem 1.5rem;
+  box-shadow: 0 4px 16px rgba(32, 27, 24, 0.06);
+  text-align: center;
+  align-items: center;
+}
+.st-key-empty_state h3 { padding: 0.25rem 0 1rem 0; }
+.st-key-empty_state :is([data-testid="stElementContainer"], [data-testid="stMarkdown"], [data-testid="stHeading"]) {
+  text-align: inherit;
+}
+.st-key-empty_icon { align-items: center; }
+.st-key-empty_icon p { font-size: 2.25rem; line-height: 1; margin: 0; }
+.st-key-empty_state [data-testid="stButton"] button { width: 100%; justify-content: center; }
+
+/* Footer */
+.st-key-footer { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid rgba(225, 191, 182, 0.6); }
+.st-key-footer p { margin: 0; }
+
+/* Loading placeholders: the same shape as a result card */
+.sk-card {
+  background: #ffffff;
+  border: 1px solid rgba(225, 191, 182, 0.55);
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin-top: 1rem;
+  box-shadow: 0 4px 16px rgba(32, 27, 24, 0.06);
+  animation: sk-pulse 1.6s ease-in-out infinite;
+}
+.sk-row { display: flex; justify-content: space-between; gap: 1rem; }
+.sk-bar { background: #f1e6e1; border-radius: 8px; height: 1rem; margin-top: 0.75rem; }
+.sk-bar.title { height: 1.6rem; width: 55%; margin-top: 0; }
+.sk-bar.pill { height: 1.5rem; width: 7rem; border-radius: 999px; margin-top: 0; }
+.sk-bar.w100 { width: 100%; }
+.sk-bar.w90 { width: 90%; }
+.sk-bar.w60 { width: 60%; }
+.sk-chips { display: flex; gap: 0.5rem; margin-top: 0.9rem; }
+.sk-chips span { background: #f7ece6; border-radius: 999px; height: 1.4rem; width: 5rem; }
+@keyframes sk-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
+@media (prefers-reduced-motion: reduce) { .sk-card { animation: none; } }
+
+/* Wide, tall screens: the preferences panel stays in view while the results scroll. It is about
+   880px high, so on shorter windows it scrolls away with the page instead of getting a scrollbar of its own. */
+@media (min-width: 992px) and (min-height: 920px) {
+  div[data-testid="stColumn"]:has(.st-key-prefs_panel) {
+    position: sticky;
+    top: 1rem;
+    align-self: flex-start;
+    max-height: calc(100vh - 2rem);
+    overflow-y: auto;
+  }
+}
+
+/* Narrow screens: Streamlit stacks the columns, form first. Progress and results then appear
+   directly under the Find button, which is where the visitor is looking. */
+@media (max-width: 640px) {
+  .block-container { padding-left: 0.75rem; padding-right: 0.75rem; }
+  .st-key-results_head [data-testid="stColumn"]:last-child,
+  [class*="st-key-card_"] [data-testid="stColumn"]:last-child { text-align: left; }
+  [class*="st-key-card_"], .st-key-prefs_panel, .sk-card { padding: 1rem; }
+}

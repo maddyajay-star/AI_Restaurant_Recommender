@@ -1,0 +1,15 @@
+#!/bin/sh
+# Refuse a commit that contains a secret or raw data (edge case P6-07).
+# Turn it on once per clone:   git config core.hooksPath .githooks
+# On macOS/Linux also run:     chmod +x .githooks/pre-commit
+root=$(git rev-parse --show-toplevel) || exit 0
+# RECOMMENDER_PYTHON is optional (the tests use it). A candidate counts only if it really runs:
+# on Windows, "python" can be a Microsoft Store stub that exists but does nothing.
+for py in "$RECOMMENDER_PYTHON" "$root/.venv/Scripts/python.exe" "$root/.venv/bin/python" python3 python; do
+  [ -n "$py" ] || continue
+  if "$py" -c "import sys" >/dev/null 2>&1; then
+    exec "$py" "$root/scripts/check_release.py" --staged
+  fi
+done
+echo "pre-commit: Python was not found, so the release check was skipped." >&2
+exit 0

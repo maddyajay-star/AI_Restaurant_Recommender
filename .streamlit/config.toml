@@ -1,0 +1,36 @@
+# Theme from the Stitch design (spice red, warm off-white, Fraunces headings, Inter text).
+
+[theme]
+base = "light"
+primaryColor = "#C8431D"
+backgroundColor = "#FFF8F5"
+secondaryBackgroundColor = "#FDF1EC"
+textColor = "#201B18"
+linkColor = "#A62B03"
+borderColor = "#E1BFB6"
+baseRadius = "0.75rem"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Fraunces:https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap"
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+
+# The palette behind badges and alerts, so they match the design without custom CSS:
+# green = a match, orange/yellow = a caveat or a widened search, blue = a notice, gray = a tag.
+greenColor = "#10663A"
+greenBackgroundColor = "#DDF7E5"
+orangeColor = "#7F5700"
+orangeBackgroundColor = "#FFE9C2"
+yellowColor = "#604100"
+yellowBackgroundColor = "#FFEDC9"
+blueColor = "#3B5B7A"
+blueBackgroundColor = "#E8EEF4"
+grayColor = "#59413B"
+grayBackgroundColor = "#F1E6E1"
+
+[client]
+# "none" shows only a generic message in the browser: no stack traces, exception types or
+# settings (P4-15). `false`, which older guides suggest, still shows stack traces.
+showErrorDetails = "none"
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false

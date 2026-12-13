@@ -1,0 +1,33 @@
+# Secrets (a Streamlit host keeps its secrets in its own store; this is the local equivalent)
+.env
+.streamlit/secrets.toml
+
+# Data (raw CSV is ~574 MB; rebuild with scripts/build_dataset.py)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+# A second build with review snippets, for the Phase 5 experiment
+data/eval/
+
+# A run that stopped in the middle of saving (tests/eval/results/*.json are kept)
+tests/eval/results/*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

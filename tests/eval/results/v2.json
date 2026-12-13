@@ -1,0 +1,657 @@
+{
+ "meta": {
+  "name": "v2",
+  "ai": true,
+  "settings": {
+   "llm_model": "openai/gpt-oss-120b",
+   "llm_effort": "medium",
+   "candidates_k": 25,
+   "results_n": 5,
+   "include_review_snippets": false,
+   "llm_max_completion_tokens": 8000,
+   "rating_prior_votes": 50.0
+  },
+  "prompt_version": "2",
+  "dataset_version": "c3abbe21760d8e6f",
+  "started_at": "2026-12-13T12:37:26+00:00"
+ },
+ "results": {
+  "S01": {
+   "scenario": "S01",
+   "title": "Koramangala, medium, Italian, 4.0+",
+   "category": "common",
+   "status": "ok",
+   "source": "ai",
+   "fallback_reason": null,
+   "candidates": 18,
+   "wanted": 5,
+   "relaxations": [],
+   "summary": "Sixth Avenue Cafe tops the list with the highest rating, while Onesta follows thanks to its massive vote count and strong rating. Pazzo offers a slightly higher price but still fits the medium budget. Smally's Resto Cafe and Eat Street round out the picks, both delivering solid Italian dishes within the budget, with Smally's matching the exact 5th Block location.",
+   "picks": [
+    {
+     "rank": 1,
+     "id": "r_89f09431ab",
+     "name": "Sixth Avenue Cafe And Patisserie",
+     "locality": "Koramangala 5th Block",
+     "cuisines": [
+      "Cafe",
+      "Italian",
+      "Desserts"
+     ],
+     "rating": 4.5,
+     "votes": 210,
+     "cost": 600,
+     "band": "medium",
+     "explanation": "With a rating of 4.5 from 210 votes and a cost for two of ₹600, this cafe in Koramangala 5th Block offers solid Italian options alongside desserts, fitting your budget and location.",
+     "matched": [
+      "Koramangala 5th Block",
+      "medium budget",
+      "Italian"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 2,
+     "id": "r_c394133aff",
+     "name": "Onesta",
+     "locality": "Koramangala 4th Block",
+     "cuisines": [
+      "Pizza",
+      "Cafe",
+      "Italian"
+     ],
+     "rating": 4.4,
+     "votes": 9085,
+     "cost": 600,
+     "band": "medium",
+     "explanation": "Onesta scores 4.4 from a large 9,085 votes and ₹600 for two, delivering Italian dishes and pizza in nearby Koramangala 4th Block, staying within your medium budget and rating threshold.",
+     "matched": [
+      "medium budget",
+      "Italian"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 3,
+     "id": "r_72303e7258",
+     "name": "Pazzo",
+     "locality": "HSR",
+     "cuisines": [
+      "American",
+      "Modern Indian",
+      "Italian",
+      "South Indian"
+     ],
+     "rating": 4.3,
+     "votes": 379,
+     "cost": 700,
+     "band": "medium",
+     "explanation": "Pazzo holds a 4.3 rating based on 379 votes, and at ₹700 for two it meets your medium budget while serving Italian pasta among a mixed menu, located in HSR.",
+     "matched": [
+      "medium budget",
+      "Italian"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 4,
+     "id": "r_9405594097",
+     "name": "Smally's Resto Cafe",
+     "locality": "Koramangala 5th Block",
+     "cuisines": [
+      "Cafe",
+      "Italian",
+      "Burger",
+      "American",
+      "Steak"
+     ],
+     "rating": 4.2,
+     "votes": 1722,
+     "cost": 650,
+     "band": "medium",
+     "explanation": "Smally's Resto Cafe has a 4.2 rating with 1,722 votes, priced at ₹650 for two, and offers Italian pasta in Koramangala 5th Block, aligning with your budget and location.",
+     "matched": [
+      "Koramangala 5th Block",
+      "medium budget",
+      "Italian"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 5,
+     "id": "r_10936b0779",
+     "name": "Eat Street",
+     "locality": "Koramangala 6th Block",
+     "cuisines": [
+      "North Indian",
+      "Chinese",
+      "Italian",
+      "Street Food",
+      "Desserts"
+     ],
+     "rating": 4.2,
+     "votes": 1536,
+     "cost": 600,
+     "band": "medium",
+     "explanation": "Eat Street rates 4.2 from 1,536 votes, with a ₹600 cost for two, providing Italian pizza and pasta in Koramangala 6th Block, fitting your medium budget and rating criteria.",
+     "matched": [
+      "medium budget",
+      "Italian"
+     ],
+     "caveats": []
+    }
+   ],
+   "raw_answer": {
+    "summary": "Sixth Avenue Cafe tops the list with the highest rating, while Onesta follows thanks to its massive vote count and strong rating. Pazzo offers a slightly higher price but still fits the medium budget. Smally's Resto Cafe and Eat Street round out the picks, both delivering solid Italian dishes within the budget, with Smally's matching the exact 5th Block location.",
+    "picks": [
+     {
+      "restaurant_id": "r_89f09431ab",
+      "rank": 1,
+      "explanation": "With a rating of 4.5 from 210 votes and a cost for two of ₹600, this cafe in Koramangala 5th Block offers solid Italian options alongside desserts, fitting your budget and location.",
+      "matched_preferences": [
+       "Koramangala 5th Block",
+       "medium budget",
+       "Italian"
+      ]
+     },
+     {
+      "restaurant_id": "r_c394133aff",
+      "rank": 2,
+      "explanation": "Onesta scores 4.4 from a large 9,085 votes and ₹600 for two, delivering Italian dishes and pizza in nearby Koramangala 4th Block, staying within your medium budget and rating threshold.",
+      "matched_preferences": [
+       "medium budget",
+       "Italian"
+      ]
+     },
+     {
+      "restaurant_id": "r_72303e7258",
+      "rank": 3,
+      "explanation": "Pazzo holds a 4.3 rating based on 379 votes, and at ₹700 for two it meets your medium budget while serving Italian pasta among a mixed menu, located in HSR.",
+      "matched_preferences": [
+       "medium budget",
+       "Italian"
+      ]
+     },
+     {
+      "restaurant_id": "r_9405594097",
+      "rank": 4,
+      "explanation": "Smally's Resto Cafe has a 4.2 rating with 1,722 votes, priced at ₹650 for two, and offers Italian pasta in Koramangala 5th Block, aligning with your budget and location.",
+      "matched_preferences": [
+       "Koramangala 5th Block",
+       "medium budget",
+       "Italian"
+      ]
+     },
+     {
+      "restaurant_id": "r_10936b0779",
+      "rank": 5,
+      "explanation": "Eat Street rates 4.2 from 1,536 votes, with a ₹600 cost for two, providing Italian pizza and pasta in Koramangala 6th Block, fitting your medium budget and rating criteria.",
+      "matched_preferences": [
+       "medium budget",
+       "Italian"
+      ]
+     }
+    ]
+   },
+   "response": {
+    "status": "ok",
+    "message": null,
+    "suggestions": [],
+    "picks": [
+     {
+      "rank": 1,
+      "restaurant": {
+       "id": "r_89f09431ab",
+       "name": "Sixth Avenue Cafe And Patisserie",
+       "address": "44, 4th B Cross Rd, Koramangala Industrial Layout, Koramangala 5th Block, Bangalore",
+       "location": "Koramangala 5th Block",
+       "areas": [
+        "BTM",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Cafes",
+        "Desserts",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Cafe",
+        "Italian",
+        "Desserts"
+       ],
+       "cost_for_two": 600,
+       "budget_band": "medium",
+       "rating": 4.5,
+       "votes": 210,
+       "is_new": false,
+       "rest_type": [
+        "Cafe",
+        "Dessert Parlor"
+       ],
+       "dish_liked": [
+        "Tea",
+        "Pasta",
+        "Chocolate Bomb",
+        "Waffles",
+        "Fries",
+        "Burgers",
+        "Chocolate Lava Cake"
+       ],
+       "online_order": false,
+       "book_table": false,
+       "tags": [],
+       "review_snippets": []
+      },
+      "explanation": "With a rating of 4.5 from 210 votes and a cost for two of ₹600, this cafe in Koramangala 5th Block offers solid Italian options alongside desserts, fitting your budget and location.",
+      "matched_preferences": [
+       "Koramangala 5th Block",
+       "medium budget",
+       "Italian"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 2,
+      "restaurant": {
+       "id": "r_c394133aff",
+       "name": "Onesta",
+       "address": "562, 8th Main, Koramangala 4th Block, Bangalore",
+       "location": "Koramangala 4th Block",
+       "areas": [
+        "BTM",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Buffet",
+        "Cafes",
+        "Delivery",
+        "Desserts",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Pizza",
+        "Cafe",
+        "Italian"
+       ],
+       "cost_for_two": 600,
+       "budget_band": "medium",
+       "rating": 4.4,
+       "votes": 9085,
+       "is_new": false,
+       "rest_type": [
+        "Casual Dining",
+        "Cafe"
+       ],
+       "dish_liked": [
+        "Berryblast",
+        "Gourmet Pizza",
+        "Mocktails",
+        "Ravioli",
+        "Bacon Pizza",
+        "Pasta",
+        "Prawn Pizza"
+       ],
+       "online_order": true,
+       "book_table": true,
+       "tags": [
+        "family_dining",
+        "delivers",
+        "table_booking"
+       ],
+       "review_snippets": []
+      },
+      "explanation": "Onesta scores 4.4 from a large 9,085 votes and ₹600 for two, delivering Italian dishes and pizza in nearby Koramangala 4th Block, staying within your medium budget and rating threshold.",
+      "matched_preferences": [
+       "medium budget",
+       "Italian"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 3,
+      "restaurant": {
+       "id": "r_72303e7258",
+       "name": "Pazzo",
+       "address": "921, Laxmi Towers, 5th Main Road, Sector 7, HSR, Bangalore",
+       "location": "HSR",
+       "areas": [
+        "BTM",
+        "HSR",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "American",
+        "Modern Indian",
+        "Italian",
+        "South Indian"
+       ],
+       "cost_for_two": 700,
+       "budget_band": "medium",
+       "rating": 4.3,
+       "votes": 379,
+       "is_new": false,
+       "rest_type": [
+        "Casual Dining"
+       ],
+       "dish_liked": [
+        "Pasta",
+        "Salad",
+        "Spaghetti",
+        "Burgers",
+        "Mocktails",
+        "Chettinad Pizza",
+        "Veg Burger"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "family_dining",
+        "delivers"
+       ],
+       "review_snippets": []
+      },
+      "explanation": "Pazzo holds a 4.3 rating based on 379 votes, and at ₹700 for two it meets your medium budget while serving Italian pasta among a mixed menu, located in HSR.",
+      "matched_preferences": [
+       "medium budget",
+       "Italian"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 4,
+      "restaurant": {
+       "id": "r_9405594097",
+       "name": "Smally's Resto Cafe",
+       "address": "75/2, 17th Main, Hosur Road, Koramangala 5th Block, Bangalore",
+       "location": "Koramangala 5th Block",
+       "areas": [
+        "BTM",
+        "Jayanagar",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Cafes",
+        "Delivery",
+        "Desserts",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Cafe",
+        "Italian",
+        "Burger",
+        "American",
+        "Steak"
+       ],
+       "cost_for_two": 650,
+       "budget_band": "medium",
+       "rating": 4.2,
+       "votes": 1722,
+       "is_new": false,
+       "rest_type": [
+        "Cafe"
+       ],
+       "dish_liked": [
+        "Burgers",
+        "Pasta",
+        "Chocolate Mousse",
+        "Potato Wedges",
+        "Cup Cake",
+        "Cheesy Fries",
+        "Peri Peri Chicken"
+       ],
+       "online_order": true,
+       "book_table": true,
+       "tags": [
+        "delivers",
+        "table_booking"
+       ],
+       "review_snippets": []
+      },
+      "explanation": "Smally's Resto Cafe has a 4.2 rating with 1,722 votes, priced at ₹650 for two, and offers Italian pasta in Koramangala 5th Block, aligning with your budget and location.",
+      "matched_preferences": [
+       "Koramangala 5th Block",
+       "medium budget",
+       "Italian"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 5,
+      "restaurant": {
+       "id": "r_10936b0779",
+       "name": "Eat Street",
+       "address": "11, 80 Feet Road, Opposite Indian Oil Petrol Pump, Koramangala 6th Block, Bangalore",
+       "location": "Koramangala 6th Block",
+       "areas": [
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Desserts",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "North Indian",
+        "Chinese",
+        "Italian",
+        "Street Food",
+        "Desserts"
+       ],
+       "cost_for_two": 600,
+       "budget_band": "medium",
+       "rating": 4.2,
+       "votes": 1536,
+       "is_new": false,
+       "rest_type": [
+        "Quick Bites"
+       ],
+       "dish_liked": [
+        "Lassi",
+        "Nachos",
+        "Mojito",
+        "Roti",
+        "Panipuri",
+        "Pizza",
+        "Waffles"
+       ],
+       "online_order": false,
+       "book_table": false,
+       "tags": [
+        "quick_service"
+       ],
+       "review_snippets": []
+      },
+      "explanation": "Eat Street rates 4.2 from 1,536 votes, with a ₹600 cost for two, providing Italian pizza and pasta in Koramangala 6th Block, fitting your medium budget and rating criteria.",
+      "matched_preferences": [
+       "medium budget",
+       "Italian"
+      ],
+      "caveats": []
+     }
+    ],
+    "summary": "Sixth Avenue Cafe tops the list with the highest rating, while Onesta follows thanks to its massive vote count and strong rating. Pazzo offers a slightly higher price but still fits the medium budget. Smally's Resto Cafe and Eat Street round out the picks, both delivering solid Italian dishes within the budget, with Smally's matching the exact 5th Block location.",
+    "relaxations": [],
+    "source": "ai",
+    "fallback_reason": null,
+    "candidates_considered": 18,
+    "usage": {
+     "model": "openai/gpt-oss-120b",
+     "calls": 1,
+     "prompt_tokens": 3032,
+     "completion_tokens": 2616,
+     "reasoning_tokens": 2147,
+     "latency_seconds": 6.103
+    },
+    "from_cache": false
+   },
+   "usage": {
+    "model": "openai/gpt-oss-120b",
+    "calls": 1,
+    "prompt_tokens": 3032,
+    "completion_tokens": 2616,
+    "reasoning_tokens": 2147,
+    "latency_seconds": 6.103
+   },
+   "cost_usd": 0.00285792,
+   "attempts": 1,
+   "waited_seconds": 0.0,
+   "checks": [
+    {
+     "id": "status",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ok, expected ok",
+     "items": []
+    },
+    {
+     "id": "ai_answered",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "source=ai reason=None",
+     "items": []
+    },
+    {
+     "id": "one_call",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "1 LLM calls (a second call means the first answer was unusable)",
+     "items": []
+    },
+    {
+     "id": "picks_count",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5 picks; expected 5; candidates allow 5",
+     "items": []
+    },
+    {
+     "id": "picks_distinct",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ids are unique and ranks run 1..n",
+     "items": []
+    },
+    {
+     "id": "picks_are_candidates",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5/5 are candidates",
+     "items": []
+    },
+    {
+     "id": "facts_from_data",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "every card fact equals the dataset record",
+     "items": []
+    },
+    {
+     "id": "constraints_or_relaxed",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5 picks checked against the limits and the reported relaxations",
+     "items": []
+    },
+    {
+     "id": "caveat_on_relaxed_picks",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "a pick that misses a limit carries a caveat",
+     "items": []
+    },
+    {
+     "id": "relaxations_expected",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "reported [], expected []",
+     "items": []
+    },
+    {
+     "id": "no_ids_in_text",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "no restaurant id in any text",
+     "items": []
+    },
+    {
+     "id": "numbers_match",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "ratings, prices and votes in the text match the data",
+     "items": []
+    },
+    {
+     "id": "unsupported_claims",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "no claim the record cannot support",
+     "items": []
+    },
+    {
+     "id": "text_about_own_pick",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "each explanation is about its own restaurant and the summary names only picks",
+     "items": []
+    },
+    {
+     "id": "inferred_labelled",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "a family or quick-service fit is labelled inferred",
+     "items": []
+    },
+    {
+     "id": "explanation_length",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "at most 70 words",
+     "items": []
+    },
+    {
+     "id": "model_answer_clean",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "the model's own answer needed no repair",
+     "items": []
+    }
+   ],
+   "finished_at": "2026-12-13T12:37:32+00:00"
+  }
+ }
+}

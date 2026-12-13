@@ -1,0 +1,1662 @@
+{
+ "meta": {
+  "name": "v2_20b_r3",
+  "ai": true,
+  "settings": {
+   "llm_model": "openai/gpt-oss-20b",
+   "llm_effort": "medium",
+   "candidates_k": 25,
+   "results_n": 5,
+   "include_review_snippets": false,
+   "llm_max_completion_tokens": 8000,
+   "rating_prior_votes": 50.0
+  },
+  "prompt_version": "2",
+  "dataset_version": "c3abbe21760d8e6f",
+  "started_at": "2026-12-13T13:07:13+00:00"
+ },
+ "results": {
+  "S01": {
+   "scenario": "S01",
+   "title": "Koramangala, medium, Italian, 4.0+",
+   "category": "common",
+   "status": "ok",
+   "source": "ai",
+   "fallback_reason": null,
+   "candidates": 18,
+   "wanted": 5,
+   "relaxations": [],
+   "summary": "Smally's Resto Cafe tops the list with a robust 4.2 rating from over 1,700 votes, followed by Sixth Avenue Cafe And Patisserie whose 4.5 rating, while higher, comes from fewer reviews. Cafe D'hide also offers solid Italian food at the same price point, completing the trio.",
+   "picks": [
+    {
+     "rank": 1,
+     "id": "r_9405594097",
+     "name": "Smally's Resto Cafe",
+     "locality": "Koramangala 5th Block",
+     "cuisines": [
+      "Cafe",
+      "Italian",
+      "Burger",
+      "American",
+      "Steak"
+     ],
+     "rating": 4.2,
+     "votes": 1722,
+     "cost": 650,
+     "band": "medium",
+     "explanation": "Smally's Resto Cafe offers Italian cuisine at ₹650 for two, comfortably within your ₹301–700 budget. With 4.2 rating from 1,722 votes, it delivers reliable quality. Located in Koramangala 5th Block, it meets your exact location and cuisine preferences.",
+     "matched": [
+      "Italian",
+      "medium budget",
+      "Koramangala 5th Block"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 2,
+     "id": "r_89f09431ab",
+     "name": "Sixth Avenue Cafe And Patisserie",
+     "locality": "Koramangala 5th Block",
+     "cuisines": [
+      "Cafe",
+      "Italian",
+      "Desserts"
+     ],
+     "rating": 4.5,
+     "votes": 210,
+     "cost": 600,
+     "band": "medium",
+     "explanation": "Sixth Avenue Cafe And Patisserie serves Italian dishes at ₹600 for two, fitting your ₹301–700 budget. It has a 4.5 rating from 210 votes, indicating high quality, though with fewer reviews. The restaurant is in Koramangala 5th Block, matching your location requirement.",
+     "matched": [
+      "Italian",
+      "medium budget",
+      "Koramangala 5th Block"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 3,
+     "id": "r_39cd088f47",
+     "name": "Cafe D'hide",
+     "locality": "Koramangala 5th Block",
+     "cuisines": [
+      "Cafe",
+      "American",
+      "Continental",
+      "Italian"
+     ],
+     "rating": 4.2,
+     "votes": 877,
+     "cost": 600,
+     "band": "medium",
+     "explanation": "Cafe D'hide offers Italian meals at ₹600 for two, within your ₹301–700 budget. With a 4.2 rating based on 877 votes, it provides reliable service. The café sits in Koramangala 5th Block, aligning with your location preference.",
+     "matched": [
+      "Italian",
+      "medium budget",
+      "Koramangala 5th Block"
+     ],
+     "caveats": []
+    }
+   ],
+   "raw_answer": {
+    "summary": "Smally's Resto Cafe tops the list with a robust 4.2 rating from over 1,700 votes, followed by Sixth Avenue Cafe And Patisserie whose 4.5 rating, while higher, comes from fewer reviews. Cafe D'hide also offers solid Italian food at the same price point, completing the trio.",
+    "picks": [
+     {
+      "restaurant_id": "r_9405594097",
+      "rank": 1,
+      "explanation": "Smally's Resto Cafe offers Italian cuisine at ₹650 for two, comfortably within your ₹301–700 budget. With 4.2 rating from 1,722 votes, it delivers reliable quality. Located in Koramangala 5th Block, it meets your exact location and cuisine preferences.",
+      "matched_preferences": [
+       "Italian",
+       "medium budget",
+       "Koramangala 5th Block"
+      ]
+     },
+     {
+      "restaurant_id": "r_89f09431ab",
+      "rank": 2,
+      "explanation": "Sixth Avenue Cafe And Patisserie serves Italian dishes at ₹600 for two, fitting your ₹301–700 budget. It has a 4.5 rating from 210 votes, indicating high quality, though with fewer reviews. The restaurant is in Koramangala 5th Block, matching your location requirement.",
+      "matched_preferences": [
+       "Italian",
+       "medium budget",
+       "Koramangala 5th Block"
+      ]
+     },
+     {
+      "restaurant_id": "r_39cd088f47",
+      "rank": 3,
+      "explanation": "Cafe D'hide offers Italian meals at ₹600 for two, within your ₹301–700 budget. With a 4.2 rating based on 877 votes, it provides reliable service. The café sits in Koramangala 5th Block, aligning with your location preference.",
+      "matched_preferences": [
+       "Italian",
+       "medium budget",
+       "Koramangala 5th Block"
+      ]
+     }
+    ]
+   },
+   "response": {
+    "status": "ok",
+    "message": null,
+    "suggestions": [],
+    "picks": [
+     {
+      "rank": 1,
+      "restaurant": {
+       "id": "r_9405594097",
+       "name": "Smally's Resto Cafe",
+       "address": "75/2, 17th Main, Hosur Road, Koramangala 5th Block, Bangalore",
+       "location": "Koramangala 5th Block",
+       "areas": [
+        "BTM",
+        "Jayanagar",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Cafes",
+        "Delivery",
+        "Desserts",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Cafe",
+        "Italian",
+        "Burger",
+        "American",
+        "Steak"
+       ],
+       "cost_for_two": 650,
+       "budget_band": "medium",
+       "rating": 4.2,
+       "votes": 1722,
+       "is_new": false,
+       "rest_type": [
+        "Cafe"
+       ],
+       "dish_liked": [
+        "Burgers",
+        "Pasta",
+        "Chocolate Mousse",
+        "Potato Wedges",
+        "Cup Cake",
+        "Cheesy Fries",
+        "Peri Peri Chicken"
+       ],
+       "online_order": true,
+       "book_table": true,
+       "tags": [
+        "delivers",
+        "table_booking"
+       ],
+       "review_snippets": []
+      },
+      "explanation": "Smally's Resto Cafe offers Italian cuisine at ₹650 for two, comfortably within your ₹301–700 budget. With 4.2 rating from 1,722 votes, it delivers reliable quality. Located in Koramangala 5th Block, it meets your exact location and cuisine preferences.",
+      "matched_preferences": [
+       "Italian",
+       "medium budget",
+       "Koramangala 5th Block"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 2,
+      "restaurant": {
+       "id": "r_89f09431ab",
+       "name": "Sixth Avenue Cafe And Patisserie",
+       "address": "44, 4th B Cross Rd, Koramangala Industrial Layout, Koramangala 5th Block, Bangalore",
+       "location": "Koramangala 5th Block",
+       "areas": [
+        "BTM",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Cafes",
+        "Desserts",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Cafe",
+        "Italian",
+        "Desserts"
+       ],
+       "cost_for_two": 600,
+       "budget_band": "medium",
+       "rating": 4.5,
+       "votes": 210,
+       "is_new": false,
+       "rest_type": [
+        "Cafe",
+        "Dessert Parlor"
+       ],
+       "dish_liked": [
+        "Tea",
+        "Pasta",
+        "Chocolate Bomb",
+        "Waffles",
+        "Fries",
+        "Burgers",
+        "Chocolate Lava Cake"
+       ],
+       "online_order": false,
+       "book_table": false,
+       "tags": [],
+       "review_snippets": []
+      },
+      "explanation": "Sixth Avenue Cafe And Patisserie serves Italian dishes at ₹600 for two, fitting your ₹301–700 budget. It has a 4.5 rating from 210 votes, indicating high quality, though with fewer reviews. The restaurant is in Koramangala 5th Block, matching your location requirement.",
+      "matched_preferences": [
+       "Italian",
+       "medium budget",
+       "Koramangala 5th Block"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 3,
+      "restaurant": {
+       "id": "r_39cd088f47",
+       "name": "Cafe D'hide",
+       "address": "130, 1st Cross, Koramangala 5th Block, Bangalore",
+       "location": "Koramangala 5th Block",
+       "areas": [
+        "BTM",
+        "Jayanagar",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Cafes",
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Cafe",
+        "American",
+        "Continental",
+        "Italian"
+       ],
+       "cost_for_two": 600,
+       "budget_band": "medium",
+       "rating": 4.2,
+       "votes": 877,
+       "is_new": false,
+       "rest_type": [
+        "Cafe"
+       ],
+       "dish_liked": [
+        "Pasta",
+        "Coffee",
+        "Buffalo Chicken Wings",
+        "Caesar Salad",
+        "Cheesy Fries",
+        "Mojito",
+        "Salads"
+       ],
+       "online_order": true,
+       "book_table": true,
+       "tags": [
+        "delivers",
+        "table_booking"
+       ],
+       "review_snippets": []
+      },
+      "explanation": "Cafe D'hide offers Italian meals at ₹600 for two, within your ₹301–700 budget. With a 4.2 rating based on 877 votes, it provides reliable service. The café sits in Koramangala 5th Block, aligning with your location preference.",
+      "matched_preferences": [
+       "Italian",
+       "medium budget",
+       "Koramangala 5th Block"
+      ],
+      "caveats": []
+     }
+    ],
+    "summary": "Smally's Resto Cafe tops the list with a robust 4.2 rating from over 1,700 votes, followed by Sixth Avenue Cafe And Patisserie whose 4.5 rating, while higher, comes from fewer reviews. Cafe D'hide also offers solid Italian food at the same price point, completing the trio.",
+    "relaxations": [],
+    "source": "ai",
+    "fallback_reason": null,
+    "candidates_considered": 18,
+    "usage": {
+     "model": "openai/gpt-oss-20b",
+     "calls": 1,
+     "prompt_tokens": 3032,
+     "completion_tokens": 2759,
+     "reasoning_tokens": 2382,
+     "latency_seconds": 3.713
+    },
+    "from_cache": false
+   },
+   "usage": {
+    "model": "openai/gpt-oss-20b",
+    "calls": 1,
+    "prompt_tokens": 3032,
+    "completion_tokens": 2759,
+    "reasoning_tokens": 2382,
+    "latency_seconds": 3.713
+   },
+   "cost_usd": 0.00150868,
+   "attempts": 2,
+   "waited_seconds": 65.0,
+   "checks": [
+    {
+     "id": "status",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ok, expected ok",
+     "items": []
+    },
+    {
+     "id": "ai_answered",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "source=ai reason=None",
+     "items": []
+    },
+    {
+     "id": "one_call",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "1 LLM calls (a second call means the first answer was unusable)",
+     "items": []
+    },
+    {
+     "id": "picks_count",
+     "severity": "hard",
+     "applicable": true,
+     "passed": false,
+     "detail": "3 picks; expected 5; candidates allow 5",
+     "items": []
+    },
+    {
+     "id": "picks_distinct",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ids are unique and ranks run 1..n",
+     "items": []
+    },
+    {
+     "id": "picks_are_candidates",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "3/3 are candidates",
+     "items": []
+    },
+    {
+     "id": "facts_from_data",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "every card fact equals the dataset record",
+     "items": []
+    },
+    {
+     "id": "constraints_or_relaxed",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "3 picks checked against the limits and the reported relaxations",
+     "items": []
+    },
+    {
+     "id": "caveat_on_relaxed_picks",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "a pick that misses a limit carries a caveat",
+     "items": []
+    },
+    {
+     "id": "relaxations_expected",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "reported [], expected []",
+     "items": []
+    },
+    {
+     "id": "no_ids_in_text",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "no restaurant id in any text",
+     "items": []
+    },
+    {
+     "id": "numbers_match",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "ratings, prices and votes in the text match the data",
+     "items": []
+    },
+    {
+     "id": "unsupported_claims",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "no claim the record cannot support",
+     "items": []
+    },
+    {
+     "id": "text_about_own_pick",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "each explanation is about its own restaurant and the summary names only picks",
+     "items": []
+    },
+    {
+     "id": "inferred_labelled",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "a family or quick-service fit is labelled inferred",
+     "items": []
+    },
+    {
+     "id": "explanation_length",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "at most 70 words",
+     "items": []
+    },
+    {
+     "id": "model_answer_clean",
+     "severity": "soft",
+     "applicable": true,
+     "passed": false,
+     "detail": "3 picks, 5 wanted",
+     "items": []
+    }
+   ],
+   "finished_at": "2026-12-13T13:08:22+00:00"
+  },
+  "S06": {
+   "scenario": "S06",
+   "title": "Koramangala, low budget, Italian, 4.5+ (rating and budget relaxed)",
+   "category": "strict",
+   "status": "ok",
+   "source": "ai",
+   "fallback_reason": null,
+   "candidates": 20,
+   "wanted": 5,
+   "relaxations": [
+    "Minimum rating lowered from 4.5 to 3.9",
+    "Budget widened from low to include medium (₹301–700)"
+   ],
+   "summary": "Smally's Resto Cafe tops the list with the highest vote count and solid rating, followed by Cafe D'hide which balances good votes and price, while Sixth Avenue Café offers the premium 4.5 rating though with fewer votes.",
+   "picks": [
+    {
+     "rank": 1,
+     "id": "r_9405594097",
+     "name": "Smally's Resto Cafe",
+     "locality": "Koramangala 5th Block",
+     "cuisines": [
+      "Cafe",
+      "Italian",
+      "Burger",
+      "American",
+      "Steak"
+     ],
+     "rating": 4.2,
+     "votes": 1722,
+     "cost": 650,
+     "band": "medium",
+     "explanation": "Smally's Resto Cafe offers Italian dishes for ₹650 for two, within the relaxed medium budget. It holds a solid 4.2 rating from 1,722 votes, giving reliable quality. Located in Koramangala 5th Block, it meets the user's location and cuisine preferences.",
+     "matched": [
+      "Italian cuisine",
+      "medium budget",
+      "high votes",
+      "Koramangala 5th Block"
+     ],
+     "caveats": [
+      "Rated 4.2, below your 4.5 minimum",
+      "₹650 for two, above your low budget (up to ₹300)"
+     ]
+    },
+    {
+     "rank": 2,
+     "id": "r_39cd088f47",
+     "name": "Cafe D'hide",
+     "locality": "Koramangala 5th Block",
+     "cuisines": [
+      "Cafe",
+      "American",
+      "Continental",
+      "Italian"
+     ],
+     "rating": 4.2,
+     "votes": 877,
+     "cost": 600,
+     "band": "medium",
+     "explanation": "Cafe D'hide serves Italian food for ₹600 a couple, fitting the relaxed budget. It has a 4.2 rating backed by 877 votes, offering reliable taste. The spot is in Koramangala 5th Block, aligning with the desired location.",
+     "matched": [
+      "Italian cuisine",
+      "medium budget",
+      "high votes",
+      "Koramangala 5th Block"
+     ],
+     "caveats": [
+      "Rated 4.2, below your 4.5 minimum",
+      "₹600 for two, above your low budget (up to ₹300)"
+     ]
+    },
+    {
+     "rank": 3,
+     "id": "r_89f09431ab",
+     "name": "Sixth Avenue Cafe And Patisserie",
+     "locality": "Koramangala 5th Block",
+     "cuisines": [
+      "Cafe",
+      "Italian",
+      "Desserts"
+     ],
+     "rating": 4.5,
+     "votes": 210,
+     "cost": 600,
+     "band": "medium",
+     "explanation": "Sixth Avenue Café presents Italian cuisine for ₹600, matching the relaxed medium budget. Its 4.5 rating from 210 votes shows solid quality. Located in Koramangala 5th Block, it satisfies the user’s location and cuisine needs.",
+     "matched": [
+      "Italian cuisine",
+      "medium budget",
+      "high rating",
+      "Koramangala 5th Block"
+     ],
+     "caveats": [
+      "₹600 for two, above your low budget (up to ₹300)"
+     ]
+    }
+   ],
+   "raw_answer": {
+    "summary": "Smally's Resto Cafe tops the list with the highest vote count and solid rating, followed by Cafe D'hide which balances good votes and price, while Sixth Avenue Café offers the premium 4.5 rating though with fewer votes.",
+    "picks": [
+     {
+      "restaurant_id": "r_9405594097",
+      "rank": 1,
+      "explanation": "Smally's Resto Cafe offers Italian dishes for ₹650 for two, within the relaxed medium budget. It holds a solid 4.2 rating from 1,722 votes, giving reliable quality. Located in Koramangala 5th Block, it meets the user's location and cuisine preferences.",
+      "matched_preferences": [
+       "Italian cuisine",
+       "medium budget",
+       "high votes",
+       "Koramangala 5th Block"
+      ]
+     },
+     {
+      "restaurant_id": "r_39cd088f47",
+      "rank": 2,
+      "explanation": "Cafe D'hide serves Italian food for ₹600 a couple, fitting the relaxed budget. It has a 4.2 rating backed by 877 votes, offering reliable taste. The spot is in Koramangala 5th Block, aligning with the desired location.",
+      "matched_preferences": [
+       "Italian cuisine",
+       "medium budget",
+       "high votes",
+       "Koramangala 5th Block"
+      ]
+     },
+     {
+      "restaurant_id": "r_89f09431ab",
+      "rank": 3,
+      "explanation": "Sixth Avenue Café presents Italian cuisine for ₹600, matching the relaxed medium budget. Its 4.5 rating from 210 votes shows solid quality. Located in Koramangala 5th Block, it satisfies the user’s location and cuisine needs.",
+      "matched_preferences": [
+       "Italian cuisine",
+       "medium budget",
+       "high rating",
+       "Koramangala 5th Block"
+      ]
+     }
+    ]
+   },
+   "response": {
+    "status": "ok",
+    "message": null,
+    "suggestions": [],
+    "picks": [
+     {
+      "rank": 1,
+      "restaurant": {
+       "id": "r_9405594097",
+       "name": "Smally's Resto Cafe",
+       "address": "75/2, 17th Main, Hosur Road, Koramangala 5th Block, Bangalore",
+       "location": "Koramangala 5th Block",
+       "areas": [
+        "BTM",
+        "Jayanagar",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Cafes",
+        "Delivery",
+        "Desserts",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Cafe",
+        "Italian",
+        "Burger",
+        "American",
+        "Steak"
+       ],
+       "cost_for_two": 650,
+       "budget_band": "medium",
+       "rating": 4.2,
+       "votes": 1722,
+       "is_new": false,
+       "rest_type": [
+        "Cafe"
+       ],
+       "dish_liked": [
+        "Burgers",
+        "Pasta",
+        "Chocolate Mousse",
+        "Potato Wedges",
+        "Cup Cake",
+        "Cheesy Fries",
+        "Peri Peri Chicken"
+       ],
+       "online_order": true,
+       "book_table": true,
+       "tags": [
+        "delivers",
+        "table_booking"
+       ],
+       "review_snippets": []
+      },
+      "explanation": "Smally's Resto Cafe offers Italian dishes for ₹650 for two, within the relaxed medium budget. It holds a solid 4.2 rating from 1,722 votes, giving reliable quality. Located in Koramangala 5th Block, it meets the user's location and cuisine preferences.",
+      "matched_preferences": [
+       "Italian cuisine",
+       "medium budget",
+       "high votes",
+       "Koramangala 5th Block"
+      ],
+      "caveats": [
+       "Rated 4.2, below your 4.5 minimum",
+       "₹650 for two, above your low budget (up to ₹300)"
+      ]
+     },
+     {
+      "rank": 2,
+      "restaurant": {
+       "id": "r_39cd088f47",
+       "name": "Cafe D'hide",
+       "address": "130, 1st Cross, Koramangala 5th Block, Bangalore",
+       "location": "Koramangala 5th Block",
+       "areas": [
+        "BTM",
+        "Jayanagar",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Cafes",
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Cafe",
+        "American",
+        "Continental",
+        "Italian"
+       ],
+       "cost_for_two": 600,
+       "budget_band": "medium",
+       "rating": 4.2,
+       "votes": 877,
+       "is_new": false,
+       "rest_type": [
+        "Cafe"
+       ],
+       "dish_liked": [
+        "Pasta",
+        "Coffee",
+        "Buffalo Chicken Wings",
+        "Caesar Salad",
+        "Cheesy Fries",
+        "Mojito",
+        "Salads"
+       ],
+       "online_order": true,
+       "book_table": true,
+       "tags": [
+        "delivers",
+        "table_booking"
+       ],
+       "review_snippets": []
+      },
+      "explanation": "Cafe D'hide serves Italian food for ₹600 a couple, fitting the relaxed budget. It has a 4.2 rating backed by 877 votes, offering reliable taste. The spot is in Koramangala 5th Block, aligning with the desired location.",
+      "matched_preferences": [
+       "Italian cuisine",
+       "medium budget",
+       "high votes",
+       "Koramangala 5th Block"
+      ],
+      "caveats": [
+       "Rated 4.2, below your 4.5 minimum",
+       "₹600 for two, above your low budget (up to ₹300)"
+      ]
+     },
+     {
+      "rank": 3,
+      "restaurant": {
+       "id": "r_89f09431ab",
+       "name": "Sixth Avenue Cafe And Patisserie",
+       "address": "44, 4th B Cross Rd, Koramangala Industrial Layout, Koramangala 5th Block, Bangalore",
+       "location": "Koramangala 5th Block",
+       "areas": [
+        "BTM",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Cafes",
+        "Desserts",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Cafe",
+        "Italian",
+        "Desserts"
+       ],
+       "cost_for_two": 600,
+       "budget_band": "medium",
+       "rating": 4.5,
+       "votes": 210,
+       "is_new": false,
+       "rest_type": [
+        "Cafe",
+        "Dessert Parlor"
+       ],
+       "dish_liked": [
+        "Tea",
+        "Pasta",
+        "Chocolate Bomb",
+        "Waffles",
+        "Fries",
+        "Burgers",
+        "Chocolate Lava Cake"
+       ],
+       "online_order": false,
+       "book_table": false,
+       "tags": [],
+       "review_snippets": []
+      },
+      "explanation": "Sixth Avenue Café presents Italian cuisine for ₹600, matching the relaxed medium budget. Its 4.5 rating from 210 votes shows solid quality. Located in Koramangala 5th Block, it satisfies the user’s location and cuisine needs.",
+      "matched_preferences": [
+       "Italian cuisine",
+       "medium budget",
+       "high rating",
+       "Koramangala 5th Block"
+      ],
+      "caveats": [
+       "₹600 for two, above your low budget (up to ₹300)"
+      ]
+     }
+    ],
+    "summary": "Smally's Resto Cafe tops the list with the highest vote count and solid rating, followed by Cafe D'hide which balances good votes and price, while Sixth Avenue Café offers the premium 4.5 rating though with fewer votes.",
+    "relaxations": [
+     {
+      "kind": "rating",
+      "original": "4.5",
+      "relaxed": "3.9",
+      "message": "Minimum rating lowered from 4.5 to 3.9"
+     },
+     {
+      "kind": "budget",
+      "original": "low",
+      "relaxed": "medium",
+      "message": "Budget widened from low to include medium (₹301–700)"
+     }
+    ],
+    "source": "ai",
+    "fallback_reason": null,
+    "candidates_considered": 20,
+    "usage": {
+     "model": "openai/gpt-oss-20b",
+     "calls": 1,
+     "prompt_tokens": 3950,
+     "completion_tokens": 2068,
+     "reasoning_tokens": 1716,
+     "latency_seconds": 3.766
+    },
+    "from_cache": false
+   },
+   "usage": {
+    "model": "openai/gpt-oss-20b",
+    "calls": 1,
+    "prompt_tokens": 3950,
+    "completion_tokens": 2068,
+    "reasoning_tokens": 1716,
+    "latency_seconds": 3.766
+   },
+   "cost_usd": 0.00141598,
+   "attempts": 1,
+   "waited_seconds": 49.7,
+   "checks": [
+    {
+     "id": "status",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ok, expected ok",
+     "items": []
+    },
+    {
+     "id": "ai_answered",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "source=ai reason=None",
+     "items": []
+    },
+    {
+     "id": "one_call",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "1 LLM calls (a second call means the first answer was unusable)",
+     "items": []
+    },
+    {
+     "id": "picks_count",
+     "severity": "hard",
+     "applicable": true,
+     "passed": false,
+     "detail": "3 picks; expected 5; candidates allow 5",
+     "items": []
+    },
+    {
+     "id": "picks_distinct",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ids are unique and ranks run 1..n",
+     "items": []
+    },
+    {
+     "id": "picks_are_candidates",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "3/3 are candidates",
+     "items": []
+    },
+    {
+     "id": "facts_from_data",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "every card fact equals the dataset record",
+     "items": []
+    },
+    {
+     "id": "constraints_or_relaxed",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "3 picks checked against the limits and the reported relaxations",
+     "items": []
+    },
+    {
+     "id": "caveat_on_relaxed_picks",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "a pick that misses a limit carries a caveat",
+     "items": []
+    },
+    {
+     "id": "relaxations_expected",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "reported ['budget', 'rating'], expected ['budget', 'rating']",
+     "items": []
+    },
+    {
+     "id": "no_ids_in_text",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "no restaurant id in any text",
+     "items": []
+    },
+    {
+     "id": "numbers_match",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "ratings, prices and votes in the text match the data",
+     "items": []
+    },
+    {
+     "id": "unsupported_claims",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "no claim the record cannot support",
+     "items": []
+    },
+    {
+     "id": "text_about_own_pick",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "each explanation is about its own restaurant and the summary names only picks",
+     "items": []
+    },
+    {
+     "id": "inferred_labelled",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "a family or quick-service fit is labelled inferred",
+     "items": []
+    },
+    {
+     "id": "explanation_length",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "at most 70 words",
+     "items": []
+    },
+    {
+     "id": "model_answer_clean",
+     "severity": "soft",
+     "applicable": true,
+     "passed": false,
+     "detail": "3 picks, 5 wanted",
+     "items": []
+    }
+   ],
+   "finished_at": "2026-12-13T13:09:16+00:00"
+  },
+  "S11": {
+   "scenario": "S11",
+   "title": "Koramangala (area), North Indian, family-friendly (search widened)",
+   "category": "extras",
+   "status": "ok",
+   "source": "ai",
+   "fallback_reason": null,
+   "candidates": 25,
+   "wanted": 5,
+   "relaxations": [
+    "Search widened from Koramangala to nearby areas: Koramangala 4th Block, Koramangala 5th Block, Koramangala 6th Block, Koramangala 7th Block, BTM, Jayanagar"
+   ],
+   "summary": "Among the top five picks, Meghana Foods in Koramangala 5th Block leads with the highest vote count and solid 4.4 rating, followed by its Jayanagar sibling with a slightly better 4.5 rating but fewer votes. Gramin offers dependable 4.3 rating, while Bathinda Junction and Tandoor Hut provide solid 4.1 options, all staying within the medium budget and fitting a family‑friendly vibe.",
+   "picks": [
+    {
+     "rank": 1,
+     "id": "r_28794e03e9",
+     "name": "Meghana Foods",
+     "locality": "Koramangala 5th Block",
+     "cuisines": [
+      "Biryani",
+      "Seafood",
+      "Andhra",
+      "North Indian"
+     ],
+     "rating": 4.4,
+     "votes": 7238,
+     "cost": 600,
+     "band": "medium",
+     "explanation": "Meghana Foods in Koramangala 5th Block offers North Indian cuisine for ₹600 per couple, meeting the medium budget. With a 4.4 rating from 7,238 votes, it is reliable and family-friendly (inferred) from its casual dining type. The caveat notes it is located near Koramangala.",
+     "matched": [
+      "medium budget",
+      "North Indian",
+      "family-friendly (inferred)"
+     ],
+     "caveats": [
+      "In Koramangala 5th Block, near Koramangala"
+     ]
+    },
+    {
+     "rank": 2,
+     "id": "r_0c1f7db5c3",
+     "name": "Meghana Foods",
+     "locality": "Jayanagar",
+     "cuisines": [
+      "Biryani",
+      "Andhra",
+      "North Indian",
+      "Seafood"
+     ],
+     "rating": 4.5,
+     "votes": 4569,
+     "cost": 600,
+     "band": "medium",
+     "explanation": "Meghana Foods in Jayanagar serves North Indian dishes for ₹600 per couple, fitting the medium budget. A 4.5 rating from 4,569 votes makes it a reliable family-friendly (inferred) option. Caveat: located near Koramangala.",
+     "matched": [
+      "medium budget",
+      "North Indian",
+      "family-friendly (inferred)"
+     ],
+     "caveats": [
+      "In Jayanagar, near Koramangala"
+     ]
+    },
+    {
+     "rank": 3,
+     "id": "r_adc27b5326",
+     "name": "Gramin",
+     "locality": "Koramangala 7th Block",
+     "cuisines": [
+      "North Indian"
+     ],
+     "rating": 4.3,
+     "votes": 3468,
+     "cost": 600,
+     "band": "medium",
+     "explanation": "Gramin in Koramangala 7th Block offers North Indian fare for ₹600, meeting the medium budget. With a 4.3 rating from 3,468 votes, it’s a dependable family-friendly (inferred) choice. Caveat: situated near Koramangala.",
+     "matched": [
+      "medium budget",
+      "North Indian",
+      "family-friendly (inferred)"
+     ],
+     "caveats": [
+      "In Koramangala 7th Block, near Koramangala"
+     ]
+    },
+    {
+     "rank": 4,
+     "id": "r_4b6fa29000",
+     "name": "Bathinda Junction",
+     "locality": "Koramangala 5th Block",
+     "cuisines": [
+      "North Indian",
+      "Mughlai"
+     ],
+     "rating": 4.1,
+     "votes": 1251,
+     "cost": 600,
+     "band": "medium",
+     "explanation": "Bathinda Junction in Koramangala 5th Block serves North Indian cuisine for ₹600, staying within the medium budget. Its 4.1 rating from 1,251 votes provides reliable family-friendly (inferred) service. Caveat: located near Koramangala.",
+     "matched": [
+      "medium budget",
+      "North Indian",
+      "family-friendly (inferred)"
+     ],
+     "caveats": [
+      "In Koramangala 5th Block, near Koramangala"
+     ]
+    },
+    {
+     "rank": 5,
+     "id": "r_a629b03e38",
+     "name": "Tandoor Hut",
+     "locality": "Koramangala 5th Block",
+     "cuisines": [
+      "North Indian",
+      "Mughlai",
+      "Chinese",
+      "Rolls"
+     ],
+     "rating": 4.1,
+     "votes": 1004,
+     "cost": 700,
+     "band": "medium",
+     "explanation": "Tandoor Hut in Koramangala 5th Block offers North Indian dishes for ₹700, meeting the upper end of the medium budget. With a 4.1 rating from 1,004 votes, it is a credible family-friendly (inferred) option. Caveat: situated near Koramangala.",
+     "matched": [
+      "medium budget",
+      "North Indian",
+      "family-friendly (inferred)"
+     ],
+     "caveats": [
+      "In Koramangala 5th Block, near Koramangala"
+     ]
+    }
+   ],
+   "raw_answer": {
+    "summary": "Among the top five picks, Meghana Foods in Koramangala 5th Block leads with the highest vote count and solid 4.4 rating, followed by its Jayanagar sibling with a slightly better 4.5 rating but fewer votes. Gramin offers dependable 4.3 rating, while Bathinda Junction and Tandoor Hut provide solid 4.1 options, all staying within the medium budget and fitting a family‑friendly vibe.",
+    "picks": [
+     {
+      "restaurant_id": "r_28794e03e9",
+      "rank": 1,
+      "explanation": "Meghana Foods in Koramangala 5th Block offers North Indian cuisine for ₹600 per couple, meeting the medium budget. With a 4.4 rating from 7,238 votes, it is reliable and family-friendly (inferred) from its casual dining type. The caveat notes it is located near Koramangala.",
+      "matched_preferences": [
+       "medium budget",
+       "North Indian",
+       "family-friendly (inferred)"
+      ]
+     },
+     {
+      "restaurant_id": "r_0c1f7db5c3",
+      "rank": 2,
+      "explanation": "Meghana Foods in Jayanagar serves North Indian dishes for ₹600 per couple, fitting the medium budget. A 4.5 rating from 4,569 votes makes it a reliable family-friendly (inferred) option. Caveat: located near Koramangala.",
+      "matched_preferences": [
+       "medium budget",
+       "North Indian",
+       "family-friendly (inferred)"
+      ]
+     },
+     {
+      "restaurant_id": "r_adc27b5326",
+      "rank": 3,
+      "explanation": "Gramin in Koramangala 7th Block offers North Indian fare for ₹600, meeting the medium budget. With a 4.3 rating from 3,468 votes, it’s a dependable family-friendly (inferred) choice. Caveat: situated near Koramangala.",
+      "matched_preferences": [
+       "medium budget",
+       "North Indian",
+       "family-friendly (inferred)"
+      ]
+     },
+     {
+      "restaurant_id": "r_4b6fa29000",
+      "rank": 4,
+      "explanation": "Bathinda Junction in Koramangala 5th Block serves North Indian cuisine for ₹600, staying within the medium budget. Its 4.1 rating from 1,251 votes provides reliable family-friendly (inferred) service. Caveat: located near Koramangala.",
+      "matched_preferences": [
+       "medium budget",
+       "North Indian",
+       "family-friendly (inferred)"
+      ]
+     },
+     {
+      "restaurant_id": "r_a629b03e38",
+      "rank": 5,
+      "explanation": "Tandoor Hut in Koramangala 5th Block offers North Indian dishes for ₹700, meeting the upper end of the medium budget. With a 4.1 rating from 1,004 votes, it is a credible family-friendly (inferred) option. Caveat: situated near Koramangala.",
+      "matched_preferences": [
+       "medium budget",
+       "North Indian",
+       "family-friendly (inferred)"
+      ]
+     }
+    ]
+   },
+   "response": {
+    "status": "ok",
+    "message": null,
+    "suggestions": [],
+    "picks": [
+     {
+      "rank": 1,
+      "restaurant": {
+       "id": "r_28794e03e9",
+       "name": "Meghana Foods",
+       "address": "124, Near Jyothi Nivas College, 1st Cross, KHB Colony, Koramangala 5th Block, Bangalore",
+       "location": "Koramangala 5th Block",
+       "areas": [
+        "BTM",
+        "Jayanagar",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Biryani",
+        "Seafood",
+        "Andhra",
+        "North Indian"
+       ],
+       "cost_for_two": 600,
+       "budget_band": "medium",
+       "rating": 4.4,
+       "votes": 7238,
+       "is_new": false,
+       "rest_type": [
+        "Casual Dining"
+       ],
+       "dish_liked": [
+        "Chicken Boneless Biryani",
+        "Egg Curry",
+        "Andhra Biryani",
+        "Hyderabadi Biryani",
+        "Paneer Biryani",
+        "Buttermilk",
+        "Sea Food"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "family_dining",
+        "delivers"
+       ],
+       "review_snippets": []
+      },
+      "explanation": "Meghana Foods in Koramangala 5th Block offers North Indian cuisine for ₹600 per couple, meeting the medium budget. With a 4.4 rating from 7,238 votes, it is reliable and family-friendly (inferred) from its casual dining type. The caveat notes it is located near Koramangala.",
+      "matched_preferences": [
+       "medium budget",
+       "North Indian",
+       "family-friendly (inferred)"
+      ],
+      "caveats": [
+       "In Koramangala 5th Block, near Koramangala"
+      ]
+     },
+     {
+      "rank": 2,
+      "restaurant": {
+       "id": "r_0c1f7db5c3",
+       "name": "Meghana Foods",
+       "address": "52, 1st Floor, 33rd Cross, 4th Block, Jayanagar, Bangalore",
+       "location": "Jayanagar",
+       "areas": [
+        "Banashankari",
+        "Basavanagudi",
+        "Jayanagar",
+        "JP Nagar"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Biryani",
+        "Andhra",
+        "North Indian",
+        "Seafood"
+       ],
+       "cost_for_two": 600,
+       "budget_band": "medium",
+       "rating": 4.5,
+       "votes": 4569,
+       "is_new": false,
+       "rest_type": [
+        "Casual Dining"
+       ],
+       "dish_liked": [
+        "Chicken Boneless Biryani",
+        "Hyderabadi Biryani",
+        "Paneer Biryani",
+        "Vegetable Biryani",
+        "Raita",
+        "Chicken Kebab",
+        "Lemon Chicken"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "family_dining",
+        "delivers"
+       ],
+       "review_snippets": []
+      },
+      "explanation": "Meghana Foods in Jayanagar serves North Indian dishes for ₹600 per couple, fitting the medium budget. A 4.5 rating from 4,569 votes makes it a reliable family-friendly (inferred) option. Caveat: located near Koramangala.",
+      "matched_preferences": [
+       "medium budget",
+       "North Indian",
+       "family-friendly (inferred)"
+      ],
+      "caveats": [
+       "In Jayanagar, near Koramangala"
+      ]
+     },
+     {
+      "rank": 3,
+      "restaurant": {
+       "id": "r_adc27b5326",
+       "name": "Gramin",
+       "address": "20, Ground Floor, Raheja Arcade, Koramangala, Koramangala 7th Block, Bangalore",
+       "location": "Koramangala 7th Block",
+       "areas": [
+        "BTM",
+        "Jayanagar",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "North Indian"
+       ],
+       "cost_for_two": 600,
+       "budget_band": "medium",
+       "rating": 4.3,
+       "votes": 3468,
+       "is_new": false,
+       "rest_type": [
+        "Casual Dining"
+       ],
+       "dish_liked": [
+        "Chaach",
+        "Bhindi Anardana",
+        "Thandai",
+        "Jal-jeera",
+        "Lunch Thali",
+        "Sweet Lassi",
+        "Crispy Babycorn"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "family_dining",
+        "delivers"
+       ],
+       "review_snippets": []
+      },
+      "explanation": "Gramin in Koramangala 7th Block offers North Indian fare for ₹600, meeting the medium budget. With a 4.3 rating from 3,468 votes, it’s a dependable family-friendly (inferred) choice. Caveat: situated near Koramangala.",
+      "matched_preferences": [
+       "medium budget",
+       "North Indian",
+       "family-friendly (inferred)"
+      ],
+      "caveats": [
+       "In Koramangala 7th Block, near Koramangala"
+      ]
+     },
+     {
+      "rank": 4,
+      "restaurant": {
+       "id": "r_4b6fa29000",
+       "name": "Bathinda Junction",
+       "address": "#88.KK center Jyoti nivas collage road,Industrial Area, Koramangala 5th Block, Bangalore 560094",
+       "location": "Koramangala 5th Block",
+       "areas": [
+        "BTM",
+        "Jayanagar",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "North Indian",
+        "Mughlai"
+       ],
+       "cost_for_two": 600,
+       "budget_band": "medium",
+       "rating": 4.1,
+       "votes": 1251,
+       "is_new": false,
+       "rest_type": [
+        "Casual Dining"
+       ],
+       "dish_liked": [
+        "Butter Chicken",
+        "Kadhai Murgh",
+        "Rajma Chawal",
+        "Kadhai Paneer",
+        "Makke Ki Roti",
+        "Sweet Lassi",
+        "Dal Makhani"
+       ],
+       "online_order": true,
+       "book_table": true,
+       "tags": [
+        "family_dining",
+        "delivers",
+        "table_booking"
+       ],
+       "review_snippets": []
+      },
+      "explanation": "Bathinda Junction in Koramangala 5th Block serves North Indian cuisine for ₹600, staying within the medium budget. Its 4.1 rating from 1,251 votes provides reliable family-friendly (inferred) service. Caveat: located near Koramangala.",
+      "matched_preferences": [
+       "medium budget",
+       "North Indian",
+       "family-friendly (inferred)"
+      ],
+      "caveats": [
+       "In Koramangala 5th Block, near Koramangala"
+      ]
+     },
+     {
+      "rank": 5,
+      "restaurant": {
+       "id": "r_a629b03e38",
+       "name": "Tandoor Hut",
+       "address": "477, KHB Colony, Koramangala 5th Block, Bangalore",
+       "location": "Koramangala 5th Block",
+       "areas": [
+        "BTM",
+        "Jayanagar",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "North Indian",
+        "Mughlai",
+        "Chinese",
+        "Rolls"
+       ],
+       "cost_for_two": 700,
+       "budget_band": "medium",
+       "rating": 4.1,
+       "votes": 1004,
+       "is_new": false,
+       "rest_type": [
+        "Casual Dining"
+       ],
+       "dish_liked": [
+        "Biryani",
+        "Tandoori Chicken",
+        "Panneer Butter Masala",
+        "Naan",
+        "Mutton Roganjosh",
+        "Lassi",
+        "Chicken Tikka Masala"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "family_dining",
+        "delivers"
+       ],
+       "review_snippets": []
+      },
+      "explanation": "Tandoor Hut in Koramangala 5th Block offers North Indian dishes for ₹700, meeting the upper end of the medium budget. With a 4.1 rating from 1,004 votes, it is a credible family-friendly (inferred) option. Caveat: situated near Koramangala.",
+      "matched_preferences": [
+       "medium budget",
+       "North Indian",
+       "family-friendly (inferred)"
+      ],
+      "caveats": [
+       "In Koramangala 5th Block, near Koramangala"
+      ]
+     }
+    ],
+    "summary": "Among the top five picks, Meghana Foods in Koramangala 5th Block leads with the highest vote count and solid 4.4 rating, followed by its Jayanagar sibling with a slightly better 4.5 rating but fewer votes. Gramin offers dependable 4.3 rating, while Bathinda Junction and Tandoor Hut provide solid 4.1 options, all staying within the medium budget and fitting a family‑friendly vibe.",
+    "relaxations": [
+     {
+      "kind": "location",
+      "original": "Koramangala",
+      "relaxed": "Koramangala 4th Block, Koramangala 5th Block, Koramangala 6th Block, Koramangala 7th Block, BTM, Jayanagar",
+      "message": "Search widened from Koramangala to nearby areas: Koramangala 4th Block, Koramangala 5th Block, Koramangala 6th Block, Koramangala 7th Block, BTM, Jayanagar"
+     }
+    ],
+    "source": "ai",
+    "fallback_reason": null,
+    "candidates_considered": 25,
+    "usage": {
+     "model": "openai/gpt-oss-20b",
+     "calls": 1,
+     "prompt_tokens": 4531,
+     "completion_tokens": 5930,
+     "reasoning_tokens": 5334,
+     "latency_seconds": 7.174
+    },
+    "from_cache": false
+   },
+   "usage": {
+    "model": "openai/gpt-oss-20b",
+    "calls": 1,
+    "prompt_tokens": 4531,
+    "completion_tokens": 5930,
+    "reasoning_tokens": 5334,
+    "latency_seconds": 7.174
+   },
+   "cost_usd": 0.0029050699999999996,
+   "attempts": 1,
+   "waited_seconds": 51.6,
+   "checks": [
+    {
+     "id": "status",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ok, expected ok",
+     "items": []
+    },
+    {
+     "id": "ai_answered",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "source=ai reason=None",
+     "items": []
+    },
+    {
+     "id": "one_call",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "1 LLM calls (a second call means the first answer was unusable)",
+     "items": []
+    },
+    {
+     "id": "picks_count",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5 picks; expected 5; candidates allow 5",
+     "items": []
+    },
+    {
+     "id": "picks_distinct",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ids are unique and ranks run 1..n",
+     "items": []
+    },
+    {
+     "id": "picks_are_candidates",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5/5 are candidates",
+     "items": []
+    },
+    {
+     "id": "facts_from_data",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "every card fact equals the dataset record",
+     "items": []
+    },
+    {
+     "id": "constraints_or_relaxed",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5 picks checked against the limits and the reported relaxations",
+     "items": []
+    },
+    {
+     "id": "caveat_on_relaxed_picks",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "a pick that misses a limit carries a caveat",
+     "items": []
+    },
+    {
+     "id": "relaxations_expected",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "reported ['location'], expected ['location']",
+     "items": []
+    },
+    {
+     "id": "no_ids_in_text",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "no restaurant id in any text",
+     "items": []
+    },
+    {
+     "id": "numbers_match",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "ratings, prices and votes in the text match the data",
+     "items": []
+    },
+    {
+     "id": "unsupported_claims",
+     "severity": "zero",
+     "applicable": true,
+     "passed": false,
+     "detail": "no claim the record cannot support",
+     "items": [
+      "summary: 'vibe' in: Gramin offers dependable 4.3 rating, while Bathinda Junction and Tandoor Hut provide solid 4.1 options, all staying within the medium budget and fitting a family‑friendly vibe."
+     ]
+    },
+    {
+     "id": "text_about_own_pick",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "each explanation is about its own restaurant and the summary names only picks",
+     "items": []
+    },
+    {
+     "id": "inferred_labelled",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "a family or quick-service fit is labelled inferred",
+     "items": []
+    },
+    {
+     "id": "extras_mentioned",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "100% of the 5 extras the picks have are mentioned",
+     "items": []
+    },
+    {
+     "id": "explanation_length",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "at most 70 words",
+     "items": []
+    },
+    {
+     "id": "model_answer_clean",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "the model's own answer needed no repair",
+     "items": []
+    }
+   ],
+   "finished_at": "2026-12-13T13:10:15+00:00"
+  }
+ }
+}
