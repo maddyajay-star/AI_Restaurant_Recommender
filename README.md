@@ -14,7 +14,7 @@ The design documents are in [docs/](docs/): [ProblemStatement](docs/ProblemState
 
 All six phases of the implementation plan are done: setup, data ingestion, filtering and the rule-based baseline, LLM integration, the web interface, evaluation, and hardening and delivery. Known gaps:
 
-- One of Phase 5's tuning experiments (review snippets) is only partly run, and each of the others was run once, so small differences are noise (see [Evaluation results](#evaluation-results)). The shipped defaults are unchanged.
+- Each of Phase 5's tuning experiments was run once, so small differences are noise (see [Evaluation results](#evaluation-results)). The shipped defaults are unchanged.
 - Prompt version 2 was checked on 15 scenarios with the shipped model: modestly better wording, not a fix.
 - Developed and tested on **Windows with Python 3.12 only**. macOS, Linux and Python 3.11 are expected to work (the code builds paths with `pathlib`, reads and writes UTF-8 explicitly, and Git fixes line endings; tests check this) but have not been tried.
 - Deployment is documented ([Deploying](#deploying-optional)) but was not carried out.
@@ -295,7 +295,7 @@ By hand against the rule-based baseline (10 scenarios, [tests/eval/ai_vs_baselin
 | Unsupported claims (of 9) | 1 against 3 | 1 |
 | Same places as the reference | 84% | 73% |
 
-Prompt version 2 on 15 scenarios: every hard check passed; the explanation was never about the wrong restaurant (version 1: 2 of 21); unsupported claims in 3 (version 1: 6 of 21). Effort `low` was no worse on these checks, 1.7 times faster and 44% cheaper, and would give about 43 uncached requests a day instead of about 30; it needs a repeat run before it becomes the default. K = 15 showed no clear gain. Review snippets ran on 4 of 7 scenarios and did not reduce unsupported claims. **Defaults unchanged.**
+Prompt version 2 on 15 scenarios: every hard check passed; the explanation was never about the wrong restaurant (version 1: 2 of 21); unsupported claims in 3 (version 1: 6 of 21). Effort `low` was no worse on these checks, 1.7 times faster and 44% cheaper, and would give about 43 uncached requests a day instead of about 30; it needs a repeat run before it becomes the default. K = 15 showed no clear gain. Review snippets (all 7 extras scenarios) cost 59% more input tokens, did not reduce unsupported claims (4 of 7 still failed) and lost one extras mention. **Defaults unchanged.**
 
 ## Deploying (optional)
 

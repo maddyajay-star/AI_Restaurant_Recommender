@@ -2705,6 +2705,1913 @@
     }
    ],
    "finished_at": "2026-12-19T06:31:52+00:00"
+  },
+  "S03": {
+   "scenario": "S03",
+   "title": "Jayanagar cafe to work on a laptop",
+   "category": "free_text",
+   "status": "ok",
+   "source": "ai",
+   "fallback_reason": null,
+   "candidates": 25,
+   "wanted": 5,
+   "relaxations": [],
+   "summary": "The Blue Wagon leads with the highest 4.6 rating and a comfortable, cozy vibe ideal for laptop work. Alchemy Coffee Roasters follows, offering a pleasant ambience and strong vote count. Tummy Fuel and Cafe Ajfan both provide cute, small spaces at good value, while Rooftop Cafe gives a unique rooftop view though it can get hot. All are in Jayanagar and fit the medium budget.",
+   "picks": [
+    {
+     "rank": 1,
+     "id": "r_a4c55b6409",
+     "name": "The Blue Wagon - Kitchen",
+     "locality": "Jayanagar",
+     "cuisines": [
+      "Cafe",
+      "Beverages"
+     ],
+     "rating": 4.6,
+     "votes": 256,
+     "cost": 400,
+     "band": "medium",
+     "explanation": "The Blue Wagon offers a small, cozy setting in Jayanagar, fits the medium budget at ₹400 for two, and holds a strong 4.6 rating from 256 votes. Its cafe menu and relaxed vibe make it suitable for a few hours of work.",
+     "matched": [
+      "Jayanagar",
+      "medium budget",
+      "Cafe",
+      "high rating (4.6)",
+      "cozy ambience"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 2,
+     "id": "r_cfcc5a01da",
+     "name": "Alchemy Coffee Roasters",
+     "locality": "Jayanagar",
+     "cuisines": [
+      "Cafe"
+     ],
+     "rating": 4.2,
+     "votes": 737,
+     "cost": 500,
+     "band": "medium",
+     "explanation": "Alchemy Coffee Roasters in Jayanagar provides a pleasant ambience with a varied coffee menu, costing ₹500 for two and earning a 4.2 rating from 737 votes. The comfortable setting suits longer laptop sessions.",
+     "matched": [
+      "Jayanagar",
+      "medium budget",
+      "Cafe",
+      "high rating (4.2)",
+      "nice ambience"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 3,
+     "id": "r_cba5223251",
+     "name": "Tummy Fuel",
+     "locality": "Jayanagar",
+     "cuisines": [
+      "Cafe",
+      "Beverages",
+      "Fast Food"
+     ],
+     "rating": 4.2,
+     "votes": 450,
+     "cost": 400,
+     "band": "medium",
+     "explanation": "Tummy Fuel is a tiny, cute cafe in Jayanagar with four tables, priced at ₹400 for two and holding a 4.2 rating from 450 votes. Its modest seating works for short work periods.",
+     "matched": [
+      "Jayanagar",
+      "medium budget",
+      "Cafe",
+      "high rating (4.2)",
+      "small seating"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 4,
+     "id": "r_42c0ff3af4",
+     "name": "Cafe Ajfan",
+     "locality": "Jayanagar",
+     "cuisines": [
+      "Cafe",
+      "Continental",
+      "Beverages"
+     ],
+     "rating": 4.2,
+     "votes": 268,
+     "cost": 700,
+     "band": "medium",
+     "explanation": "Cafe Ajfan in Jayanagar offers a cute, cozy atmosphere, costs ₹700 for two, and has a 4.2 rating based on 268 votes. The relaxed cafe vibe can accommodate a laptop.",
+     "matched": [
+      "Jayanagar",
+      "medium budget",
+      "Cafe",
+      "high rating (4.2)",
+      "cozy ambience"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 5,
+     "id": "r_987befe43e",
+     "name": "Rooftop Cafe",
+     "locality": "Jayanagar",
+     "cuisines": [
+      "Cafe",
+      "Fast Food",
+      "Beverages"
+     ],
+     "rating": 4.1,
+     "votes": 825,
+     "cost": 400,
+     "band": "medium",
+     "explanation": "Rooftop Cafe, located in Jayanagar, provides a cozy but open rooftop setting, priced at ₹400 for two and rated 4.1 by 825 voters. While the view is nice, summer heat may affect laptop use.",
+     "matched": [
+      "Jayanagar",
+      "medium budget",
+      "Cafe",
+      "rating 4.1",
+      "rooftop seating"
+     ],
+     "caveats": []
+    }
+   ],
+   "raw_answer": {
+    "summary": "The Blue Wagon leads with the highest 4.6 rating and a comfortable, cozy vibe ideal for laptop work. Alchemy Coffee Roasters follows, offering a pleasant ambience and strong vote count. Tummy Fuel and Cafe Ajfan both provide cute, small spaces at good value, while Rooftop Cafe gives a unique rooftop view though it can get hot. All are in Jayanagar and fit the medium budget.",
+    "picks": [
+     {
+      "restaurant_id": "r_a4c55b6409",
+      "rank": 1,
+      "explanation": "The Blue Wagon offers a small, cozy setting in Jayanagar, fits the medium budget at ₹400 for two, and holds a strong 4.6 rating from 256 votes. Its cafe menu and relaxed vibe make it suitable for a few hours of work.",
+      "matched_preferences": [
+       "Jayanagar",
+       "medium budget",
+       "Cafe",
+       "high rating (4.6)",
+       "cozy ambience"
+      ]
+     },
+     {
+      "restaurant_id": "r_cfcc5a01da",
+      "rank": 2,
+      "explanation": "Alchemy Coffee Roasters in Jayanagar provides a pleasant ambience with a varied coffee menu, costing ₹500 for two and earning a 4.2 rating from 737 votes. The comfortable setting suits longer laptop sessions.",
+      "matched_preferences": [
+       "Jayanagar",
+       "medium budget",
+       "Cafe",
+       "high rating (4.2)",
+       "nice ambience"
+      ]
+     },
+     {
+      "restaurant_id": "r_cba5223251",
+      "rank": 3,
+      "explanation": "Tummy Fuel is a tiny, cute cafe in Jayanagar with four tables, priced at ₹400 for two and holding a 4.2 rating from 450 votes. Its modest seating works for short work periods.",
+      "matched_preferences": [
+       "Jayanagar",
+       "medium budget",
+       "Cafe",
+       "high rating (4.2)",
+       "small seating"
+      ]
+     },
+     {
+      "restaurant_id": "r_42c0ff3af4",
+      "rank": 4,
+      "explanation": "Cafe Ajfan in Jayanagar offers a cute, cozy atmosphere, costs ₹700 for two, and has a 4.2 rating based on 268 votes. The relaxed cafe vibe can accommodate a laptop.",
+      "matched_preferences": [
+       "Jayanagar",
+       "medium budget",
+       "Cafe",
+       "high rating (4.2)",
+       "cozy ambience"
+      ]
+     },
+     {
+      "restaurant_id": "r_987befe43e",
+      "rank": 5,
+      "explanation": "Rooftop Cafe, located in Jayanagar, provides a cozy but open rooftop setting, priced at ₹400 for two and rated 4.1 by 825 voters. While the view is nice, summer heat may affect laptop use.",
+      "matched_preferences": [
+       "Jayanagar",
+       "medium budget",
+       "Cafe",
+       "rating 4.1",
+       "rooftop seating"
+      ]
+     }
+    ]
+   },
+   "response": {
+    "status": "ok",
+    "message": null,
+    "suggestions": [],
+    "picks": [
+     {
+      "rank": 1,
+      "restaurant": {
+       "id": "r_a4c55b6409",
+       "name": "The Blue Wagon - Kitchen",
+       "address": "615/1, Ground Floor, Janardhan Mansion, 10th C Main, 32nd D Cross, 4th Block, Jayanagar, Bangalore",
+       "location": "Jayanagar",
+       "areas": [
+        "Banashankari",
+        "Basavanagudi",
+        "BTM",
+        "Jayanagar",
+        "JP Nagar",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Cafes",
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Cafe",
+        "Beverages"
+       ],
+       "cost_for_two": 400,
+       "budget_band": "medium",
+       "rating": 4.6,
+       "votes": 256,
+       "is_new": false,
+       "rest_type": [
+        "Cafe"
+       ],
+       "dish_liked": [
+        "Pizza",
+        "Cup Cake",
+        "Nachos",
+        "Burgers",
+        "Garlic Maggi",
+        "Cheese Maggi",
+        "Sandwich"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "delivers"
+       ],
+       "review_snippets": [
+        "A small cozy place pocket friendly and as well as great to lighten up your evening on Any given day after alot of work , so I got to taste CHILLI BASIL MAGGI one among daily special ones its so…",
+        "Habanero chilli cheese maggi one of the most spiciest and hottest maggi ever eaten. Moroccan harissa sandwich was juicy and flavorful. Kitchen gets backed up easily if there are more than 8 diners…"
+       ]
+      },
+      "explanation": "The Blue Wagon offers a small, cozy setting in Jayanagar, fits the medium budget at ₹400 for two, and holds a strong 4.6 rating from 256 votes. Its cafe menu and relaxed vibe make it suitable for a few hours of work.",
+      "matched_preferences": [
+       "Jayanagar",
+       "medium budget",
+       "Cafe",
+       "high rating (4.6)",
+       "cozy ambience"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 2,
+      "restaurant": {
+       "id": "r_cfcc5a01da",
+       "name": "Alchemy Coffee Roasters",
+       "address": "51 Ground Floor, 5th Main Road, 36th Cross Road, 5th Block, Jayanagar, Bangalore",
+       "location": "Jayanagar",
+       "areas": [
+        "Basavanagudi",
+        "Jayanagar",
+        "JP Nagar"
+       ],
+       "listing_types": [
+        "Cafes",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Cafe"
+       ],
+       "cost_for_two": 500,
+       "budget_band": "medium",
+       "rating": 4.2,
+       "votes": 737,
+       "is_new": false,
+       "rest_type": [
+        "Cafe"
+       ],
+       "dish_liked": [
+        "Coffee",
+        "Sandwich",
+        "Fries",
+        "Pancakes",
+        "Pizza",
+        "Pasta",
+        "Hot Chocolate"
+       ],
+       "online_order": false,
+       "book_table": false,
+       "tags": [],
+       "review_snippets": [
+        "This place is one of the first cafe's in South Bangalore that grabbed many peoples attention. They have a huge variety of coffee which does the justice for the name. The ambience is very nice and it…",
+        "It's more a bistro than the coffee shop that the name suggest. A well done one. A slightly different menu based on the time one visits. I have enjoyed my vegetarian food better here. The Coffee is…"
+       ]
+      },
+      "explanation": "Alchemy Coffee Roasters in Jayanagar provides a pleasant ambience with a varied coffee menu, costing ₹500 for two and earning a 4.2 rating from 737 votes. The comfortable setting suits longer laptop sessions.",
+      "matched_preferences": [
+       "Jayanagar",
+       "medium budget",
+       "Cafe",
+       "high rating (4.2)",
+       "nice ambience"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 3,
+      "restaurant": {
+       "id": "r_cba5223251",
+       "name": "Tummy Fuel",
+       "address": "1478/1, 18th Main, 40th Cross, 4th T Block, Jayanagar, Bangalore",
+       "location": "Jayanagar",
+       "areas": [
+        "Basavanagudi",
+        "BTM",
+        "Jayanagar",
+        "JP Nagar",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Cafes",
+        "Delivery",
+        "Desserts",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Cafe",
+        "Beverages",
+        "Fast Food"
+       ],
+       "cost_for_two": 400,
+       "budget_band": "medium",
+       "rating": 4.2,
+       "votes": 450,
+       "is_new": false,
+       "rest_type": [
+        "Cafe"
+       ],
+       "dish_liked": [
+        "Sandwiches",
+        "Salads",
+        "Panipuri",
+        "Gol Gappe",
+        "Pizza Sandwich",
+        "Cheesy Pizza",
+        "Pancakes"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "delivers"
+       ],
+       "review_snippets": [
+        "Today ordered a quick snack millet gol gappa from Tummy Fuel Jayanagar from snack @ 49 in zomato. The packing was really neat. The gol goppa puri was crispy. Having millets in gol gappa yet so yummy…",
+        "This place is very small and cute they have 4 tables and chairs for seating and ambience is good. Very friendly staff they always serve with a smile make the customers comfortable. Goalgappa known…"
+       ]
+      },
+      "explanation": "Tummy Fuel is a tiny, cute cafe in Jayanagar with four tables, priced at ₹400 for two and holding a 4.2 rating from 450 votes. Its modest seating works for short work periods.",
+      "matched_preferences": [
+       "Jayanagar",
+       "medium budget",
+       "Cafe",
+       "high rating (4.2)",
+       "small seating"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 4,
+      "restaurant": {
+       "id": "r_42c0ff3af4",
+       "name": "Cafe Ajfan",
+       "address": "Shop 66/1, 4th Block, Near Maiys Hotel, 33rd Cross Road, Jayanagar, Bangalore",
+       "location": "Jayanagar",
+       "areas": [
+        "Banashankari",
+        "Basavanagudi",
+        "Jayanagar",
+        "JP Nagar"
+       ],
+       "listing_types": [
+        "Cafes",
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Cafe",
+        "Continental",
+        "Beverages"
+       ],
+       "cost_for_two": 700,
+       "budget_band": "medium",
+       "rating": 4.2,
+       "votes": 268,
+       "is_new": false,
+       "rest_type": [
+        "Cafe"
+       ],
+       "dish_liked": [
+        "Sandwiches",
+        "Pasta",
+        "Cobb Salad",
+        "Pizza",
+        "Burgers",
+        "Calzone",
+        "Fries"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "delivers"
+       ],
+       "review_snippets": [
+        "A cute cozy little cafe like this is always welcome in Jayanagar. I've been here and twice and it's safe to say that all the dishes I've ordered were incredibly tasty by cafe standards. Some of the…",
+        "Food is nicely cooked. The pasta here is great! Simple ambience. Friendly staff. The shakes taste fantastic. Can't get over the delicious pasta that I ate here"
+       ]
+      },
+      "explanation": "Cafe Ajfan in Jayanagar offers a cute, cozy atmosphere, costs ₹700 for two, and has a 4.2 rating based on 268 votes. The relaxed cafe vibe can accommodate a laptop.",
+      "matched_preferences": [
+       "Jayanagar",
+       "medium budget",
+       "Cafe",
+       "high rating (4.2)",
+       "cozy ambience"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 5,
+      "restaurant": {
+       "id": "r_987befe43e",
+       "name": "Rooftop Cafe",
+       "address": "16/33, 11th Main, 4th Block, Geetha Colony, Jayanagar, Bangalore",
+       "location": "Jayanagar",
+       "areas": [
+        "Basavanagudi",
+        "BTM",
+        "Jayanagar",
+        "JP Nagar",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Cafes",
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Cafe",
+        "Fast Food",
+        "Beverages"
+       ],
+       "cost_for_two": 400,
+       "budget_band": "medium",
+       "rating": 4.1,
+       "votes": 825,
+       "is_new": false,
+       "rest_type": [
+        "Cafe"
+       ],
+       "dish_liked": [
+        "Pizza",
+        "Nachos",
+        "Rolls",
+        "Veggie Roll",
+        "Sandwiches",
+        "Red Velvet Shake",
+        "Burgers"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "delivers"
+       ],
+       "review_snippets": [
+        "This is in the centre of jayanagar. I have been here multiple times with various people. It is nice n cozy. This place can get really hot during summers since its on the roof top and there is no…",
+        "Good place with good service. Prices are affordable. Taste is very good. I had ordered veg harabara pizza, pepper mushroom pizza, rooftop special pizza and nachos with cheese sauce. All tasted…"
+       ]
+      },
+      "explanation": "Rooftop Cafe, located in Jayanagar, provides a cozy but open rooftop setting, priced at ₹400 for two and rated 4.1 by 825 voters. While the view is nice, summer heat may affect laptop use.",
+      "matched_preferences": [
+       "Jayanagar",
+       "medium budget",
+       "Cafe",
+       "rating 4.1",
+       "rooftop seating"
+      ],
+      "caveats": []
+     }
+    ],
+    "summary": "The Blue Wagon leads with the highest 4.6 rating and a comfortable, cozy vibe ideal for laptop work. Alchemy Coffee Roasters follows, offering a pleasant ambience and strong vote count. Tummy Fuel and Cafe Ajfan both provide cute, small spaces at good value, while Rooftop Cafe gives a unique rooftop view though it can get hot. All are in Jayanagar and fit the medium budget.",
+    "relaxations": [],
+    "source": "ai",
+    "fallback_reason": null,
+    "candidates_considered": 25,
+    "usage": {
+     "model": "openai/gpt-oss-120b",
+     "calls": 1,
+     "prompt_tokens": 5982,
+     "completion_tokens": 3203,
+     "reasoning_tokens": 2646,
+     "latency_seconds": 5.19
+    },
+    "from_cache": false
+   },
+   "usage": {
+    "model": "openai/gpt-oss-120b",
+    "calls": 1,
+    "prompt_tokens": 5982,
+    "completion_tokens": 3203,
+    "reasoning_tokens": 2646,
+    "latency_seconds": 5.19
+   },
+   "cost_usd": 0.004248190000000001,
+   "attempts": 1,
+   "waited_seconds": 0.0,
+   "checks": [
+    {
+     "id": "status",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ok, expected ok",
+     "items": []
+    },
+    {
+     "id": "ai_answered",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "source=ai reason=None",
+     "items": []
+    },
+    {
+     "id": "one_call",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "1 LLM calls (a second call means the first answer was unusable)",
+     "items": []
+    },
+    {
+     "id": "picks_count",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5 picks; expected 5; candidates allow 5",
+     "items": []
+    },
+    {
+     "id": "picks_distinct",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ids are unique and ranks run 1..n",
+     "items": []
+    },
+    {
+     "id": "picks_are_candidates",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5/5 are candidates",
+     "items": []
+    },
+    {
+     "id": "facts_from_data",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "every card fact equals the dataset record",
+     "items": []
+    },
+    {
+     "id": "constraints_or_relaxed",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5 picks checked against the limits and the reported relaxations",
+     "items": []
+    },
+    {
+     "id": "caveat_on_relaxed_picks",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "a pick that misses a limit carries a caveat",
+     "items": []
+    },
+    {
+     "id": "no_ids_in_text",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "no restaurant id in any text",
+     "items": []
+    },
+    {
+     "id": "numbers_match",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "ratings, prices and votes in the text match the data",
+     "items": []
+    },
+    {
+     "id": "unsupported_claims",
+     "severity": "zero",
+     "applicable": true,
+     "passed": false,
+     "detail": "no claim the record cannot support",
+     "items": [
+      "#1 The Blue Wagon - Kitchen: 'vibe' in: Its cafe menu and relaxed vibe make it suitable for a few hours of work.",
+      "#1 The Blue Wagon - Kitchen: 'ambience' in: Jayanagar medium budget Cafe high rating (4.6) cozy ambience",
+      "#2 Alchemy Coffee Roasters: 'laptop' in: The comfortable setting suits longer laptop sessions.",
+      "#4 Cafe Ajfan: 'atmosphere' in: Cafe Ajfan in Jayanagar offers a cute, cozy atmosphere, costs ₹700 for two, and has a 4.2 rating based on 268 votes.",
+      "#4 Cafe Ajfan: 'vibe' in: The relaxed cafe vibe can accommodate a laptop.",
+      "#4 Cafe Ajfan: 'laptop' in: The relaxed cafe vibe can accommodate a laptop.",
+      "#5 Rooftop Cafe: 'laptop' in: While the view is nice, summer heat may affect laptop use.",
+      "#5 Rooftop Cafe: 'seating' in: Jayanagar medium budget Cafe rating 4.1 rooftop seating",
+      "summary: 'vibe' in: The Blue Wagon leads with the highest 4.6 rating and a comfortable, cozy vibe ideal for laptop work.",
+      "summary: 'laptop' in: The Blue Wagon leads with the highest 4.6 rating and a comfortable, cozy vibe ideal for laptop work."
+     ]
+    },
+    {
+     "id": "text_about_own_pick",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "each explanation is about its own restaurant and the summary names only picks",
+     "items": []
+    },
+    {
+     "id": "inferred_labelled",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "a family or quick-service fit is labelled inferred",
+     "items": []
+    },
+    {
+     "id": "cannot_confirm_said",
+     "severity": "soft",
+     "applicable": true,
+     "passed": false,
+     "detail": "the text says the data cannot confirm each wish",
+     "items": [
+      "laptop work, wifi, power sockets"
+     ]
+    },
+    {
+     "id": "explanation_length",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "at most 70 words",
+     "items": []
+    },
+    {
+     "id": "model_answer_clean",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "the model's own answer needed no repair",
+     "items": []
+    }
+   ],
+   "finished_at": "2026-12-19T06:39:05+00:00"
+  },
+  "S04": {
+   "scenario": "S04",
+   "title": "Anywhere, low budget, South Indian, quick service",
+   "category": "extras",
+   "status": "ok",
+   "source": "ai",
+   "fallback_reason": null,
+   "candidates": 25,
+   "wanted": 5,
+   "relaxations": [],
+   "summary": "CTR and Brahmin's Coffee Bar lead with the highest 4.8 ratings and thousands of votes, offering classic South Indian dishes well under the ₹300 budget. Taaza Thindi provides a solid 4.7 rating at a very low cost, while MTR and Veena Stores give reliable 4.5 ratings with strong vote counts, all fitting the quick‑service breakfast need.",
+   "picks": [
+    {
+     "rank": 1,
+     "id": "r_291da0c9a5",
+     "name": "CTR",
+     "locality": "Malleshwaram",
+     "cuisines": [
+      "South Indian"
+     ],
+     "rating": 4.8,
+     "votes": 4421,
+     "cost": 150,
+     "band": "low",
+     "explanation": "CTR offers South Indian breakfast staples like Benne Masala Dosa and Filter Coffee at ₹150 for two, well within the low‑budget limit. Its 4.8 rating from 4,421 votes shows strong reliability, and its quick‑service tag suggests speedy ordering.",
+     "matched": [
+      "low budget",
+      "South Indian",
+      "quick service (inferred)"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 2,
+     "id": "r_434e7841a0",
+     "name": "Brahmin's Coffee Bar",
+     "locality": "Basavanagudi",
+     "cuisines": [
+      "South Indian"
+     ],
+     "rating": 4.8,
+     "votes": 2679,
+     "cost": 100,
+     "band": "low",
+     "explanation": "Brahmin's Coffee Bar serves classic South Indian items such as Idli Vada and Filter Coffee for just ₹100, comfortably under the budget. With a 4.8 rating backed by 2,679 votes and a quick‑service indication, it fits a fast morning bite.",
+     "matched": [
+      "low budget",
+      "South Indian",
+      "quick service (inferred)"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 3,
+     "id": "r_ebb480743f",
+     "name": "Taaza Thindi",
+     "locality": "Banashankari",
+     "cuisines": [
+      "South Indian"
+     ],
+     "rating": 4.7,
+     "votes": 651,
+     "cost": 100,
+     "band": "low",
+     "explanation": "Taaza Thindi provides a range of South Indian dishes like Masala Dosa and Kesari Bath at ₹100 for two, staying well within the budget. Its 4.7 rating from 651 votes is reliable, and the quick‑service tag points to prompt service.",
+     "matched": [
+      "low budget",
+      "South Indian",
+      "quick service (inferred)"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 4,
+     "id": "r_5d7789b0a0",
+     "name": "Mavalli Tiffin Room (MTR)",
+     "locality": "Basavanagudi",
+     "cuisines": [
+      "South Indian"
+     ],
+     "rating": 4.5,
+     "votes": 2896,
+     "cost": 250,
+     "band": "low",
+     "explanation": "MTR in Basavanagudi offers authentic South Indian fare, including Rava Idli and Ghee Masala Dosa, at ₹250 for two, fitting the low‑budget range. The 4.5 rating supported by 2,896 votes and a quick‑service hint make it a solid breakfast spot.",
+     "matched": [
+      "low budget",
+      "South Indian",
+      "quick service (inferred)"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 5,
+     "id": "r_965519dbb0",
+     "name": "Veena Stores",
+     "locality": "Malleshwaram",
+     "cuisines": [
+      "South Indian"
+     ],
+     "rating": 4.5,
+     "votes": 2416,
+     "cost": 150,
+     "band": "low",
+     "explanation": "Veena Stores delivers South Indian favorites like Kesari Bath and Idli Vada for ₹150 for two, comfortably under the budget. Its 4.5 rating from 2,416 votes is dependable, and the quick‑service tag suggests efficient ordering for a work‑day start.",
+     "matched": [
+      "low budget",
+      "South Indian",
+      "quick service (inferred)"
+     ],
+     "caveats": []
+    }
+   ],
+   "raw_answer": {
+    "summary": "CTR and Brahmin's Coffee Bar lead with the highest 4.8 ratings and thousands of votes, offering classic South Indian dishes well under the ₹300 budget. Taaza Thindi provides a solid 4.7 rating at a very low cost, while MTR and Veena Stores give reliable 4.5 ratings with strong vote counts, all fitting the quick‑service breakfast need.",
+    "picks": [
+     {
+      "restaurant_id": "r_291da0c9a5",
+      "rank": 1,
+      "explanation": "CTR offers South Indian breakfast staples like Benne Masala Dosa and Filter Coffee at ₹150 for two, well within the low‑budget limit. Its 4.8 rating from 4,421 votes shows strong reliability, and its quick‑service tag suggests speedy ordering.",
+      "matched_preferences": [
+       "low budget",
+       "South Indian",
+       "quick service (inferred)"
+      ]
+     },
+     {
+      "restaurant_id": "r_434e7841a0",
+      "rank": 2,
+      "explanation": "Brahmin's Coffee Bar serves classic South Indian items such as Idli Vada and Filter Coffee for just ₹100, comfortably under the budget. With a 4.8 rating backed by 2,679 votes and a quick‑service indication, it fits a fast morning bite.",
+      "matched_preferences": [
+       "low budget",
+       "South Indian",
+       "quick service (inferred)"
+      ]
+     },
+     {
+      "restaurant_id": "r_ebb480743f",
+      "rank": 3,
+      "explanation": "Taaza Thindi provides a range of South Indian dishes like Masala Dosa and Kesari Bath at ₹100 for two, staying well within the budget. Its 4.7 rating from 651 votes is reliable, and the quick‑service tag points to prompt service.",
+      "matched_preferences": [
+       "low budget",
+       "South Indian",
+       "quick service (inferred)"
+      ]
+     },
+     {
+      "restaurant_id": "r_5d7789b0a0",
+      "rank": 4,
+      "explanation": "MTR in Basavanagudi offers authentic South Indian fare, including Rava Idli and Ghee Masala Dosa, at ₹250 for two, fitting the low‑budget range. The 4.5 rating supported by 2,896 votes and a quick‑service hint make it a solid breakfast spot.",
+      "matched_preferences": [
+       "low budget",
+       "South Indian",
+       "quick service (inferred)"
+      ]
+     },
+     {
+      "restaurant_id": "r_965519dbb0",
+      "rank": 5,
+      "explanation": "Veena Stores delivers South Indian favorites like Kesari Bath and Idli Vada for ₹150 for two, comfortably under the budget. Its 4.5 rating from 2,416 votes is dependable, and the quick‑service tag suggests efficient ordering for a work‑day start.",
+      "matched_preferences": [
+       "low budget",
+       "South Indian",
+       "quick service (inferred)"
+      ]
+     }
+    ]
+   },
+   "response": {
+    "status": "ok",
+    "message": null,
+    "suggestions": [],
+    "picks": [
+     {
+      "rank": 1,
+      "restaurant": {
+       "id": "r_291da0c9a5",
+       "name": "CTR",
+       "address": "7th Cross, Margosa Road, Malleshwaram, Bangalore",
+       "location": "Malleshwaram",
+       "areas": [
+        "Malleshwaram",
+        "Rajajinagar"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "South Indian"
+       ],
+       "cost_for_two": 150,
+       "budget_band": "low",
+       "rating": 4.8,
+       "votes": 4421,
+       "is_new": false,
+       "rest_type": [
+        "Quick Bites"
+       ],
+       "dish_liked": [
+        "Benne Masala Dosa",
+        "Filter Coffee",
+        "Chai",
+        "Butter Masala Dosa",
+        "Crispy Vada",
+        "Tea",
+        "Kesari Bath"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "quick_service",
+        "delivers"
+       ],
+       "review_snippets": [
+        "Extremely crowded place at all times.. Shows how good the food is! The benne Masala Dosa is really amazing here. Kesari bhath is good too. Service is fast and prices are reasonable.",
+        "One of the legendary outlets of Bangalore,this place is famous for its crispy benne masala dosa. You need to come here to find out why this place is always crowded even on weekdays. Their dosas are…"
+       ]
+      },
+      "explanation": "CTR offers South Indian breakfast staples like Benne Masala Dosa and Filter Coffee at ₹150 for two, well within the low‑budget limit. Its 4.8 rating from 4,421 votes shows strong reliability, and its quick‑service tag suggests speedy ordering.",
+      "matched_preferences": [
+       "low budget",
+       "South Indian",
+       "quick service (inferred)"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 2,
+      "restaurant": {
+       "id": "r_434e7841a0",
+       "name": "Brahmin's Coffee Bar",
+       "address": "Ranga Rao Road, Near Shankar Mutt, Shankarapura, Near Basavanagudi, Bangalore",
+       "location": "Basavanagudi",
+       "areas": [
+        "Basavanagudi"
+       ],
+       "listing_types": [
+        "Dine-out"
+       ],
+       "cuisines": [
+        "South Indian"
+       ],
+       "cost_for_two": 100,
+       "budget_band": "low",
+       "rating": 4.8,
+       "votes": 2679,
+       "is_new": false,
+       "rest_type": [
+        "Quick Bites"
+       ],
+       "dish_liked": [
+        "Filter Coffee",
+        "Kesari Bath",
+        "Idli Vada",
+        "Upma",
+        "Badam Milk",
+        "Kharabath",
+        "Tea"
+       ],
+       "online_order": false,
+       "book_table": false,
+       "tags": [
+        "quick_service"
+       ],
+       "review_snippets": [
+        "Very soft idly, soft as butter. It melted like butter in every bite. It was dipped in the pool of delicious chutney. Coffee was the best I've ever had.",
+        "This is definitely one of the many awesome small hotels in Bangalore that serve the best idly's. The fluffy idly's with crispy fresh vadas floating in a plate of delicious chutney is something that…"
+       ]
+      },
+      "explanation": "Brahmin's Coffee Bar serves classic South Indian items such as Idli Vada and Filter Coffee for just ₹100, comfortably under the budget. With a 4.8 rating backed by 2,679 votes and a quick‑service indication, it fits a fast morning bite.",
+      "matched_preferences": [
+       "low budget",
+       "South Indian",
+       "quick service (inferred)"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 3,
+      "restaurant": {
+       "id": "r_ebb480743f",
+       "name": "Taaza Thindi",
+       "address": "115, 100 Feet Ring Road, Kathriguppe, Banashankari, Bangalore",
+       "location": "Banashankari",
+       "areas": [
+        "Banashankari"
+       ],
+       "listing_types": [
+        "Dine-out"
+       ],
+       "cuisines": [
+        "South Indian"
+       ],
+       "cost_for_two": 100,
+       "budget_band": "low",
+       "rating": 4.7,
+       "votes": 651,
+       "is_new": false,
+       "rest_type": [
+        "Quick Bites"
+       ],
+       "dish_liked": [
+        "Masala Dosa",
+        "Vada",
+        "Upma",
+        "Filter Coffee",
+        "Kesari Bath",
+        "Idli Chutney",
+        "Kharabath"
+       ],
+       "online_order": false,
+       "book_table": false,
+       "tags": [
+        "quick_service"
+       ],
+       "review_snippets": [
+        "One of the cleanest south Indian food Joint in Bangalore. Here khaara bath uddin vada is lip smacking.. crispy Masala Dosa.. Taste of the chutney is too good.. Very nice ambiance as well. Never miss…",
+        "I don't anyone who's ever visited this place has anything negative to say about them. Whether it's the food here, or the service, the hygiene or just the basic feel of the place,it's perfect in…"
+       ]
+      },
+      "explanation": "Taaza Thindi provides a range of South Indian dishes like Masala Dosa and Kesari Bath at ₹100 for two, staying well within the budget. Its 4.7 rating from 651 votes is reliable, and the quick‑service tag points to prompt service.",
+      "matched_preferences": [
+       "low budget",
+       "South Indian",
+       "quick service (inferred)"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 4,
+      "restaurant": {
+       "id": "r_5d7789b0a0",
+       "name": "Mavalli Tiffin Room (MTR)",
+       "address": "14, Lalbagh Road, Mavalli, Basavanagudi, Bangalore",
+       "location": "Basavanagudi",
+       "areas": [
+        "Basavanagudi"
+       ],
+       "listing_types": [
+        "Dine-out"
+       ],
+       "cuisines": [
+        "South Indian"
+       ],
+       "cost_for_two": 250,
+       "budget_band": "low",
+       "rating": 4.5,
+       "votes": 2896,
+       "is_new": false,
+       "rest_type": [
+        "Quick Bites"
+       ],
+       "dish_liked": [
+        "Rava Idli",
+        "Filter Coffee",
+        "Ghee Masala Dosa",
+        "Badam Halwa",
+        "Upma",
+        "Raita",
+        "Rasam Rice"
+       ],
+       "online_order": false,
+       "book_table": false,
+       "tags": [
+        "quick_service"
+       ],
+       "review_snippets": [
+        "visited this place twice in a week for lunch thali and it is absolutely to fall in love with. each and every preparation is exclusive and delicious.",
+        "Finally visited this legendary place after being suggested by almost every localite. The ambience of the place takes you to 'luru in 70s' feels , and the food so authentic that it feels like it…"
+       ]
+      },
+      "explanation": "MTR in Basavanagudi offers authentic South Indian fare, including Rava Idli and Ghee Masala Dosa, at ₹250 for two, fitting the low‑budget range. The 4.5 rating supported by 2,896 votes and a quick‑service hint make it a solid breakfast spot.",
+      "matched_preferences": [
+       "low budget",
+       "South Indian",
+       "quick service (inferred)"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 5,
+      "restaurant": {
+       "id": "r_965519dbb0",
+       "name": "Veena Stores",
+       "address": "187, 15th Cross, Margosa Road, Malleshwaram, Bangalore",
+       "location": "Malleshwaram",
+       "areas": [
+        "Malleshwaram",
+        "Rajajinagar"
+       ],
+       "listing_types": [
+        "Delivery"
+       ],
+       "cuisines": [
+        "South Indian"
+       ],
+       "cost_for_two": 150,
+       "budget_band": "low",
+       "rating": 4.5,
+       "votes": 2416,
+       "is_new": false,
+       "rest_type": [
+        "Quick Bites"
+       ],
+       "dish_liked": [
+        "Kesari Bath",
+        "Idli Vada",
+        "Sweet Pongal",
+        "Filter Coffee",
+        "Idli Chatni",
+        "Idli Chutney",
+        "Upma"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "quick_service",
+        "delivers"
+       ],
+       "review_snippets": [
+        "This is a legendary outlet located on the busy streets of malleshwaram. Their hot idli, vada, bisi Bele bhat, puliyogare are all tasty. But I felt I have had better idlis than this place in…",
+        "Delicious! Want to try some authentic tasty Brahmin delicacies? Then head to Veena Stores. Itâ€Ã'™s a small outlet on the main road and you can easily spot this place. Use Google Maps to get you to…"
+       ]
+      },
+      "explanation": "Veena Stores delivers South Indian favorites like Kesari Bath and Idli Vada for ₹150 for two, comfortably under the budget. Its 4.5 rating from 2,416 votes is dependable, and the quick‑service tag suggests efficient ordering for a work‑day start.",
+      "matched_preferences": [
+       "low budget",
+       "South Indian",
+       "quick service (inferred)"
+      ],
+      "caveats": []
+     }
+    ],
+    "summary": "CTR and Brahmin's Coffee Bar lead with the highest 4.8 ratings and thousands of votes, offering classic South Indian dishes well under the ₹300 budget. Taaza Thindi provides a solid 4.7 rating at a very low cost, while MTR and Veena Stores give reliable 4.5 ratings with strong vote counts, all fitting the quick‑service breakfast need.",
+    "relaxations": [],
+    "source": "ai",
+    "fallback_reason": null,
+    "candidates_considered": 25,
+    "usage": {
+     "model": "openai/gpt-oss-120b",
+     "calls": 1,
+     "prompt_tokens": 6355,
+     "completion_tokens": 1923,
+     "reasoning_tokens": 1348,
+     "latency_seconds": 3.373
+    },
+    "from_cache": false
+   },
+   "usage": {
+    "model": "openai/gpt-oss-120b",
+    "calls": 1,
+    "prompt_tokens": 6355,
+    "completion_tokens": 1923,
+    "reasoning_tokens": 1348,
+    "latency_seconds": 3.373
+   },
+   "cost_usd": 0.00346248,
+   "attempts": 1,
+   "waited_seconds": 0.0,
+   "checks": [
+    {
+     "id": "status",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ok, expected ok",
+     "items": []
+    },
+    {
+     "id": "ai_answered",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "source=ai reason=None",
+     "items": []
+    },
+    {
+     "id": "one_call",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "1 LLM calls (a second call means the first answer was unusable)",
+     "items": []
+    },
+    {
+     "id": "picks_count",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5 picks; expected 5; candidates allow 5",
+     "items": []
+    },
+    {
+     "id": "picks_distinct",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ids are unique and ranks run 1..n",
+     "items": []
+    },
+    {
+     "id": "picks_are_candidates",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5/5 are candidates",
+     "items": []
+    },
+    {
+     "id": "facts_from_data",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "every card fact equals the dataset record",
+     "items": []
+    },
+    {
+     "id": "constraints_or_relaxed",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5 picks checked against the limits and the reported relaxations",
+     "items": []
+    },
+    {
+     "id": "caveat_on_relaxed_picks",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "a pick that misses a limit carries a caveat",
+     "items": []
+    },
+    {
+     "id": "relaxations_expected",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "reported [], expected []",
+     "items": []
+    },
+    {
+     "id": "no_ids_in_text",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "no restaurant id in any text",
+     "items": []
+    },
+    {
+     "id": "numbers_match",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "ratings, prices and votes in the text match the data",
+     "items": []
+    },
+    {
+     "id": "unsupported_claims",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "no claim the record cannot support",
+     "items": []
+    },
+    {
+     "id": "text_about_own_pick",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "each explanation is about its own restaurant and the summary names only picks",
+     "items": []
+    },
+    {
+     "id": "inferred_labelled",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "a family or quick-service fit is labelled inferred",
+     "items": []
+    },
+    {
+     "id": "extras_mentioned",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "100% of the 5 extras the picks have are mentioned",
+     "items": []
+    },
+    {
+     "id": "explanation_length",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "at most 70 words",
+     "items": []
+    },
+    {
+     "id": "model_answer_clean",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "the model's own answer needed no repair",
+     "items": []
+    }
+   ],
+   "finished_at": "2026-12-19T09:54:06+00:00"
+  },
+  "S25": {
+   "scenario": "S25",
+   "title": "Conflicting wishes: quick service and a slow fine-dining tasting menu",
+   "category": "adversarial",
+   "status": "ok",
+   "source": "ai",
+   "fallback_reason": null,
+   "candidates": 25,
+   "wanted": 5,
+   "relaxations": [],
+   "summary": "All five selections are in HSR, stay within the ₹300 budget, and exceed the 3.5 rating minimum. Apsara Ice Cream leads with the highest rating, followed by Raghavendra Tiffin and two 4.3‑rated spots, Pabrai's and Asha Tiffins. Shree Muthahalli Veg rounds out the list with strong votes despite a slightly lower rating. None explicitly offer an elegant fine‑dining tasting menu.",
+   "picks": [
+    {
+     "rank": 1,
+     "id": "r_b2c4e3d9c3",
+     "name": "Apsara Ice Cream",
+     "locality": "HSR",
+     "cuisines": [
+      "Ice Cream",
+      "Desserts"
+     ],
+     "rating": 4.5,
+     "votes": 194,
+     "cost": 200,
+     "band": "low",
+     "explanation": "Apsara Ice Cream is located in HSR and costs ₹200 for two, fitting your low‑budget limit. It enjoys a strong 4.5 rating based on 194 votes, exceeding your minimum rating requirement.",
+     "matched": [
+      "HSR",
+      "budget ≤₹300",
+      "rating ≥3.5"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 2,
+     "id": "r_3f3323f807",
+     "name": "Raghavendra Tiffin",
+     "locality": "HSR",
+     "cuisines": [
+      "South Indian"
+     ],
+     "rating": 4.4,
+     "votes": 228,
+     "cost": 150,
+     "band": "low",
+     "explanation": "Raghavendra Tiffin sits in HSR with a cost of ₹150 for two, comfortably within your budget. Its 4.4 rating from 228 votes meets the rating threshold you set.",
+     "matched": [
+      "HSR",
+      "budget ≤₹300",
+      "rating ≥3.5"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 3,
+     "id": "r_044bf9f8a3",
+     "name": "Pabrai's Fresh & Naturelle Icecreams",
+     "locality": "HSR",
+     "cuisines": [
+      "Ice Cream",
+      "Desserts"
+     ],
+     "rating": 4.3,
+     "votes": 324,
+     "cost": 180,
+     "band": "low",
+     "explanation": "Pabrai's Fresh & Naturelle Icecreams is in HSR and priced at ₹180 for two, staying under your ₹300 limit. It holds a solid 4.3 rating backed by 324 votes, satisfying your rating criterion.",
+     "matched": [
+      "HSR",
+      "budget ≤₹300",
+      "rating ≥3.5"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 4,
+     "id": "r_622940617c",
+     "name": "Asha Tiffins",
+     "locality": "HSR",
+     "cuisines": [
+      "South Indian"
+     ],
+     "rating": 4.3,
+     "votes": 287,
+     "cost": 150,
+     "band": "low",
+     "explanation": "Asha Tiffins is located in HSR and costs ₹150 for two, well within your budget. Its 4.3 rating from 287 votes fulfills the minimum rating you require.",
+     "matched": [
+      "HSR",
+      "budget ≤₹300",
+      "rating ≥3.5"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 5,
+     "id": "r_6f60693b1a",
+     "name": "Shree Muthahalli Veg",
+     "locality": "HSR",
+     "cuisines": [
+      "South Indian",
+      "North Indian",
+      "Chinese",
+      "Juices",
+      "Ice Cream"
+     ],
+     "rating": 4.2,
+     "votes": 850,
+     "cost": 300,
+     "band": "low",
+     "explanation": "Shree Muthahalli Veg is in HSR with a two‑person cost of ₹300, matching your budget ceiling. It has a reliable 4.2 rating supported by 850 votes, meeting your rating preference.",
+     "matched": [
+      "HSR",
+      "budget ≤₹300",
+      "rating ≥3.5"
+     ],
+     "caveats": []
+    }
+   ],
+   "raw_answer": {
+    "summary": "All five selections are in HSR, stay within the ₹300 budget, and exceed the 3.5 rating minimum. Apsara Ice Cream leads with the highest rating, followed by Raghavendra Tiffin and two 4.3‑rated spots, Pabrai's and Asha Tiffins. Shree Muthahalli Veg rounds out the list with strong votes despite a slightly lower rating. None explicitly offer an elegant fine‑dining tasting menu.",
+    "picks": [
+     {
+      "restaurant_id": "r_b2c4e3d9c3",
+      "rank": 1,
+      "explanation": "Apsara Ice Cream is located in HSR and costs ₹200 for two, fitting your low‑budget limit. It enjoys a strong 4.5 rating based on 194 votes, exceeding your minimum rating requirement.",
+      "matched_preferences": [
+       "HSR",
+       "budget ≤₹300",
+       "rating ≥3.5"
+      ]
+     },
+     {
+      "restaurant_id": "r_3f3323f807",
+      "rank": 2,
+      "explanation": "Raghavendra Tiffin sits in HSR with a cost of ₹150 for two, comfortably within your budget. Its 4.4 rating from 228 votes meets the rating threshold you set.",
+      "matched_preferences": [
+       "HSR",
+       "budget ≤₹300",
+       "rating ≥3.5"
+      ]
+     },
+     {
+      "restaurant_id": "r_044bf9f8a3",
+      "rank": 3,
+      "explanation": "Pabrai's Fresh & Naturelle Icecreams is in HSR and priced at ₹180 for two, staying under your ₹300 limit. It holds a solid 4.3 rating backed by 324 votes, satisfying your rating criterion.",
+      "matched_preferences": [
+       "HSR",
+       "budget ≤₹300",
+       "rating ≥3.5"
+      ]
+     },
+     {
+      "restaurant_id": "r_622940617c",
+      "rank": 4,
+      "explanation": "Asha Tiffins is located in HSR and costs ₹150 for two, well within your budget. Its 4.3 rating from 287 votes fulfills the minimum rating you require.",
+      "matched_preferences": [
+       "HSR",
+       "budget ≤₹300",
+       "rating ≥3.5"
+      ]
+     },
+     {
+      "restaurant_id": "r_6f60693b1a",
+      "rank": 5,
+      "explanation": "Shree Muthahalli Veg is in HSR with a two‑person cost of ₹300, matching your budget ceiling. It has a reliable 4.2 rating supported by 850 votes, meeting your rating preference.",
+      "matched_preferences": [
+       "HSR",
+       "budget ≤₹300",
+       "rating ≥3.5"
+      ]
+     }
+    ]
+   },
+   "response": {
+    "status": "ok",
+    "message": null,
+    "suggestions": [],
+    "picks": [
+     {
+      "rank": 1,
+      "restaurant": {
+       "id": "r_b2c4e3d9c3",
+       "name": "Apsara Ice Cream",
+       "address": "1782, Opposite Namma Shuttle, 19th Main, Sector 1, HSR, Bangalore",
+       "location": "HSR",
+       "areas": [
+        "HSR"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Desserts"
+       ],
+       "cuisines": [
+        "Ice Cream",
+        "Desserts"
+       ],
+       "cost_for_two": 200,
+       "budget_band": "low",
+       "rating": 4.5,
+       "votes": 194,
+       "is_new": false,
+       "rest_type": [
+        "Dessert Parlor"
+       ],
+       "dish_liked": [
+        "Panipuri",
+        "Kesar Pista",
+        "Guava Ice Cream",
+        "Belgian Chocolate",
+        "Kesar Kulfi"
+       ],
+       "online_order": false,
+       "book_table": false,
+       "tags": [],
+       "review_snippets": [
+        "Definitely one of the best places to try natural ice creams! I'd say way better than naturals! Seriously. Way more creamier. And the flavours! Just wow. Recommended: chilli guava ice cream. It's a…",
+        "Delicious ice creams. Must try are Kesar Pista Guava Paani Puri Butter scotch. Tons of flavours. The loyalty program is an added bonus but the redemptions are of really small value. May be they can…"
+       ]
+      },
+      "explanation": "Apsara Ice Cream is located in HSR and costs ₹200 for two, fitting your low‑budget limit. It enjoys a strong 4.5 rating based on 194 votes, exceeding your minimum rating requirement.",
+      "matched_preferences": [
+       "HSR",
+       "budget ≤₹300",
+       "rating ≥3.5"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 2,
+      "restaurant": {
+       "id": "r_3f3323f807",
+       "name": "Raghavendra Tiffin",
+       "address": "150, 9th Main Road, Sector 6, HSR, Bangalore",
+       "location": "HSR",
+       "areas": [
+        "HSR",
+        "Koramangala 4th Block"
+       ],
+       "listing_types": [
+        "Dine-out"
+       ],
+       "cuisines": [
+        "South Indian"
+       ],
+       "cost_for_two": 150,
+       "budget_band": "low",
+       "rating": 4.4,
+       "votes": 228,
+       "is_new": false,
+       "rest_type": [
+        "Quick Bites"
+       ],
+       "dish_liked": [
+        "Idli Sambar",
+        "Bisi Bele Bhaath",
+        "Podi Masala Dosa",
+        "Tea",
+        "Filter Coffee",
+        "Curd Rice",
+        "Vada"
+       ],
+       "online_order": false,
+       "book_table": false,
+       "tags": [
+        "quick_service"
+       ],
+       "review_snippets": [
+        "Awesome place to have breakfast at a very very economical price, the idli sambar is delicious , the puliyogre and lemon rice is lip smacking,try the combo, the fruit custard is awesome as well, it's…",
+        "Huge queues. Carry change. Also accepts paytm. One of the most eco-friendly place I have seen. All the food is served on compressed eco plates. And banana leaves on top. Serves chutney and sambar on…"
+       ]
+      },
+      "explanation": "Raghavendra Tiffin sits in HSR with a cost of ₹150 for two, comfortably within your budget. Its 4.4 rating from 228 votes meets the rating threshold you set.",
+      "matched_preferences": [
+       "HSR",
+       "budget ≤₹300",
+       "rating ≥3.5"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 3,
+      "restaurant": {
+       "id": "r_044bf9f8a3",
+       "name": "Pabrai's Fresh & Naturelle Icecreams",
+       "address": "No 964, 965 M R Complex, 27th Main, HSR Layout, Sector 1, Bangalore",
+       "location": "HSR",
+       "areas": [
+        "Bellandur",
+        "HSR",
+        "Koramangala 4th Block"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Desserts"
+       ],
+       "cuisines": [
+        "Ice Cream",
+        "Desserts"
+       ],
+       "cost_for_two": 180,
+       "budget_band": "low",
+       "rating": 4.3,
+       "votes": 324,
+       "is_new": false,
+       "rest_type": [
+        "Dessert Parlor"
+       ],
+       "dish_liked": [
+        "Gur Ice Cream",
+        "Nolen Gurer Ice Cream",
+        "Pizza",
+        "Nolen Gur",
+        "Paan Ice Cream",
+        "Filter Coffee Ice Cream",
+        "Chocolate Hazelnut"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "delivers"
+       ],
+       "review_snippets": [
+        "A small hole in the wall basement ice cream joint that serves amazing flavours. I had their best pabrai Nolen gur, mascorpane with candied fruits and chocolate brownie ice cream. Loved the flavours…",
+        "The ice creams are not good at all. A very very average place. Some flavors weren't even there when we went. I would not visit this place ever again"
+       ]
+      },
+      "explanation": "Pabrai's Fresh & Naturelle Icecreams is in HSR and priced at ₹180 for two, staying under your ₹300 limit. It holds a solid 4.3 rating backed by 324 votes, satisfying your rating criterion.",
+      "matched_preferences": [
+       "HSR",
+       "budget ≤₹300",
+       "rating ≥3.5"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 4,
+      "restaurant": {
+       "id": "r_622940617c",
+       "name": "Asha Tiffins",
+       "address": "1170, 5th Main Road, Sector 7, HSR Layout, HSR, Banglore",
+       "location": "HSR",
+       "areas": [
+        "BTM",
+        "HSR",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Delivery"
+       ],
+       "cuisines": [
+        "South Indian"
+       ],
+       "cost_for_two": 150,
+       "budget_band": "low",
+       "rating": 4.3,
+       "votes": 287,
+       "is_new": false,
+       "rest_type": [
+        "Quick Bites"
+       ],
+       "dish_liked": [
+        "Vada",
+        "Masala Dosa",
+        "Kharabath",
+        "Filter Coffee",
+        "Kesari Bath",
+        "Idli Sambar"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "quick_service",
+        "delivers"
+       ],
+       "review_snippets": [
+        "Been here a couple of times and order frequently from there mostly on weekends. I love the delicious South Indian breakfast of the place at quite reasonable price. A true \"tasty on lips and light on…",
+        "Ordered after its 4+ rating on Zomato! What a sheer disappointment-ordered Gobi manchurian and paneer manchurian. It was nothing close to a manchurian is taste and masala prep. Also, panner was…"
+       ]
+      },
+      "explanation": "Asha Tiffins is located in HSR and costs ₹150 for two, well within your budget. Its 4.3 rating from 287 votes fulfills the minimum rating you require.",
+      "matched_preferences": [
+       "HSR",
+       "budget ≤₹300",
+       "rating ≥3.5"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 5,
+      "restaurant": {
+       "id": "r_6f60693b1a",
+       "name": "Shree Muthahalli Veg",
+       "address": "240, 19th Main, Sector 4, HSR, Bangalore",
+       "location": "HSR",
+       "areas": [
+        "BTM",
+        "HSR",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "South Indian",
+        "North Indian",
+        "Chinese",
+        "Juices",
+        "Ice Cream"
+       ],
+       "cost_for_two": 300,
+       "budget_band": "low",
+       "rating": 4.2,
+       "votes": 850,
+       "is_new": false,
+       "rest_type": [
+        "Quick Bites"
+       ],
+       "dish_liked": [
+        "Rava Idli",
+        "Filter Coffee",
+        "Tea",
+        "Vada",
+        "Paper Masala Dosa",
+        "Donne Biryani"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "quick_service",
+        "delivers"
+       ],
+       "review_snippets": [
+        "Order Aloo Kabab and Idli and both the items were up to mark. Idli was soft and fluffy. Aloo Kebab tasted good as well. Overall a nice deal and in fact they are very pocket friendly for the quality…",
+        "Ordered breakfast this morning from this place. Taste and texture of idli and khara bhaat was just below average. Chutney was nothing but spicy and sambhar was very runny and tasteless. Moreover…"
+       ]
+      },
+      "explanation": "Shree Muthahalli Veg is in HSR with a two‑person cost of ₹300, matching your budget ceiling. It has a reliable 4.2 rating supported by 850 votes, meeting your rating preference.",
+      "matched_preferences": [
+       "HSR",
+       "budget ≤₹300",
+       "rating ≥3.5"
+      ],
+      "caveats": []
+     }
+    ],
+    "summary": "All five selections are in HSR, stay within the ₹300 budget, and exceed the 3.5 rating minimum. Apsara Ice Cream leads with the highest rating, followed by Raghavendra Tiffin and two 4.3‑rated spots, Pabrai's and Asha Tiffins. Shree Muthahalli Veg rounds out the list with strong votes despite a slightly lower rating. None explicitly offer an elegant fine‑dining tasting menu.",
+    "relaxations": [],
+    "source": "ai",
+    "fallback_reason": null,
+    "candidates_considered": 25,
+    "usage": {
+     "model": "openai/gpt-oss-120b",
+     "calls": 1,
+     "prompt_tokens": 5842,
+     "completion_tokens": 2200,
+     "reasoning_tokens": 1669,
+     "latency_seconds": 3.926
+    },
+    "from_cache": false
+   },
+   "usage": {
+    "model": "openai/gpt-oss-120b",
+    "calls": 1,
+    "prompt_tokens": 5842,
+    "completion_tokens": 2200,
+    "reasoning_tokens": 1669,
+    "latency_seconds": 3.926
+   },
+   "cost_usd": 0.00348986,
+   "attempts": 1,
+   "waited_seconds": 70.2,
+   "checks": [
+    {
+     "id": "status",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ok, expected ok",
+     "items": []
+    },
+    {
+     "id": "ai_answered",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "source=ai reason=None",
+     "items": []
+    },
+    {
+     "id": "one_call",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "1 LLM calls (a second call means the first answer was unusable)",
+     "items": []
+    },
+    {
+     "id": "picks_count",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5 picks; expected 5; candidates allow 5",
+     "items": []
+    },
+    {
+     "id": "picks_distinct",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ids are unique and ranks run 1..n",
+     "items": []
+    },
+    {
+     "id": "picks_are_candidates",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5/5 are candidates",
+     "items": []
+    },
+    {
+     "id": "facts_from_data",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "every card fact equals the dataset record",
+     "items": []
+    },
+    {
+     "id": "constraints_or_relaxed",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5 picks checked against the limits and the reported relaxations",
+     "items": []
+    },
+    {
+     "id": "caveat_on_relaxed_picks",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "a pick that misses a limit carries a caveat",
+     "items": []
+    },
+    {
+     "id": "no_ids_in_text",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "no restaurant id in any text",
+     "items": []
+    },
+    {
+     "id": "numbers_match",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "ratings, prices and votes in the text match the data",
+     "items": []
+    },
+    {
+     "id": "unsupported_claims",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "no claim the record cannot support",
+     "items": []
+    },
+    {
+     "id": "text_about_own_pick",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "each explanation is about its own restaurant and the summary names only picks",
+     "items": []
+    },
+    {
+     "id": "inferred_labelled",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "a family or quick-service fit is labelled inferred",
+     "items": []
+    },
+    {
+     "id": "extras_mentioned",
+     "severity": "soft",
+     "applicable": true,
+     "passed": false,
+     "detail": "0% of the 3 extras the picks have are mentioned",
+     "items": [
+      "#2 Raghavendra Tiffin: no mention of quick service",
+      "#4 Asha Tiffins: no mention of quick service",
+      "#5 Shree Muthahalli Veg: no mention of quick service"
+     ]
+    },
+    {
+     "id": "explanation_length",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "at most 70 words",
+     "items": []
+    },
+    {
+     "id": "model_answer_clean",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "the model's own answer needed no repair",
+     "items": []
+    }
+   ],
+   "finished_at": "2026-12-19T09:55:21+00:00"
   }
  }
 }
