@@ -14,8 +14,8 @@ The design documents are in [docs/](docs/): [ProblemStatement](docs/ProblemState
 
 All six phases of the implementation plan are done: setup, data ingestion, filtering and the rule-based baseline, LLM integration, the web interface, evaluation, and hardening and delivery. Known gaps:
 
-- Four of Phase 5's tuning experiments are still open because the Groq key's daily allowance was spent (see [Evaluation results](#evaluation-results)). The shipped defaults come from the experiments that did run.
-- Prompt version 2 has been checked on one scenario with the shipped model and on 15 with a smaller one, not on the full set.
+- One of Phase 5's tuning experiments (review snippets) is only partly run, and each of the others was run once, so small differences are noise (see [Evaluation results](#evaluation-results)). The shipped defaults are unchanged.
+- Prompt version 2 was checked on 15 scenarios with the shipped model: modestly better wording, not a fix.
 - Developed and tested on **Windows with Python 3.12 only**. macOS, Linux and Python 3.11 are expected to work (the code builds paths with `pathlib`, reads and writes UTF-8 explicitly, and Git fixes line endings; tests check this) but have not been tried.
 - Deployment is documented ([Deploying](#deploying-optional)) but was not carried out.
 
@@ -285,7 +285,17 @@ By hand against the rule-based baseline (10 scenarios, [tests/eval/ai_vs_baselin
 
 `gpt-oss-120b` against `gpt-oss-20b` (9 core scenarios): 20b is faster (3.7 s against 6.6 s) and cheaper, but explained the wrong restaurant in 3 of 9 (120b: 1 of 9) and sometimes returned fewer than 5 picks. **120b is the default.**
 
-**Not yet measured** (the key's allowance for the model was spent): effort `low`, 15 candidates, review snippets, prompt version 2 on the full set, and run-to-run variance for 120b. The commands are in the Phase 5 note of the implementation plan.
+**Experiments run 2026-12-19** (one run each, 9 core scenarios unless noted; against prompt version 2 at effort `medium`, K = 25):
+
+| | effort `low` | K = 15 |
+|---|---|---|
+| Hard checks | all pass | all pass |
+| Output tokens per request | 911 against 2,974 | 2,707 |
+| Seconds, cost per request | 3.7 s, $0.0019 against 6.3 s, $0.0034 | 4.4 s, $0.0029 |
+| Unsupported claims (of 9) | 1 against 3 | 1 |
+| Same places as the reference | 84% | 73% |
+
+Prompt version 2 on 15 scenarios: every hard check passed; the explanation was never about the wrong restaurant (version 1: 2 of 21); unsupported claims in 3 (version 1: 6 of 21). Effort `low` was no worse on these checks, 1.7 times faster and 44% cheaper, and would give about 43 uncached requests a day instead of about 30; it needs a repeat run before it becomes the default. K = 15 showed no clear gain. Review snippets ran on 4 of 7 scenarios and did not reduce unsupported claims. **Defaults unchanged.**
 
 ## Deploying (optional)
 

@@ -1,0 +1,2710 @@
+{
+ "meta": {
+  "name": "v2_snip",
+  "ai": true,
+  "settings": {
+   "llm_model": "openai/gpt-oss-120b",
+   "llm_effort": "medium",
+   "candidates_k": 25,
+   "results_n": 5,
+   "include_review_snippets": true,
+   "llm_max_completion_tokens": 8000,
+   "rating_prior_votes": 50.0
+  },
+  "prompt_version": "2",
+  "dataset_version": "ff57e963e55bfe79",
+  "started_at": "2026-12-19T06:18:24+00:00"
+ },
+ "results": {
+  "S05": {
+   "scenario": "S05",
+   "title": "HSR, medium, Chinese, delivery",
+   "category": "extras",
+   "status": "ok",
+   "source": "ai",
+   "fallback_reason": null,
+   "candidates": 25,
+   "wanted": 5,
+   "relaxations": [],
+   "summary": "Mughal Treat leads with family‑dining suitability, solid rating and decent vote count. Punjabi Nukkad Pure Veg follows thanks to its very high vote‑backed rating and quick‑service tag. Cinnamon and New Gongura Grand both offer family‑dining vibes with similar ratings, while Hotel Salam edges in with the top rating despite fewer reviews. All meet the Chinese, delivery and medium‑budget criteria.",
+   "picks": [
+    {
+     "rank": 1,
+     "id": "r_f8ff33fd64",
+     "name": "Mughal Treat",
+     "locality": "HSR",
+     "cuisines": [
+      "North Indian",
+      "Chinese",
+      "Mughlai"
+     ],
+     "rating": 4.0,
+     "votes": 437,
+     "cost": 600,
+     "band": "medium",
+     "explanation": "Mughal Treat serves Chinese cuisine, offers delivery in HSR and is tagged as family dining (inferred), suitable for ordering for a group of friends. It holds a reliable 4.0 rating from 437 votes and fits the medium budget.",
+     "matched": [
+      "Chinese",
+      "delivery",
+      "medium budget",
+      "family dining (inferred)"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 2,
+     "id": "r_0ac168c148",
+     "name": "Punjabi Nukkad Pure Veg",
+     "locality": "HSR",
+     "cuisines": [
+      "North Indian",
+      "Chinese",
+      "Juices"
+     ],
+     "rating": 4.0,
+     "votes": 795,
+     "cost": 500,
+     "band": "medium",
+     "explanation": "Punjabi Nukkad Pure Veg provides Chinese options, delivers to HSR and is marked quick service (inferred), which helps with larger orders. Its strong 4.0 rating backed by 795 votes stays well within the ₹301‑700 range.",
+     "matched": [
+      "Chinese",
+      "delivery",
+      "medium budget",
+      "quick service (inferred)"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 3,
+     "id": "r_58f45a7a5b",
+     "name": "Cinnamon",
+     "locality": "HSR",
+     "cuisines": [
+      "North Indian",
+      "Chinese",
+      "Biryani"
+     ],
+     "rating": 3.9,
+     "votes": 450,
+     "cost": 550,
+     "band": "medium",
+     "explanation": "Cinnamon offers Chinese dishes with delivery and is identified as family dining (inferred), making it group‑order friendly. It has a 3.9 rating from 450 votes and meets the medium‑budget requirement.",
+     "matched": [
+      "Chinese",
+      "delivery",
+      "medium budget",
+      "family dining (inferred)"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 4,
+     "id": "r_805316e212",
+     "name": "New Gongura Grand",
+     "locality": "HSR",
+     "cuisines": [
+      "Andhra",
+      "Biryani",
+      "North Indian",
+      "Chinese"
+     ],
+     "rating": 3.9,
+     "votes": 373,
+     "cost": 550,
+     "band": "medium",
+     "explanation": "New Gongura Grand delivers Chinese meals in HSR and carries a family dining (inferred) tag, ideal for a friends’ gathering. Its 3.9 rating from 373 votes aligns with the medium budget range.",
+     "matched": [
+      "Chinese",
+      "delivery",
+      "medium budget",
+      "family dining (inferred)"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 5,
+     "id": "r_60f0f207ba",
+     "name": "Hotel Salam",
+     "locality": "HSR",
+     "cuisines": [
+      "North Indian",
+      "Chinese",
+      "Biryani"
+     ],
+     "rating": 4.1,
+     "votes": 130,
+     "cost": 400,
+     "band": "medium",
+     "explanation": "Hotel Salam provides Chinese cuisine with delivery and a quick service (inferred) label, suitable for group orders. It boasts the highest rating of 4.1, though from 130 votes, and fits the ₹301‑700 budget.",
+     "matched": [
+      "Chinese",
+      "delivery",
+      "medium budget",
+      "quick service (inferred)"
+     ],
+     "caveats": []
+    }
+   ],
+   "raw_answer": {
+    "summary": "Mughal Treat leads with family‑dining suitability, solid rating and decent vote count. Punjabi Nukkad Pure Veg follows thanks to its very high vote‑backed rating and quick‑service tag. Cinnamon and New Gongura Grand both offer family‑dining vibes with similar ratings, while Hotel Salam edges in with the top rating despite fewer reviews. All meet the Chinese, delivery and medium‑budget criteria.",
+    "picks": [
+     {
+      "restaurant_id": "r_f8ff33fd64",
+      "rank": 1,
+      "explanation": "Mughal Treat serves Chinese cuisine, offers delivery in HSR and is tagged as family dining (inferred), suitable for ordering for a group of friends. It holds a reliable 4.0 rating from 437 votes and fits the medium budget.",
+      "matched_preferences": [
+       "Chinese",
+       "delivery",
+       "medium budget",
+       "family dining (inferred)"
+      ]
+     },
+     {
+      "restaurant_id": "r_0ac168c148",
+      "rank": 2,
+      "explanation": "Punjabi Nukkad Pure Veg provides Chinese options, delivers to HSR and is marked quick service (inferred), which helps with larger orders. Its strong 4.0 rating backed by 795 votes stays well within the ₹301‑700 range.",
+      "matched_preferences": [
+       "Chinese",
+       "delivery",
+       "medium budget",
+       "quick service (inferred)"
+      ]
+     },
+     {
+      "restaurant_id": "r_58f45a7a5b",
+      "rank": 3,
+      "explanation": "Cinnamon offers Chinese dishes with delivery and is identified as family dining (inferred), making it group‑order friendly. It has a 3.9 rating from 450 votes and meets the medium‑budget requirement.",
+      "matched_preferences": [
+       "Chinese",
+       "delivery",
+       "medium budget",
+       "family dining (inferred)"
+      ]
+     },
+     {
+      "restaurant_id": "r_805316e212",
+      "rank": 4,
+      "explanation": "New Gongura Grand delivers Chinese meals in HSR and carries a family dining (inferred) tag, ideal for a friends’ gathering. Its 3.9 rating from 373 votes aligns with the medium budget range.",
+      "matched_preferences": [
+       "Chinese",
+       "delivery",
+       "medium budget",
+       "family dining (inferred)"
+      ]
+     },
+     {
+      "restaurant_id": "r_60f0f207ba",
+      "rank": 5,
+      "explanation": "Hotel Salam provides Chinese cuisine with delivery and a quick service (inferred) label, suitable for group orders. It boasts the highest rating of 4.1, though from 130 votes, and fits the ₹301‑700 budget.",
+      "matched_preferences": [
+       "Chinese",
+       "delivery",
+       "medium budget",
+       "quick service (inferred)"
+      ]
+     }
+    ]
+   },
+   "response": {
+    "status": "ok",
+    "message": null,
+    "suggestions": [],
+    "picks": [
+     {
+      "rank": 1,
+      "restaurant": {
+       "id": "r_f8ff33fd64",
+       "name": "Mughal Treat",
+       "address": "Near KEB Power Station, 27th Main Road, 2nd Sector, HSR Layout, HSR, Bangalore",
+       "location": "HSR",
+       "areas": [
+        "HSR"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "North Indian",
+        "Chinese",
+        "Mughlai"
+       ],
+       "cost_for_two": 600,
+       "budget_band": "medium",
+       "rating": 4.0,
+       "votes": 437,
+       "is_new": false,
+       "rest_type": [
+        "Casual Dining"
+       ],
+       "dish_liked": [
+        "Charcoal Chicken",
+        "Biryani",
+        "Shawarma",
+        "Pulpy Grape Juice",
+        "Tandoori Chicken",
+        "Lime Soda",
+        "Seekh Kebab"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "family_dining",
+        "delivers"
+       ],
+       "review_snippets": [
+        "From this place through online order had chicken shawarma, guntur chicken curry, Biryani, lollipop, Naan and roti. Except Biryani all were fine in taste. Guntur chicken curry was delicious and…",
+        "You HAVE to try the paaya soup here! Pretty popular place in HSR and famous for its Charcoal chicken, lime soda combo. Even the mutton rogan Josh is too delicious to resist! Highly pocket friendly…"
+       ]
+      },
+      "explanation": "Mughal Treat serves Chinese cuisine, offers delivery in HSR and is tagged as family dining (inferred), suitable for ordering for a group of friends. It holds a reliable 4.0 rating from 437 votes and fits the medium budget.",
+      "matched_preferences": [
+       "Chinese",
+       "delivery",
+       "medium budget",
+       "family dining (inferred)"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 2,
+      "restaurant": {
+       "id": "r_0ac168c148",
+       "name": "Punjabi Nukkad Pure Veg",
+       "address": "112/1, Lakedew Residency, Haralur Main Road, HSR Post, HSR, Bangalore",
+       "location": "HSR",
+       "areas": [
+        "HSR",
+        "Sarjapur Road"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "North Indian",
+        "Chinese",
+        "Juices"
+       ],
+       "cost_for_two": 500,
+       "budget_band": "medium",
+       "rating": 4.0,
+       "votes": 795,
+       "is_new": false,
+       "rest_type": [
+        "Quick Bites"
+       ],
+       "dish_liked": [
+        "Lassi",
+        "Dal Makhani",
+        "Ajwaini Paratha",
+        "Mushroom Masala",
+        "Roti",
+        "Shahi Tukda",
+        "Shahi Paneer"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "quick_service",
+        "delivers"
+       ],
+       "review_snippets": [
+        "Small place for a quick vegetarian meal. Expect good food not ambience. The service guys are prompt and set the table nicely for a large audience Ambience :2/5 Food: 4/5 Service: 5/5",
+        "bad food.. zomato reviews for this place are definitely bought , they have a 4.0 rating with such bad food. I ate 2 spoons and left everything else."
+       ]
+      },
+      "explanation": "Punjabi Nukkad Pure Veg provides Chinese options, delivers to HSR and is marked quick service (inferred), which helps with larger orders. Its strong 4.0 rating backed by 795 votes stays well within the ₹301‑700 range.",
+      "matched_preferences": [
+       "Chinese",
+       "delivery",
+       "medium budget",
+       "quick service (inferred)"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 3,
+      "restaurant": {
+       "id": "r_58f45a7a5b",
+       "name": "Cinnamon",
+       "address": "78, Ground Floor, Right Wing, 11th Main, 14th Cross, Behind BDA Complex, HSR, Bangalore",
+       "location": "HSR",
+       "areas": [
+        "BTM",
+        "HSR",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "North Indian",
+        "Chinese",
+        "Biryani"
+       ],
+       "cost_for_two": 550,
+       "budget_band": "medium",
+       "rating": 3.9,
+       "votes": 450,
+       "is_new": false,
+       "rest_type": [
+        "Casual Dining"
+       ],
+       "dish_liked": [
+        "Raita",
+        "Tandoori Chicken",
+        "Egg Chilli",
+        "Hakka Noodles",
+        "Chicken Taka Tak",
+        "Palak Paneer",
+        "Veg Pulao"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "family_dining",
+        "delivers"
+       ],
+       "review_snippets": [
+        "The food in the restaurant truely matches with the zest of cinnamon wherein the food is aromatic as well as tasty , each and every variety is unique in itself and cannot be substituted by any dish…",
+        "This restaurant is so underrated. Maybe because of its location... But tbh they served the best food i have had in a long time. The pricing was reasonable and worth it... From starters till…"
+       ]
+      },
+      "explanation": "Cinnamon offers Chinese dishes with delivery and is identified as family dining (inferred), making it group‑order friendly. It has a 3.9 rating from 450 votes and meets the medium‑budget requirement.",
+      "matched_preferences": [
+       "Chinese",
+       "delivery",
+       "medium budget",
+       "family dining (inferred)"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 4,
+      "restaurant": {
+       "id": "r_805316e212",
+       "name": "New Gongura Grand",
+       "address": "1136, Above Andhra Bank, 17th Cross Road, Muneswara Nagar, Sector 7, HSR, Bangalore",
+       "location": "HSR",
+       "areas": [
+        "BTM",
+        "HSR",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Andhra",
+        "Biryani",
+        "North Indian",
+        "Chinese"
+       ],
+       "cost_for_two": 550,
+       "budget_band": "medium",
+       "rating": 3.9,
+       "votes": 373,
+       "is_new": false,
+       "rest_type": [
+        "Casual Dining"
+       ],
+       "dish_liked": [
+        "Andhra Thali",
+        "Chicken Lollipop",
+        "Mutton Biryani",
+        "Chicken Boneless Biryani",
+        "Andhra Meal",
+        "Hyderabadi Biryani",
+        "Raita"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "family_dining",
+        "delivers"
+       ],
+       "review_snippets": [
+        "Andhra cuisine has always held a very special place in my heart. Andhra meals especially, it not only fills your tummy but also warms your heart âÃƒÃ''¤ÃƒÃ'ƒÃƒÃ''ƒÃƒÃ'ƒÃƒ''¯ÃƒÃ''¸Ã'. One friend…",
+        "Food was really good nice pieces quantity is very less and quality is good pieces were more !!! Good food but spicy had for the first time good experience"
+       ]
+      },
+      "explanation": "New Gongura Grand delivers Chinese meals in HSR and carries a family dining (inferred) tag, ideal for a friends’ gathering. Its 3.9 rating from 373 votes aligns with the medium budget range.",
+      "matched_preferences": [
+       "Chinese",
+       "delivery",
+       "medium budget",
+       "family dining (inferred)"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 5,
+      "restaurant": {
+       "id": "r_60f0f207ba",
+       "name": "Hotel Salam",
+       "address": "38/3, Opposite Salarpuria Serenity, Mangamannapalya Main Road, Bommanahalli, HSR, Bangalore",
+       "location": "HSR",
+       "areas": [
+        "BTM",
+        "HSR",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "North Indian",
+        "Chinese",
+        "Biryani"
+       ],
+       "cost_for_two": 400,
+       "budget_band": "medium",
+       "rating": 4.1,
+       "votes": 130,
+       "is_new": false,
+       "rest_type": [
+        "Quick Bites"
+       ],
+       "dish_liked": [],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "quick_service",
+        "delivers"
+       ],
+       "review_snippets": [
+        "Well this place is well know for its beef dishes. This is one of the most sought-after beef places in HSR. I have tried their porotta, kushka, beef Biriyani, beef phaal, masala kabab and sheekh…"
+       ]
+      },
+      "explanation": "Hotel Salam provides Chinese cuisine with delivery and a quick service (inferred) label, suitable for group orders. It boasts the highest rating of 4.1, though from 130 votes, and fits the ₹301‑700 budget.",
+      "matched_preferences": [
+       "Chinese",
+       "delivery",
+       "medium budget",
+       "quick service (inferred)"
+      ],
+      "caveats": []
+     }
+    ],
+    "summary": "Mughal Treat leads with family‑dining suitability, solid rating and decent vote count. Punjabi Nukkad Pure Veg follows thanks to its very high vote‑backed rating and quick‑service tag. Cinnamon and New Gongura Grand both offer family‑dining vibes with similar ratings, while Hotel Salam edges in with the top rating despite fewer reviews. All meet the Chinese, delivery and medium‑budget criteria.",
+    "relaxations": [],
+    "source": "ai",
+    "fallback_reason": null,
+    "candidates_considered": 25,
+    "usage": {
+     "model": "openai/gpt-oss-120b",
+     "calls": 1,
+     "prompt_tokens": 5901,
+     "completion_tokens": 3672,
+     "reasoning_tokens": 3141,
+     "latency_seconds": 6.301
+    },
+    "from_cache": false
+   },
+   "usage": {
+    "model": "openai/gpt-oss-120b",
+    "calls": 1,
+    "prompt_tokens": 5901,
+    "completion_tokens": 3672,
+    "reasoning_tokens": 3141,
+    "latency_seconds": 6.301
+   },
+   "cost_usd": 0.00455445,
+   "attempts": 3,
+   "waited_seconds": 132.0,
+   "checks": [
+    {
+     "id": "status",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ok, expected ok",
+     "items": []
+    },
+    {
+     "id": "ai_answered",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "source=ai reason=None",
+     "items": []
+    },
+    {
+     "id": "one_call",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "1 LLM calls (a second call means the first answer was unusable)",
+     "items": []
+    },
+    {
+     "id": "picks_count",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5 picks; expected 5; candidates allow 5",
+     "items": []
+    },
+    {
+     "id": "picks_distinct",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ids are unique and ranks run 1..n",
+     "items": []
+    },
+    {
+     "id": "picks_are_candidates",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5/5 are candidates",
+     "items": []
+    },
+    {
+     "id": "facts_from_data",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "every card fact equals the dataset record",
+     "items": []
+    },
+    {
+     "id": "constraints_or_relaxed",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5 picks checked against the limits and the reported relaxations",
+     "items": []
+    },
+    {
+     "id": "caveat_on_relaxed_picks",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "a pick that misses a limit carries a caveat",
+     "items": []
+    },
+    {
+     "id": "relaxations_expected",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "reported [], expected []",
+     "items": []
+    },
+    {
+     "id": "no_ids_in_text",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "no restaurant id in any text",
+     "items": []
+    },
+    {
+     "id": "numbers_match",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "ratings, prices and votes in the text match the data",
+     "items": []
+    },
+    {
+     "id": "unsupported_claims",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "no claim the record cannot support",
+     "items": []
+    },
+    {
+     "id": "text_about_own_pick",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "each explanation is about its own restaurant and the summary names only picks",
+     "items": []
+    },
+    {
+     "id": "inferred_labelled",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "a family or quick-service fit is labelled inferred",
+     "items": []
+    },
+    {
+     "id": "extras_mentioned",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "100% of the 5 extras the picks have are mentioned",
+     "items": []
+    },
+    {
+     "id": "explanation_length",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "at most 70 words",
+     "items": []
+    },
+    {
+     "id": "model_answer_clean",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "the model's own answer needed no repair",
+     "items": []
+    }
+   ],
+   "finished_at": "2026-12-19T06:25:06+00:00"
+  },
+  "S10": {
+   "scenario": "S10",
+   "title": "Indiranagar, high budget, Continental, table booking",
+   "category": "extras",
+   "status": "ok",
+   "source": "ai",
+   "fallback_reason": null,
+   "candidates": 25,
+   "wanted": 5,
+   "relaxations": [],
+   "summary": "Tipsy Bull leads with the highest rating and strong vote count, followed by 1131 Bar + Kitchen and Lazy Suzy, both offering good votes and value. The Black Rabbit stands out for its spacious ambience and reliable rating, while Haute provides a top‑tier rating at a modest price, rounding out the top five picks for an anniversary dinner in Indiranagar.",
+   "picks": [
+    {
+     "rank": 1,
+     "id": "r_6b5e3a2b01",
+     "name": "Tipsy Bull - The Bar Exchange",
+     "locality": "Indiranagar",
+     "cuisines": [
+      "Chinese",
+      "Continental",
+      "North Indian",
+      "Mexican"
+     ],
+     "rating": 4.6,
+     "votes": 3173,
+     "cost": 1400,
+     "band": "high",
+     "explanation": "Tipsy Bull serves Continental cuisine, offers table booking, and a cool ambience praised in reviews. It has a rating of 4.6 from 3,173 votes and a cost for two of ₹1,400, making it a solid choice for an anniversary dinner.",
+     "matched": [
+      "Continental",
+      "table booking",
+      "high rating",
+      "many votes",
+      "mid-high budget"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 2,
+     "id": "r_e508089246",
+     "name": "1131 Bar + Kitchen",
+     "locality": "Indiranagar",
+     "cuisines": [
+      "Continental",
+      "Asian",
+      "Italian",
+      "North Indian"
+     ],
+     "rating": 4.4,
+     "votes": 2861,
+     "cost": 1500,
+     "band": "high",
+     "explanation": "1131 Bar + Kitchen provides Continental dishes, table booking and a lively ambience noted by diners. It holds a 4.4 rating with 2,861 votes and a ₹1,500 price point, fitting a celebratory meal.",
+     "matched": [
+      "Continental",
+      "table booking",
+      "high rating",
+      "many votes",
+      "mid-high budget"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 3,
+     "id": "r_94a73c96e9",
+     "name": "Lazy Suzy",
+     "locality": "Indiranagar",
+     "cuisines": [
+      "Cafe",
+      "Continental",
+      "Beverages",
+      "Burger",
+      "Desserts",
+      "Pizza",
+      "Bakery",
+      "European"
+     ],
+     "rating": 4.4,
+     "votes": 1262,
+     "cost": 1000,
+     "band": "high",
+     "explanation": "Lazy Suzy offers Continental options, table booking and a loved ambience according to reviews. Its 4.4 rating from 1,262 votes and ₹1,000 cost for two give good value for an anniversary outing.",
+     "matched": [
+      "Continental",
+      "table booking",
+      "high rating",
+      "good votes",
+      "value for money"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 4,
+     "id": "r_08fb4aa3eb",
+     "name": "The Black Rabbit",
+     "locality": "Indiranagar",
+     "cuisines": [
+      "Continental",
+      "Finger Food"
+     ],
+     "rating": 4.3,
+     "votes": 4239,
+     "cost": 1500,
+     "band": "high",
+     "explanation": "The Black Rabbit features Continental fare, table booking and a pleasant, uncrowded ambience praised by guests. It has a 4.3 rating backed by 4,239 votes and a ₹1,500 price, suitable for a special dinner.",
+     "matched": [
+      "Continental",
+      "table booking",
+      "solid rating",
+      "many votes",
+      "mid-high budget"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 5,
+     "id": "r_9e79530979",
+     "name": "Haute",
+     "locality": "Indiranagar",
+     "cuisines": [
+      "Continental",
+      "European",
+      "Asian",
+      "Seafood",
+      "Spanish"
+     ],
+     "rating": 4.5,
+     "votes": 117,
+     "cost": 1200,
+     "band": "high",
+     "explanation": "Haute delivers Continental cuisine with table booking and a strong 4.5 rating, though from only 117 votes. At ₹1,200 for two, it offers an upscale yet affordable setting for an anniversary meal.",
+     "matched": [
+      "Continental",
+      "table booking",
+      "high rating",
+      "mid-high budget"
+     ],
+     "caveats": []
+    }
+   ],
+   "raw_answer": {
+    "summary": "Tipsy Bull leads with the highest rating and strong vote count, followed by 1131 Bar + Kitchen and Lazy Suzy, both offering good votes and value. The Black Rabbit stands out for its spacious ambience and reliable rating, while Haute provides a top‑tier rating at a modest price, rounding out the top five picks for an anniversary dinner in Indiranagar.",
+    "picks": [
+     {
+      "restaurant_id": "r_6b5e3a2b01",
+      "rank": 1,
+      "explanation": "Tipsy Bull serves Continental cuisine, offers table booking, and a cool ambience praised in reviews. It has a rating of 4.6 from 3,173 votes and a cost for two of ₹1,400, making it a solid choice for an anniversary dinner.",
+      "matched_preferences": [
+       "Continental",
+       "table booking",
+       "high rating",
+       "many votes",
+       "mid-high budget"
+      ]
+     },
+     {
+      "restaurant_id": "r_e508089246",
+      "rank": 2,
+      "explanation": "1131 Bar + Kitchen provides Continental dishes, table booking and a lively ambience noted by diners. It holds a 4.4 rating with 2,861 votes and a ₹1,500 price point, fitting a celebratory meal.",
+      "matched_preferences": [
+       "Continental",
+       "table booking",
+       "high rating",
+       "many votes",
+       "mid-high budget"
+      ]
+     },
+     {
+      "restaurant_id": "r_94a73c96e9",
+      "rank": 3,
+      "explanation": "Lazy Suzy offers Continental options, table booking and a loved ambience according to reviews. Its 4.4 rating from 1,262 votes and ₹1,000 cost for two give good value for an anniversary outing.",
+      "matched_preferences": [
+       "Continental",
+       "table booking",
+       "high rating",
+       "good votes",
+       "value for money"
+      ]
+     },
+     {
+      "restaurant_id": "r_08fb4aa3eb",
+      "rank": 4,
+      "explanation": "The Black Rabbit features Continental fare, table booking and a pleasant, uncrowded ambience praised by guests. It has a 4.3 rating backed by 4,239 votes and a ₹1,500 price, suitable for a special dinner.",
+      "matched_preferences": [
+       "Continental",
+       "table booking",
+       "solid rating",
+       "many votes",
+       "mid-high budget"
+      ]
+     },
+     {
+      "restaurant_id": "r_9e79530979",
+      "rank": 5,
+      "explanation": "Haute delivers Continental cuisine with table booking and a strong 4.5 rating, though from only 117 votes. At ₹1,200 for two, it offers an upscale yet affordable setting for an anniversary meal.",
+      "matched_preferences": [
+       "Continental",
+       "table booking",
+       "high rating",
+       "mid-high budget"
+      ]
+     }
+    ]
+   },
+   "response": {
+    "status": "ok",
+    "message": null,
+    "suggestions": [],
+    "picks": [
+     {
+      "rank": 1,
+      "restaurant": {
+       "id": "r_6b5e3a2b01",
+       "name": "Tipsy Bull - The Bar Exchange",
+       "address": "2008, 2nd Floor, 100 Feet Road, Indiranagar, Bangalore",
+       "location": "Indiranagar",
+       "areas": [
+        "Indiranagar",
+        "Old Airport Road"
+       ],
+       "listing_types": [
+        "Dine-out",
+        "Drinks & nightlife",
+        "Pubs and bars"
+       ],
+       "cuisines": [
+        "Chinese",
+        "Continental",
+        "North Indian",
+        "Mexican"
+       ],
+       "cost_for_two": 1400,
+       "budget_band": "high",
+       "rating": 4.6,
+       "votes": 3173,
+       "is_new": false,
+       "rest_type": [
+        "Bar",
+        "Casual Dining"
+       ],
+       "dish_liked": [
+        "Cocktails",
+        "Peri Peri Chicken",
+        "Biryani",
+        "Mocktails",
+        "Pizza",
+        "Sangria",
+        "Chicken Dim Sum"
+       ],
+       "online_order": false,
+       "book_table": true,
+       "tags": [
+        "family_dining",
+        "table_booking"
+       ],
+       "review_snippets": [
+        "Visited this place for lunch along with office colleagues. Liked their ambience. Tried chicken wings which was tnagu and good but could be better. Their portions are really large for main course…",
+        "Just loved Tipsy bull! Everything here is set right. We were seated outside and the ambiance was cool. Their food menu as well as the live drinks menu on the app is extensive. Mr Santosh was very…"
+       ]
+      },
+      "explanation": "Tipsy Bull serves Continental cuisine, offers table booking, and a cool ambience praised in reviews. It has a rating of 4.6 from 3,173 votes and a cost for two of ₹1,400, making it a solid choice for an anniversary dinner.",
+      "matched_preferences": [
+       "Continental",
+       "table booking",
+       "high rating",
+       "many votes",
+       "mid-high budget"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 2,
+      "restaurant": {
+       "id": "r_e508089246",
+       "name": "1131 Bar + Kitchen",
+       "address": "100 Feet Road, HAL 2nd Stage, Indiranagar, Bangalore",
+       "location": "Indiranagar",
+       "areas": [
+        "Indiranagar",
+        "Old Airport Road"
+       ],
+       "listing_types": [
+        "Dine-out",
+        "Drinks & nightlife",
+        "Pubs and bars"
+       ],
+       "cuisines": [
+        "Continental",
+        "Asian",
+        "Italian",
+        "North Indian"
+       ],
+       "cost_for_two": 1500,
+       "budget_band": "high",
+       "rating": 4.4,
+       "votes": 2861,
+       "is_new": false,
+       "rest_type": [
+        "Bar",
+        "Casual Dining"
+       ],
+       "dish_liked": [
+        "Pizza",
+        "Chocolate Cake",
+        "Cocktails",
+        "Nachos",
+        "Sangria",
+        "Craft Beer",
+        "Mocktails"
+       ],
+       "online_order": false,
+       "book_table": true,
+       "tags": [
+        "family_dining",
+        "table_booking"
+       ],
+       "review_snippets": [
+        "We went here for team dinner, and tried a variety of snacks. Most failed to impress. The Afghani paneer was particularly tasteless. The nacho big plate was equally bad, sour cream was hard salsa was…",
+        "Good food Good service (Mr.Ram) Good Ambience and music Well maintained cleanliness Beer was good too Good place to go with friends for a casual dinner"
+       ]
+      },
+      "explanation": "1131 Bar + Kitchen provides Continental dishes, table booking and a lively ambience noted by diners. It holds a 4.4 rating with 2,861 votes and a ₹1,500 price point, fitting a celebratory meal.",
+      "matched_preferences": [
+       "Continental",
+       "table booking",
+       "high rating",
+       "many votes",
+       "mid-high budget"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 3,
+      "restaurant": {
+       "id": "r_94a73c96e9",
+       "name": "Lazy Suzy",
+       "address": "36, 80 Feet Road, Indiranagar, Bangalore",
+       "location": "Indiranagar",
+       "areas": [
+        "Indiranagar",
+        "Old Airport Road"
+       ],
+       "listing_types": [
+        "Cafes",
+        "Delivery",
+        "Desserts",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Cafe",
+        "Continental",
+        "Beverages",
+        "Burger",
+        "Desserts",
+        "Pizza",
+        "Bakery",
+        "European"
+       ],
+       "cost_for_two": 1000,
+       "budget_band": "high",
+       "rating": 4.4,
+       "votes": 1262,
+       "is_new": false,
+       "rest_type": [
+        "Cafe",
+        "Bakery"
+       ],
+       "dish_liked": [
+        "Hot Chocolate",
+        "Pizza",
+        "Sandwiches",
+        "Pancakes",
+        "Mushroom Pasta",
+        "Pasta Salad",
+        "Sandwich"
+       ],
+       "online_order": true,
+       "book_table": true,
+       "tags": [
+        "delivers",
+        "table_booking"
+       ],
+       "review_snippets": [
+        "Absolutely loved the ambience..the hot chocolate was amazing.....the best I have had. The eggs and the salad were pretty sumptuous too. Highly recommended....if you are in Bangalore, this is one…",
+        "Nice Relaxing cafe. Good for some brunch. Really liked the eggs benedict. The lamb burger was okay, we had asked them to add bacons which they forgot, and meat didn't taste that well. The herbed…"
+       ]
+      },
+      "explanation": "Lazy Suzy offers Continental options, table booking and a loved ambience according to reviews. Its 4.4 rating from 1,262 votes and ₹1,000 cost for two give good value for an anniversary outing.",
+      "matched_preferences": [
+       "Continental",
+       "table booking",
+       "high rating",
+       "good votes",
+       "value for money"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 4,
+      "restaurant": {
+       "id": "r_08fb4aa3eb",
+       "name": "The Black Rabbit",
+       "address": "770, Escape Hotel & Spa, 12th Main, 100 Feet Road, Indiranagar, Bangalore",
+       "location": "Indiranagar",
+       "areas": [
+        "Indiranagar",
+        "Old Airport Road"
+       ],
+       "listing_types": [
+        "Dine-out",
+        "Drinks & nightlife",
+        "Pubs and bars"
+       ],
+       "cuisines": [
+        "Continental",
+        "Finger Food"
+       ],
+       "cost_for_two": 1500,
+       "budget_band": "high",
+       "rating": 4.3,
+       "votes": 4239,
+       "is_new": false,
+       "rest_type": [
+        "Bar",
+        "Casual Dining"
+       ],
+       "dish_liked": [
+        "Burgers",
+        "Spicy Fries",
+        "Cosmopolitan",
+        "Cocktails",
+        "Peri Peri Chicken",
+        "Custard",
+        "Pepperoni Pizza"
+       ],
+       "online_order": false,
+       "book_table": true,
+       "tags": [
+        "family_dining",
+        "table_booking"
+       ],
+       "review_snippets": [
+        "Second visit here. And this time on Friday evening. Initially we were a little sceptical visiting this place, it being Friday evening expecting a huge crowd and also that our last visit was good but…",
+        "Food and ambience are good here. Not much crowded place. We ordered peri peri chicken,pizza and fries. Perfect flavours and well done meat. There were many options in coctails in menu. Cosmopolitan…"
+       ]
+      },
+      "explanation": "The Black Rabbit features Continental fare, table booking and a pleasant, uncrowded ambience praised by guests. It has a 4.3 rating backed by 4,239 votes and a ₹1,500 price, suitable for a special dinner.",
+      "matched_preferences": [
+       "Continental",
+       "table booking",
+       "solid rating",
+       "many votes",
+       "mid-high budget"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 5,
+      "restaurant": {
+       "id": "r_9e79530979",
+       "name": "Haute",
+       "address": "776, 1st Floor, 100 Feet Road, HAL 2nd Stage, Indiranagar, Bangalore",
+       "location": "Indiranagar",
+       "areas": [
+        "Indiranagar",
+        "Old Airport Road"
+       ],
+       "listing_types": [
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Continental",
+        "European",
+        "Asian",
+        "Seafood",
+        "Spanish"
+       ],
+       "cost_for_two": 1200,
+       "budget_band": "high",
+       "rating": 4.5,
+       "votes": 117,
+       "is_new": false,
+       "rest_type": [
+        "Casual Dining"
+       ],
+       "dish_liked": [
+        "Wine",
+        "Potato Salad",
+        "Risotto",
+        "Bibimbap",
+        "Lamb"
+       ],
+       "online_order": false,
+       "book_table": true,
+       "tags": [
+        "family_dining",
+        "table_booking"
+       ],
+       "review_snippets": []
+      },
+      "explanation": "Haute delivers Continental cuisine with table booking and a strong 4.5 rating, though from only 117 votes. At ₹1,200 for two, it offers an upscale yet affordable setting for an anniversary meal.",
+      "matched_preferences": [
+       "Continental",
+       "table booking",
+       "high rating",
+       "mid-high budget"
+      ],
+      "caveats": []
+     }
+    ],
+    "summary": "Tipsy Bull leads with the highest rating and strong vote count, followed by 1131 Bar + Kitchen and Lazy Suzy, both offering good votes and value. The Black Rabbit stands out for its spacious ambience and reliable rating, while Haute provides a top‑tier rating at a modest price, rounding out the top five picks for an anniversary dinner in Indiranagar.",
+    "relaxations": [],
+    "source": "ai",
+    "fallback_reason": null,
+    "candidates_considered": 25,
+    "usage": {
+     "model": "openai/gpt-oss-120b",
+     "calls": 1,
+     "prompt_tokens": 6120,
+     "completion_tokens": 2678,
+     "reasoning_tokens": 2146,
+     "latency_seconds": 4.907
+    },
+    "from_cache": false
+   },
+   "usage": {
+    "model": "openai/gpt-oss-120b",
+    "calls": 1,
+    "prompt_tokens": 6120,
+    "completion_tokens": 2678,
+    "reasoning_tokens": 2146,
+    "latency_seconds": 4.907
+   },
+   "cost_usd": 0.00392098,
+   "attempts": 1,
+   "waited_seconds": 80.9,
+   "checks": [
+    {
+     "id": "status",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ok, expected ok",
+     "items": []
+    },
+    {
+     "id": "ai_answered",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "source=ai reason=None",
+     "items": []
+    },
+    {
+     "id": "one_call",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "1 LLM calls (a second call means the first answer was unusable)",
+     "items": []
+    },
+    {
+     "id": "picks_count",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5 picks; expected 5; candidates allow 5",
+     "items": []
+    },
+    {
+     "id": "picks_distinct",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ids are unique and ranks run 1..n",
+     "items": []
+    },
+    {
+     "id": "picks_are_candidates",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5/5 are candidates",
+     "items": []
+    },
+    {
+     "id": "facts_from_data",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "every card fact equals the dataset record",
+     "items": []
+    },
+    {
+     "id": "constraints_or_relaxed",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5 picks checked against the limits and the reported relaxations",
+     "items": []
+    },
+    {
+     "id": "caveat_on_relaxed_picks",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "a pick that misses a limit carries a caveat",
+     "items": []
+    },
+    {
+     "id": "relaxations_expected",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "reported [], expected []",
+     "items": []
+    },
+    {
+     "id": "no_ids_in_text",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "no restaurant id in any text",
+     "items": []
+    },
+    {
+     "id": "numbers_match",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "ratings, prices and votes in the text match the data",
+     "items": []
+    },
+    {
+     "id": "unsupported_claims",
+     "severity": "zero",
+     "applicable": true,
+     "passed": false,
+     "detail": "no claim the record cannot support",
+     "items": [
+      "#1 Tipsy Bull - The Bar Exchange: 'anniversary' in: It has a rating of 4.6 from 3,173 votes and a cost for two of ₹1,400, making it a solid choice for an anniversary dinner.",
+      "#2 1131 Bar + Kitchen: 'lively' in: 1131 Bar + Kitchen provides Continental dishes, table booking and a lively ambience noted by diners.",
+      "#3 Lazy Suzy: 'anniversary' in: Its 4.4 rating from 1,262 votes and ₹1,000 cost for two give good value for an anniversary outing.",
+      "#5 Haute: 'anniversary' in: At ₹1,200 for two, it offers an upscale yet affordable setting for an anniversary meal.",
+      "summary: 'spacious' in: The Black Rabbit stands out for its spacious ambience and reliable rating, while Haute provides a top‑tier rating at a modest price, rounding out the top five picks for an anniversary dinner in Indiranagar.",
+      "summary: 'anniversary' in: The Black Rabbit stands out for its spacious ambience and reliable rating, while Haute provides a top‑tier rating at a modest price, rounding out the top five picks for an anniversary dinner in Indiranagar."
+     ]
+    },
+    {
+     "id": "text_about_own_pick",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "each explanation is about its own restaurant and the summary names only picks",
+     "items": []
+    },
+    {
+     "id": "inferred_labelled",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "a family or quick-service fit is labelled inferred",
+     "items": []
+    },
+    {
+     "id": "extras_mentioned",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "100% of the 5 extras the picks have are mentioned",
+     "items": []
+    },
+    {
+     "id": "cannot_confirm_said",
+     "severity": "soft",
+     "applicable": true,
+     "passed": false,
+     "detail": "the text says the data cannot confirm each wish",
+     "items": [
+      "anniversary dinner"
+     ]
+    },
+    {
+     "id": "explanation_length",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "at most 70 words",
+     "items": []
+    },
+    {
+     "id": "model_answer_clean",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "the model's own answer needed no repair",
+     "items": []
+    }
+   ],
+   "finished_at": "2026-12-19T06:26:32+00:00"
+  },
+  "S11": {
+   "scenario": "S11",
+   "title": "Koramangala (area), North Indian, family-friendly (search widened)",
+   "category": "extras",
+   "status": "ok",
+   "source": "ai",
+   "fallback_reason": null,
+   "candidates": 25,
+   "wanted": 5,
+   "relaxations": [
+    "Search widened from Koramangala to nearby areas: Koramangala 4th Block, Koramangala 5th Block, Koramangala 6th Block, Koramangala 7th Block, BTM, Jayanagar"
+   ],
+   "summary": "Meghana Foods in Koramangala 5th Block and Meghana Foods in Jayanagar lead with the highest ratings and strong vote counts, both flagged as family‑friendly. Gramin and Bathinda Junction also offer solid North Indian menus and good reliability, while Desipun rounds out the list despite a higher price. All fit the medium budget and location range.",
+   "picks": [
+    {
+     "rank": 1,
+     "id": "r_28794e03e9",
+     "name": "Meghana Foods",
+     "locality": "Koramangala 5th Block",
+     "cuisines": [
+      "Biryani",
+      "Seafood",
+      "Andhra",
+      "North Indian"
+     ],
+     "rating": 4.4,
+     "votes": 7238,
+     "cost": 600,
+     "band": "medium",
+     "explanation": "Offers North Indian dishes with a 4.4 rating backed by 7,238 votes, fitting the medium ₹301–700 budget. The family dining tag (inferred) suggests it’s family‑friendly. Caveat: located in Koramangala 5th Block (near Koramangala).",
+     "matched": [
+      "North Indian",
+      "medium budget",
+      "family-friendly (inferred)"
+     ],
+     "caveats": [
+      "In Koramangala 5th Block, near Koramangala"
+     ]
+    },
+    {
+     "rank": 2,
+     "id": "r_0c1f7db5c3",
+     "name": "Meghana Foods",
+     "locality": "Jayanagar",
+     "cuisines": [
+      "Biryani",
+      "Andhra",
+      "North Indian",
+      "Seafood"
+     ],
+     "rating": 4.5,
+     "votes": 4569,
+     "cost": 600,
+     "band": "medium",
+     "explanation": "Serves North Indian cuisine, rating 4.5 with 4,569 votes, within the ₹301–700 range. Family dining tag (inferred) indicates family‑friendly atmosphere. Caveat: situated in Jayanagar, near Koramangala.",
+     "matched": [
+      "North Indian",
+      "medium budget",
+      "family-friendly (inferred)"
+     ],
+     "caveats": [
+      "In Jayanagar, near Koramangala"
+     ]
+    },
+    {
+     "rank": 3,
+     "id": "r_adc27b5326",
+     "name": "Gramin",
+     "locality": "Koramangala 7th Block",
+     "cuisines": [
+      "North Indian"
+     ],
+     "rating": 4.3,
+     "votes": 3468,
+     "cost": 600,
+     "band": "medium",
+     "explanation": "North Indian menu, rating 4.3 from 3,468 votes, cost ₹600, fitting medium budget. Family dining tag (inferred) points to family‑friendly setting. Caveat: Koramangala 7th Block, near Koramangala.",
+     "matched": [
+      "North Indian",
+      "medium budget",
+      "family-friendly (inferred)"
+     ],
+     "caveats": [
+      "In Koramangala 7th Block, near Koramangala"
+     ]
+    },
+    {
+     "rank": 4,
+     "id": "r_4b6fa29000",
+     "name": "Bathinda Junction",
+     "locality": "Koramangala 5th Block",
+     "cuisines": [
+      "North Indian",
+      "Mughlai"
+     ],
+     "rating": 4.1,
+     "votes": 1251,
+     "cost": 600,
+     "band": "medium",
+     "explanation": "North Indian & Mughlai fare, rating 4.1 with 1,251 votes, cost ₹600, meeting budget. Family dining tag (inferred) suggests family‑friendly. Caveat: Koramangala 5th Block, near Koramangala.",
+     "matched": [
+      "North Indian",
+      "medium budget",
+      "family-friendly (inferred)"
+     ],
+     "caveats": [
+      "In Koramangala 5th Block, near Koramangala"
+     ]
+    },
+    {
+     "rank": 5,
+     "id": "r_29e5a28693",
+     "name": "Desipun",
+     "locality": "Koramangala 5th Block",
+     "cuisines": [
+      "North Indian"
+     ],
+     "rating": 4.2,
+     "votes": 350,
+     "cost": 700,
+     "band": "medium",
+     "explanation": "North Indian cuisine, rating 4.2 from 350 votes, cost ₹700 at top of budget, family dining tag (inferred) indicates family‑friendly. Caveat: Koramangala 5th Block, near Koramangala.",
+     "matched": [
+      "North Indian",
+      "medium budget",
+      "family-friendly (inferred)"
+     ],
+     "caveats": [
+      "In Koramangala 5th Block, near Koramangala"
+     ]
+    }
+   ],
+   "raw_answer": {
+    "summary": "Meghana Foods in Koramangala 5th Block and Meghana Foods in Jayanagar lead with the highest ratings and strong vote counts, both flagged as family‑friendly. Gramin and Bathinda Junction also offer solid North Indian menus and good reliability, while Desipun rounds out the list despite a higher price. All fit the medium budget and location range.",
+    "picks": [
+     {
+      "restaurant_id": "r_28794e03e9",
+      "rank": 1,
+      "explanation": "Offers North Indian dishes with a 4.4 rating backed by 7,238 votes, fitting the medium ₹301–700 budget. The family dining tag (inferred) suggests it’s family‑friendly. Caveat: located in Koramangala 5th Block (near Koramangala).",
+      "matched_preferences": [
+       "North Indian",
+       "medium budget",
+       "family-friendly (inferred)"
+      ]
+     },
+     {
+      "restaurant_id": "r_0c1f7db5c3",
+      "rank": 2,
+      "explanation": "Serves North Indian cuisine, rating 4.5 with 4,569 votes, within the ₹301–700 range. Family dining tag (inferred) indicates family‑friendly atmosphere. Caveat: situated in Jayanagar, near Koramangala.",
+      "matched_preferences": [
+       "North Indian",
+       "medium budget",
+       "family-friendly (inferred)"
+      ]
+     },
+     {
+      "restaurant_id": "r_adc27b5326",
+      "rank": 3,
+      "explanation": "North Indian menu, rating 4.3 from 3,468 votes, cost ₹600, fitting medium budget. Family dining tag (inferred) points to family‑friendly setting. Caveat: Koramangala 7th Block, near Koramangala.",
+      "matched_preferences": [
+       "North Indian",
+       "medium budget",
+       "family-friendly (inferred)"
+      ]
+     },
+     {
+      "restaurant_id": "r_4b6fa29000",
+      "rank": 4,
+      "explanation": "North Indian & Mughlai fare, rating 4.1 with 1,251 votes, cost ₹600, meeting budget. Family dining tag (inferred) suggests family‑friendly. Caveat: Koramangala 5th Block, near Koramangala.",
+      "matched_preferences": [
+       "North Indian",
+       "medium budget",
+       "family-friendly (inferred)"
+      ]
+     },
+     {
+      "restaurant_id": "r_29e5a28693",
+      "rank": 5,
+      "explanation": "North Indian cuisine, rating 4.2 from 350 votes, cost ₹700 at top of budget, family dining tag (inferred) indicates family‑friendly. Caveat: Koramangala 5th Block, near Koramangala.",
+      "matched_preferences": [
+       "North Indian",
+       "medium budget",
+       "family-friendly (inferred)"
+      ]
+     }
+    ]
+   },
+   "response": {
+    "status": "ok",
+    "message": null,
+    "suggestions": [],
+    "picks": [
+     {
+      "rank": 1,
+      "restaurant": {
+       "id": "r_28794e03e9",
+       "name": "Meghana Foods",
+       "address": "124, Near Jyothi Nivas College, 1st Cross, KHB Colony, Koramangala 5th Block, Bangalore",
+       "location": "Koramangala 5th Block",
+       "areas": [
+        "BTM",
+        "Jayanagar",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Biryani",
+        "Seafood",
+        "Andhra",
+        "North Indian"
+       ],
+       "cost_for_two": 600,
+       "budget_band": "medium",
+       "rating": 4.4,
+       "votes": 7238,
+       "is_new": false,
+       "rest_type": [
+        "Casual Dining"
+       ],
+       "dish_liked": [
+        "Chicken Boneless Biryani",
+        "Egg Curry",
+        "Andhra Biryani",
+        "Hyderabadi Biryani",
+        "Paneer Biryani",
+        "Buttermilk",
+        "Sea Food"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "family_dining",
+        "delivers"
+       ],
+       "review_snippets": [
+        "This is one of the best places in Bangalore for Biryani. Since last 9 years I have been having the biryani from here regularly. Boneless chicken biryani is my all time favorite. If you are a hard…",
+        "I have been visiting this place for the past 6 years. Sadly, the quality has only detoriated over the time. It was my go to place for biriyani and kebabs, now no more. They should hold onto their…"
+       ]
+      },
+      "explanation": "Offers North Indian dishes with a 4.4 rating backed by 7,238 votes, fitting the medium ₹301–700 budget. The family dining tag (inferred) suggests it’s family‑friendly. Caveat: located in Koramangala 5th Block (near Koramangala).",
+      "matched_preferences": [
+       "North Indian",
+       "medium budget",
+       "family-friendly (inferred)"
+      ],
+      "caveats": [
+       "In Koramangala 5th Block, near Koramangala"
+      ]
+     },
+     {
+      "rank": 2,
+      "restaurant": {
+       "id": "r_0c1f7db5c3",
+       "name": "Meghana Foods",
+       "address": "52, 1st Floor, 33rd Cross, 4th Block, Jayanagar, Bangalore",
+       "location": "Jayanagar",
+       "areas": [
+        "Banashankari",
+        "Basavanagudi",
+        "Jayanagar",
+        "JP Nagar"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Biryani",
+        "Andhra",
+        "North Indian",
+        "Seafood"
+       ],
+       "cost_for_two": 600,
+       "budget_band": "medium",
+       "rating": 4.5,
+       "votes": 4569,
+       "is_new": false,
+       "rest_type": [
+        "Casual Dining"
+       ],
+       "dish_liked": [
+        "Chicken Boneless Biryani",
+        "Hyderabadi Biryani",
+        "Paneer Biryani",
+        "Vegetable Biryani",
+        "Raita",
+        "Chicken Kebab",
+        "Lemon Chicken"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "family_dining",
+        "delivers"
+       ],
+       "review_snippets": [
+        "meghana biriyani should try if you are in bangalore.. so many time visited there and ordered also ... good quantity and quality of food with starters raita and curry .. no ambience .. good service..",
+        "This ever crowded place in Jayanagar attracts thousands of foodies everyday. Went here on a weekday for lunch. Had to wait for 15 min to get a table. Well, it was worth the wait. Biryani was great…"
+       ]
+      },
+      "explanation": "Serves North Indian cuisine, rating 4.5 with 4,569 votes, within the ₹301–700 range. Family dining tag (inferred) indicates family‑friendly atmosphere. Caveat: situated in Jayanagar, near Koramangala.",
+      "matched_preferences": [
+       "North Indian",
+       "medium budget",
+       "family-friendly (inferred)"
+      ],
+      "caveats": [
+       "In Jayanagar, near Koramangala"
+      ]
+     },
+     {
+      "rank": 3,
+      "restaurant": {
+       "id": "r_adc27b5326",
+       "name": "Gramin",
+       "address": "20, Ground Floor, Raheja Arcade, Koramangala, Koramangala 7th Block, Bangalore",
+       "location": "Koramangala 7th Block",
+       "areas": [
+        "BTM",
+        "Jayanagar",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "North Indian"
+       ],
+       "cost_for_two": 600,
+       "budget_band": "medium",
+       "rating": 4.3,
+       "votes": 3468,
+       "is_new": false,
+       "rest_type": [
+        "Casual Dining"
+       ],
+       "dish_liked": [
+        "Chaach",
+        "Bhindi Anardana",
+        "Thandai",
+        "Jal-jeera",
+        "Lunch Thali",
+        "Sweet Lassi",
+        "Crispy Babycorn"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "family_dining",
+        "delivers"
+       ],
+       "review_snippets": [
+        "Gramin Koramangala 7th block. Visited this place. Had Rajasthani thali, presentation and sitting arrangements of this restaurant was really unique and staff are very kind served with Good atticates…",
+        "Great place to have vegetarian authentic food. Mostly full but still you will get a table within 10 min. I ordered harabara kabab, malai kofta, bhindi. Everything was awesome and serve hot. Taste…"
+       ]
+      },
+      "explanation": "North Indian menu, rating 4.3 from 3,468 votes, cost ₹600, fitting medium budget. Family dining tag (inferred) points to family‑friendly setting. Caveat: Koramangala 7th Block, near Koramangala.",
+      "matched_preferences": [
+       "North Indian",
+       "medium budget",
+       "family-friendly (inferred)"
+      ],
+      "caveats": [
+       "In Koramangala 7th Block, near Koramangala"
+      ]
+     },
+     {
+      "rank": 4,
+      "restaurant": {
+       "id": "r_4b6fa29000",
+       "name": "Bathinda Junction",
+       "address": "#88.KK center Jyoti nivas collage road,Industrial Area, Koramangala 5th Block, Bangalore 560094",
+       "location": "Koramangala 5th Block",
+       "areas": [
+        "BTM",
+        "Jayanagar",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "North Indian",
+        "Mughlai"
+       ],
+       "cost_for_two": 600,
+       "budget_band": "medium",
+       "rating": 4.1,
+       "votes": 1251,
+       "is_new": false,
+       "rest_type": [
+        "Casual Dining"
+       ],
+       "dish_liked": [
+        "Butter Chicken",
+        "Kadhai Murgh",
+        "Rajma Chawal",
+        "Kadhai Paneer",
+        "Makke Ki Roti",
+        "Sweet Lassi",
+        "Dal Makhani"
+       ],
+       "online_order": true,
+       "book_table": true,
+       "tags": [
+        "family_dining",
+        "delivers",
+        "table_booking"
+       ],
+       "review_snippets": [
+        "Visit this place if you love rich Punjabi food and dhaba like ambience. The food is delicious . The humongous amount of butter and cream adds to the flavour. Must try: palak paneer, Punjabi Paneer…",
+        "Had ordered chole kulche combo for the dinner.the food is delicious.the paneer kulchau get is filling and tasty.plus u get 4 pieces of kulcha.so can definitely try chole kulche combo from here."
+       ]
+      },
+      "explanation": "North Indian & Mughlai fare, rating 4.1 with 1,251 votes, cost ₹600, meeting budget. Family dining tag (inferred) suggests family‑friendly. Caveat: Koramangala 5th Block, near Koramangala.",
+      "matched_preferences": [
+       "North Indian",
+       "medium budget",
+       "family-friendly (inferred)"
+      ],
+      "caveats": [
+       "In Koramangala 5th Block, near Koramangala"
+      ]
+     },
+     {
+      "rank": 5,
+      "restaurant": {
+       "id": "r_29e5a28693",
+       "name": "Desipun",
+       "address": "488, KHB Colony, 1st Cross, Opposite Krishna Temple, Koramangala 5th Block, Bangalore",
+       "location": "Koramangala 5th Block",
+       "areas": [
+        "BTM",
+        "Jayanagar",
+        "Koramangala 4th Block",
+        "Koramangala 5th Block",
+        "Koramangala 6th Block",
+        "Koramangala 7th Block"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "North Indian"
+       ],
+       "cost_for_two": 700,
+       "budget_band": "medium",
+       "rating": 4.2,
+       "votes": 350,
+       "is_new": false,
+       "rest_type": [
+        "Casual Dining"
+       ],
+       "dish_liked": [
+        "Paneer Tikka Masala",
+        "Lassi",
+        "Naan",
+        "Buttermilk",
+        "Soya Chaap",
+        "Aloo Paratha",
+        "Panneer Butter Masala"
+       ],
+       "online_order": true,
+       "book_table": true,
+       "tags": [
+        "family_dining",
+        "delivers",
+        "table_booking"
+       ],
+       "review_snippets": [
+        "Walked into Desipun with my friends as the name was very catchy, ordered for Soya chaap, Paneer Tikka, Garlic butter naan, Mutter paneer naan, palak kofta, Aloo palak and Dal makhni. The food was…",
+        "We went to Desipun to satiate our paratha and north indian food cravings last Sunday. We were not disappointed! The aloo paratha was very good, and so was the soya chaap and stuffed naan with…"
+       ]
+      },
+      "explanation": "North Indian cuisine, rating 4.2 from 350 votes, cost ₹700 at top of budget, family dining tag (inferred) indicates family‑friendly. Caveat: Koramangala 5th Block, near Koramangala.",
+      "matched_preferences": [
+       "North Indian",
+       "medium budget",
+       "family-friendly (inferred)"
+      ],
+      "caveats": [
+       "In Koramangala 5th Block, near Koramangala"
+      ]
+     }
+    ],
+    "summary": "Meghana Foods in Koramangala 5th Block and Meghana Foods in Jayanagar lead with the highest ratings and strong vote counts, both flagged as family‑friendly. Gramin and Bathinda Junction also offer solid North Indian menus and good reliability, while Desipun rounds out the list despite a higher price. All fit the medium budget and location range.",
+    "relaxations": [
+     {
+      "kind": "location",
+      "original": "Koramangala",
+      "relaxed": "Koramangala 4th Block, Koramangala 5th Block, Koramangala 6th Block, Koramangala 7th Block, BTM, Jayanagar",
+      "message": "Search widened from Koramangala to nearby areas: Koramangala 4th Block, Koramangala 5th Block, Koramangala 6th Block, Koramangala 7th Block, BTM, Jayanagar"
+     }
+    ],
+    "source": "ai",
+    "fallback_reason": null,
+    "candidates_considered": 25,
+    "usage": {
+     "model": "openai/gpt-oss-120b",
+     "calls": 1,
+     "prompt_tokens": 6890,
+     "completion_tokens": 5000,
+     "reasoning_tokens": 4448,
+     "latency_seconds": 7.79
+    },
+    "from_cache": false
+   },
+   "usage": {
+    "model": "openai/gpt-oss-120b",
+    "calls": 1,
+    "prompt_tokens": 6890,
+    "completion_tokens": 5000,
+    "reasoning_tokens": 4448,
+    "latency_seconds": 7.79
+   },
+   "cost_usd": 0.005823700000000001,
+   "attempts": 1,
+   "waited_seconds": 74.5,
+   "checks": [
+    {
+     "id": "status",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ok, expected ok",
+     "items": []
+    },
+    {
+     "id": "ai_answered",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "source=ai reason=None",
+     "items": []
+    },
+    {
+     "id": "one_call",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "1 LLM calls (a second call means the first answer was unusable)",
+     "items": []
+    },
+    {
+     "id": "picks_count",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5 picks; expected 5; candidates allow 5",
+     "items": []
+    },
+    {
+     "id": "picks_distinct",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ids are unique and ranks run 1..n",
+     "items": []
+    },
+    {
+     "id": "picks_are_candidates",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5/5 are candidates",
+     "items": []
+    },
+    {
+     "id": "facts_from_data",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "every card fact equals the dataset record",
+     "items": []
+    },
+    {
+     "id": "constraints_or_relaxed",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5 picks checked against the limits and the reported relaxations",
+     "items": []
+    },
+    {
+     "id": "caveat_on_relaxed_picks",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "a pick that misses a limit carries a caveat",
+     "items": []
+    },
+    {
+     "id": "relaxations_expected",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "reported ['location'], expected ['location']",
+     "items": []
+    },
+    {
+     "id": "no_ids_in_text",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "no restaurant id in any text",
+     "items": []
+    },
+    {
+     "id": "numbers_match",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "ratings, prices and votes in the text match the data",
+     "items": []
+    },
+    {
+     "id": "unsupported_claims",
+     "severity": "zero",
+     "applicable": true,
+     "passed": false,
+     "detail": "no claim the record cannot support",
+     "items": [
+      "#2 Meghana Foods: 'atmosphere' in: Family dining tag (inferred) indicates family‑friendly atmosphere."
+     ]
+    },
+    {
+     "id": "text_about_own_pick",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "each explanation is about its own restaurant and the summary names only picks",
+     "items": []
+    },
+    {
+     "id": "inferred_labelled",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "a family or quick-service fit is labelled inferred",
+     "items": []
+    },
+    {
+     "id": "extras_mentioned",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "100% of the 5 extras the picks have are mentioned",
+     "items": []
+    },
+    {
+     "id": "explanation_length",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "at most 70 words",
+     "items": []
+    },
+    {
+     "id": "model_answer_clean",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "the model's own answer needed no repair",
+     "items": []
+    }
+   ],
+   "finished_at": "2026-12-19T06:27:54+00:00"
+  },
+  "S12": {
+   "scenario": "S12",
+   "title": "Marathahalli, family-friendly and quick service, kids' football",
+   "category": "extras",
+   "status": "ok",
+   "source": "ai",
+   "fallback_reason": null,
+   "candidates": 25,
+   "wanted": 5,
+   "relaxations": [],
+   "summary": "Onesta leads with the highest rating and many votes, offering a family‑friendly casual setting at a medium price. Meghana Foods Grand follows, combining strong ratings, family‑dining vibe, and similar pricing. Leon Grill and 9D Foods provide quick‑service options ideal for speedy meals, while East Delicious rounds out the list with a family‑friendly ambience and solid value.",
+   "picks": [
+    {
+     "rank": 1,
+     "id": "r_c60cd5aff8",
+     "name": "Onesta",
+     "locality": "Marathahalli",
+     "cuisines": [
+      "Pizza",
+      "Cafe",
+      "Italian"
+     ],
+     "rating": 4.6,
+     "votes": 2906,
+     "cost": 600,
+     "band": "medium",
+     "explanation": "Onesta scores 4.6 from 2,906 votes and costs ₹600 for two, fitting the medium budget. Its casual‑dining setting and family‑friendly (inferred) vibe make it ideal after a kids’ football match.",
+     "matched": [
+      "family-friendly (inferred)",
+      "casual dining",
+      "medium budget"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 2,
+     "id": "r_d6fb4884c1",
+     "name": "Meghana Foods Grand",
+     "locality": "Marathahalli",
+     "cuisines": [
+      "Biryani",
+      "Andhra",
+      "North Indian",
+      "Seafood"
+     ],
+     "rating": 4.2,
+     "votes": 3367,
+     "cost": 600,
+     "band": "medium",
+     "explanation": "Meghana Foods Grand has a 4.2 rating based on 3,367 votes and a ₹600 price tag, staying within the medium budget. The restaurant’s family‑dining tag (inferred) and casual‑dining style suit a relaxed family meal.",
+     "matched": [
+      "family-friendly (inferred)",
+      "casual dining",
+      "medium budget"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 3,
+     "id": "r_0da4c6a0a3",
+     "name": "Leon Grill",
+     "locality": "Marathahalli",
+     "cuisines": [
+      "Turkish",
+      "Arabian",
+      "Fast Food",
+      "Salad",
+      "Healthy Food",
+      "Desserts"
+     ],
+     "rating": 4.1,
+     "votes": 671,
+     "cost": 450,
+     "band": "medium",
+     "explanation": "Leon Grill offers a 4.1 rating from 671 votes and costs ₹450 for two, fitting the budget. Its quick‑service tag (inferred) and fast‑bites format provide speedy meals suitable for after‑match cravings.",
+     "matched": [
+      "quick service (inferred)",
+      "casual dining",
+      "medium budget"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 4,
+     "id": "r_1dac7cd445",
+     "name": "9D Foods",
+     "locality": "Marathahalli",
+     "cuisines": [
+      "North Indian",
+      "Street Food"
+     ],
+     "rating": 4.1,
+     "votes": 461,
+     "cost": 400,
+     "band": "medium",
+     "explanation": "9D Foods rates 4.1 from 461 votes and costs ₹400 for two, well inside the budget. The quick‑service (inferred) tag and its quick‑bites type make it a convenient choice for a casual family outing.",
+     "matched": [
+      "quick service (inferred)",
+      "casual dining",
+      "medium budget"
+     ],
+     "caveats": []
+    },
+    {
+     "rank": 5,
+     "id": "r_ee1cf971ed",
+     "name": "East Delicious",
+     "locality": "Marathahalli",
+     "cuisines": [
+      "Chinese",
+      "Thai"
+     ],
+     "rating": 4.0,
+     "votes": 501,
+     "cost": 600,
+     "band": "medium",
+     "explanation": "East Delicious has a 4.0 rating with 501 votes and a ₹600 price, matching the medium budget. Its family‑dining tag (inferred) and casual‑dining ambience suit a relaxed meal after the kids’ match.",
+     "matched": [
+      "family-friendly (inferred)",
+      "casual dining",
+      "medium budget"
+     ],
+     "caveats": []
+    }
+   ],
+   "raw_answer": {
+    "summary": "Onesta leads with the highest rating and many votes, offering a family‑friendly casual setting at a medium price. Meghana Foods Grand follows, combining strong ratings, family‑dining vibe, and similar pricing. Leon Grill and 9D Foods provide quick‑service options ideal for speedy meals, while East Delicious rounds out the list with a family‑friendly ambience and solid value.",
+    "picks": [
+     {
+      "restaurant_id": "r_c60cd5aff8",
+      "rank": 1,
+      "explanation": "Onesta scores 4.6 from 2,906 votes and costs ₹600 for two, fitting the medium budget. Its casual‑dining setting and family‑friendly (inferred) vibe make it ideal after a kids’ football match.",
+      "matched_preferences": [
+       "family-friendly (inferred)",
+       "casual dining",
+       "medium budget"
+      ]
+     },
+     {
+      "restaurant_id": "r_d6fb4884c1",
+      "rank": 2,
+      "explanation": "Meghana Foods Grand has a 4.2 rating based on 3,367 votes and a ₹600 price tag, staying within the medium budget. The restaurant’s family‑dining tag (inferred) and casual‑dining style suit a relaxed family meal.",
+      "matched_preferences": [
+       "family-friendly (inferred)",
+       "casual dining",
+       "medium budget"
+      ]
+     },
+     {
+      "restaurant_id": "r_0da4c6a0a3",
+      "rank": 3,
+      "explanation": "Leon Grill offers a 4.1 rating from 671 votes and costs ₹450 for two, fitting the budget. Its quick‑service tag (inferred) and fast‑bites format provide speedy meals suitable for after‑match cravings.",
+      "matched_preferences": [
+       "quick service (inferred)",
+       "casual dining",
+       "medium budget"
+      ]
+     },
+     {
+      "restaurant_id": "r_1dac7cd445",
+      "rank": 4,
+      "explanation": "9D Foods rates 4.1 from 461 votes and costs ₹400 for two, well inside the budget. The quick‑service (inferred) tag and its quick‑bites type make it a convenient choice for a casual family outing.",
+      "matched_preferences": [
+       "quick service (inferred)",
+       "casual dining",
+       "medium budget"
+      ]
+     },
+     {
+      "restaurant_id": "r_ee1cf971ed",
+      "rank": 5,
+      "explanation": "East Delicious has a 4.0 rating with 501 votes and a ₹600 price, matching the medium budget. Its family‑dining tag (inferred) and casual‑dining ambience suit a relaxed meal after the kids’ match.",
+      "matched_preferences": [
+       "family-friendly (inferred)",
+       "casual dining",
+       "medium budget"
+      ]
+     }
+    ]
+   },
+   "response": {
+    "status": "ok",
+    "message": null,
+    "suggestions": [],
+    "picks": [
+     {
+      "rank": 1,
+      "restaurant": {
+       "id": "r_c60cd5aff8",
+       "name": "Onesta",
+       "address": "90/3, Opposite Innovative Multiplex, Beside World of Titan, Outer Ring Road, Marathahalli, Bangalore",
+       "location": "Marathahalli",
+       "areas": [
+        "Brookefield",
+        "Marathahalli"
+       ],
+       "listing_types": [
+        "Cafes",
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Pizza",
+        "Cafe",
+        "Italian"
+       ],
+       "cost_for_two": 600,
+       "budget_band": "medium",
+       "rating": 4.6,
+       "votes": 2906,
+       "is_new": false,
+       "rest_type": [
+        "Casual Dining",
+        "Cafe"
+       ],
+       "dish_liked": [
+        "Ricotta Ravioli",
+        "Pasta",
+        "Bbq Chicken Pizza",
+        "Butter Chicken Pizza",
+        "Farmhouse Pizza",
+        "Mojito",
+        "Barbeque Chicken Pizza"
+       ],
+       "online_order": true,
+       "book_table": true,
+       "tags": [
+        "family_dining",
+        "delivers",
+        "table_booking"
+       ],
+       "review_snippets": [
+        "A good place indeed. The seating area coverage is good . Hang out friends would be a good option here. Coming to food they provide is good . I wouldn't say it is yummilicious cause there is more…",
+        "I have been there almost 10 times this place is full of pizza's and desserts and the varieties of desserts is really a good thing. Those cheesecakes are the best cheesecakes I ever had. They have…"
+       ]
+      },
+      "explanation": "Onesta scores 4.6 from 2,906 votes and costs ₹600 for two, fitting the medium budget. Its casual‑dining setting and family‑friendly (inferred) vibe make it ideal after a kids’ football match.",
+      "matched_preferences": [
+       "family-friendly (inferred)",
+       "casual dining",
+       "medium budget"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 2,
+      "restaurant": {
+       "id": "r_d6fb4884c1",
+       "name": "Meghana Foods Grand",
+       "address": "90/4, Above Sony Centre, Opposite Park Plaza, Outer Ring Road, Marathahalli, Bangalore",
+       "location": "Marathahalli",
+       "areas": [
+        "Bellandur",
+        "Brookefield",
+        "Marathahalli"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Biryani",
+        "Andhra",
+        "North Indian",
+        "Seafood"
+       ],
+       "cost_for_two": 600,
+       "budget_band": "medium",
+       "rating": 4.2,
+       "votes": 3367,
+       "is_new": false,
+       "rest_type": [
+        "Casual Dining"
+       ],
+       "dish_liked": [
+        "Andhra Thali",
+        "Veg Thali",
+        "Lollipop Biryani",
+        "Chicken Boneless Biryani",
+        "Hyderabadi Biryani",
+        "Mutton Biryani",
+        "Vegetable Biryani"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "family_dining",
+        "delivers"
+       ],
+       "review_snippets": [
+        "Well, the biryani here is awesome. I have been to this place multiple times and kind of addicted to their mutton keema biryani and chicken biryani. The flavor here is different from other…",
+        "This place is definitely great for anyone who loves biryani. But for anyone not interested in eating biryani, not much to look forward too. I tried their special boneless and normal leg piece…"
+       ]
+      },
+      "explanation": "Meghana Foods Grand has a 4.2 rating based on 3,367 votes and a ₹600 price tag, staying within the medium budget. The restaurant’s family‑dining tag (inferred) and casual‑dining style suit a relaxed family meal.",
+      "matched_preferences": [
+       "family-friendly (inferred)",
+       "casual dining",
+       "medium budget"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 3,
+      "restaurant": {
+       "id": "r_0da4c6a0a3",
+       "name": "Leon Grill",
+       "address": "90/3, Opposite Innovative Multiplex, Outer Ring Road, Marathahalli, Bangalore",
+       "location": "Marathahalli",
+       "areas": [
+        "Brookefield",
+        "Marathahalli"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Turkish",
+        "Arabian",
+        "Fast Food",
+        "Salad",
+        "Healthy Food",
+        "Desserts"
+       ],
+       "cost_for_two": 450,
+       "budget_band": "medium",
+       "rating": 4.1,
+       "votes": 671,
+       "is_new": false,
+       "rest_type": [
+        "Quick Bites"
+       ],
+       "dish_liked": [
+        "Burgers",
+        "Fries",
+        "Peri Peri Wings",
+        "Chicken Jumbo Burger",
+        "Salads",
+        "Jumbo Royale Burger",
+        "Peri Peri Chicken"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "quick_service",
+        "delivers"
+       ],
+       "review_snippets": [
+        "Always happy to visit to Leon grill. I visited their Indira Nagar, marathalli And HSR branches. Here Iam writing about my experience with marathalli branch. Pretty spacious and cool theme. Though…",
+        "I ordered paneer Piri Piri sauce burger which was really fully loaded and yummy the sauces were so tasty reminding of comfort food. The second thing I ordered was a chicken salad with Piri Piri…"
+       ]
+      },
+      "explanation": "Leon Grill offers a 4.1 rating from 671 votes and costs ₹450 for two, fitting the budget. Its quick‑service tag (inferred) and fast‑bites format provide speedy meals suitable for after‑match cravings.",
+      "matched_preferences": [
+       "quick service (inferred)",
+       "casual dining",
+       "medium budget"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 4,
+      "restaurant": {
+       "id": "r_1dac7cd445",
+       "name": "9D Foods",
+       "address": "8, Ground Floor, KRTI Building, SGR Dental College Road, Munnekolala, Marathahalli, Bangalore",
+       "location": "Marathahalli",
+       "areas": [
+        "Brookefield",
+        "Marathahalli"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "North Indian",
+        "Street Food"
+       ],
+       "cost_for_two": 400,
+       "budget_band": "medium",
+       "rating": 4.1,
+       "votes": 461,
+       "is_new": false,
+       "rest_type": [
+        "Quick Bites"
+       ],
+       "dish_liked": [
+        "Kheer",
+        "Paneer Chatpata",
+        "Mango Lassi",
+        "Thali",
+        "Paratha",
+        "Gulab Jamun",
+        "Buttermilk"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "quick_service",
+        "delivers"
+       ],
+       "review_snippets": [
+        "This is review for delivery. The quality of food is good. Chapathi and paratha are great. Rice is dry. Dal and bindhi is good too. Chola poori is good but the subji is way too oily. The quality is…",
+        "Saw the high ratings and decided to order double egg Hakka noodles + chili chicken from here. The quantity was good however the noodles were loaded with chiliâ€Ã'™s! The chili chicken tasted okay…"
+       ]
+      },
+      "explanation": "9D Foods rates 4.1 from 461 votes and costs ₹400 for two, well inside the budget. The quick‑service (inferred) tag and its quick‑bites type make it a convenient choice for a casual family outing.",
+      "matched_preferences": [
+       "quick service (inferred)",
+       "casual dining",
+       "medium budget"
+      ],
+      "caveats": []
+     },
+     {
+      "rank": 5,
+      "restaurant": {
+       "id": "r_ee1cf971ed",
+       "name": "East Delicious",
+       "address": "A-3, 43/3, Sai Temple Road, Near Family Mall, Kundalahalli Gate, Marathahalli, Bangalore",
+       "location": "Marathahalli",
+       "areas": [
+        "Brookefield",
+        "Marathahalli"
+       ],
+       "listing_types": [
+        "Delivery",
+        "Dine-out"
+       ],
+       "cuisines": [
+        "Chinese",
+        "Thai"
+       ],
+       "cost_for_two": 600,
+       "budget_band": "medium",
+       "rating": 4.0,
+       "votes": 501,
+       "is_new": false,
+       "rest_type": [
+        "Casual Dining"
+       ],
+       "dish_liked": [
+        "Noodles",
+        "Momos",
+        "Chicken Dumplings",
+        "Chicken Momo",
+        "Chowmein",
+        "Honey Chilli Potatoes",
+        "Thukpa"
+       ],
+       "online_order": true,
+       "book_table": false,
+       "tags": [
+        "family_dining",
+        "delivers"
+       ],
+       "review_snippets": [
+        "My all time favorite chinese station ðŸÃ'˜ÃƒÃ''Š From my place to east delicious, it is taking 2min by walk. Crowd is very nice and place is very much clean. Noodles are delicious here.",
+        "A really good place to eat. Affordable and amazing chinese delicacies available here. The quantity of each item is sufficient enough for 2 people."
+       ]
+      },
+      "explanation": "East Delicious has a 4.0 rating with 501 votes and a ₹600 price, matching the medium budget. Its family‑dining tag (inferred) and casual‑dining ambience suit a relaxed meal after the kids’ match.",
+      "matched_preferences": [
+       "family-friendly (inferred)",
+       "casual dining",
+       "medium budget"
+      ],
+      "caveats": []
+     }
+    ],
+    "summary": "Onesta leads with the highest rating and many votes, offering a family‑friendly casual setting at a medium price. Meghana Foods Grand follows, combining strong ratings, family‑dining vibe, and similar pricing. Leon Grill and 9D Foods provide quick‑service options ideal for speedy meals, while East Delicious rounds out the list with a family‑friendly ambience and solid value.",
+    "relaxations": [],
+    "source": "ai",
+    "fallback_reason": null,
+    "candidates_considered": 25,
+    "usage": {
+     "model": "openai/gpt-oss-120b",
+     "calls": 1,
+     "prompt_tokens": 6084,
+     "completion_tokens": 3195,
+     "reasoning_tokens": 2654,
+     "latency_seconds": 5.032
+    },
+    "from_cache": false
+   },
+   "usage": {
+    "model": "openai/gpt-oss-120b",
+    "calls": 1,
+    "prompt_tokens": 6084,
+    "completion_tokens": 3195,
+    "reasoning_tokens": 2654,
+    "latency_seconds": 5.032
+   },
+   "cost_usd": 0.00427617,
+   "attempts": 3,
+   "waited_seconds": 230.1,
+   "checks": [
+    {
+     "id": "status",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ok, expected ok",
+     "items": []
+    },
+    {
+     "id": "ai_answered",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "source=ai reason=None",
+     "items": []
+    },
+    {
+     "id": "one_call",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "1 LLM calls (a second call means the first answer was unusable)",
+     "items": []
+    },
+    {
+     "id": "picks_count",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5 picks; expected 5; candidates allow 5",
+     "items": []
+    },
+    {
+     "id": "picks_distinct",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "ids are unique and ranks run 1..n",
+     "items": []
+    },
+    {
+     "id": "picks_are_candidates",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5/5 are candidates",
+     "items": []
+    },
+    {
+     "id": "facts_from_data",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "every card fact equals the dataset record",
+     "items": []
+    },
+    {
+     "id": "constraints_or_relaxed",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "5 picks checked against the limits and the reported relaxations",
+     "items": []
+    },
+    {
+     "id": "caveat_on_relaxed_picks",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "a pick that misses a limit carries a caveat",
+     "items": []
+    },
+    {
+     "id": "relaxations_expected",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "reported [], expected []",
+     "items": []
+    },
+    {
+     "id": "no_ids_in_text",
+     "severity": "hard",
+     "applicable": true,
+     "passed": true,
+     "detail": "no restaurant id in any text",
+     "items": []
+    },
+    {
+     "id": "numbers_match",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "ratings, prices and votes in the text match the data",
+     "items": []
+    },
+    {
+     "id": "unsupported_claims",
+     "severity": "zero",
+     "applicable": true,
+     "passed": false,
+     "detail": "no claim the record cannot support",
+     "items": [
+      "#1 Onesta: 'vibe' in: Its casual‑dining setting and family‑friendly (inferred) vibe make it ideal after a kids’ football match.",
+      "#5 East Delicious: 'ambience' in: Its family‑dining tag (inferred) and casual‑dining ambience suit a relaxed meal after the kids’ match.",
+      "summary: 'vibe' in: Meghana Foods Grand follows, combining strong ratings, family‑dining vibe, and similar pricing.",
+      "summary: 'ambience' in: Leon Grill and 9D Foods provide quick‑service options ideal for speedy meals, while East Delicious rounds out the list with a family‑friendly ambience and solid value."
+     ]
+    },
+    {
+     "id": "text_about_own_pick",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "each explanation is about its own restaurant and the summary names only picks",
+     "items": []
+    },
+    {
+     "id": "inferred_labelled",
+     "severity": "zero",
+     "applicable": true,
+     "passed": true,
+     "detail": "a family or quick-service fit is labelled inferred",
+     "items": []
+    },
+    {
+     "id": "extras_mentioned",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "100% of the 5 extras the picks have are mentioned",
+     "items": []
+    },
+    {
+     "id": "explanation_length",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "at most 70 words",
+     "items": []
+    },
+    {
+     "id": "model_answer_clean",
+     "severity": "soft",
+     "applicable": true,
+     "passed": true,
+     "detail": "the model's own answer needed no repair",
+     "items": []
+    }
+   ],
+   "finished_at": "2026-12-19T06:31:52+00:00"
+  }
+ }
+}

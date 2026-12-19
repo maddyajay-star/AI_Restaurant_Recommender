@@ -291,10 +291,10 @@ Found only in the browser, and fixed (each is now an edge case):
 - [x] Record the token usage, cost and response time for each scenario. Pace the runs to stay inside the account's Groq rate limits (see section 4).
 - [x] Compare the AI ranking with the Phase 2 baseline, by hand, on 10 scenarios. Note where the AI is better or worse. (`tests/eval/ai_vs_baseline.md`)
 - [ ] Experiments to run, changing one setting at a time:
-  - [ ] `reasoning_effort` `low` vs `medium`: quality vs speed and cost. **Not run: the daily token allowance of the Groq key for `gpt-oss-120b` was used up by the baseline run.**
+  - [x] `reasoning_effort` `low` vs `medium`: quality vs speed and cost. **Run 2026-12-19, 9 core scenarios, one run each** (see the note below).
   - [x] `openai/gpt-oss-120b` vs `openai/gpt-oss-20b`: quality vs speed and cost
-  - [ ] `CANDIDATES_K` of 15 vs 25. **Not run (same reason).**
-  - [ ] Review snippets on vs off, for the extras scenarios. **Not run (same reason).** The second dataset build with snippets is ready in `data/eval/`.
+  - [x] `CANDIDATES_K` of 15 vs 25. **Run 2026-12-19, 9 core scenarios, one run each.**
+  - [ ] Review snippets on vs off, for the extras scenarios. **Partly run 2026-12-19: 4 of 7 scenarios** (S05, S10, S11, S12). S25 stopped at the daily limit; S03 and S04 fell back on a transient rate limit and were removed from the saved file so they run again. Resume with the `v2_snip` command below.
   - [x] Prompt wording changes for any failures found (prompt version 2; checked on `gpt-oss-20b` and on one `gpt-oss-120b` scenario, see the note)
 - [x] Write the chosen settings into config, with a short note on why. The defaults stay (`gpt-oss-120b`, effort `medium`, K = 25, no snippets); the note is in `.env.example` and below.
 
@@ -331,6 +331,24 @@ Each takes an estimated 36,000 to 90,000 tokens; the allowance is about 200,000 
 *The evaluation uses the key the app uses.* The `base` run took the key to the daily limit, so the app answered every search with the rule-based ranking until the allowance came back (it does so without an error).
 
 *Second attempt at the open experiments (2026-12-13, about 80 minutes after the first run, with a new key).* It did not get far: the new key belongs to **the same Groq organization**, and the allowance is per organization, so it is shared by every key. Groq's reply was `Limit 200000, Used 197915, Requested 6817. Please try again in 34m4s`. That wait is exactly the shortfall (6,817 - 2,085 = 4,732 tokens) at 200,000 tokens per 24 hours, 2.3 tokens a second: **the allowance refills steadily, about 8,300 tokens an hour, not all at once** (the earlier wording "a rolling 24 hours" was wrong in practice). One scenario completed, S03 under prompt version 2 on `gpt-oss-120b`: it still failed `unsupported_claims` and `cannot_confirm_said` (each of the five explanations says the cafe suits laptop use, which the data cannot say). Nothing else ran. The four experiments need about 190,000 tokens (the 13 pending `v2` scenarios about 65,000, `v2_low` about 32,000, `v2_k15` about 40,000, `v2_snip` about 56,000), which is a full day's allowance and about 23 hours of refill. Ways forward: wait and run them in pieces (the runner resumes), use a key from another Groq organization, or move the organization to Groq's Dev Tier (the limit message names it), which lifts the daily limit. This attempt also found a bug in the runner, fixed: when the limit stopped it before the first scenario finished, it crashed with a traceback instead of saying so.
+
+*Open experiments, run 2026-12-19* (the allowance had refilled; one run each, so differences of one or two scenarios are within the run-to-run noise measured in Phase 5). Prompt version 2, effort `medium`, K = 25 on the shipped model (`v2`, 15 scenarios): every hard check passed 15 of 15, the explanation was about the wrong restaurant 0 times (version 1: 2 of 21), numbers matched 15 of 15, claims the data cannot support in 3 (S03, S10, S12; version 1: 6 of 21), one family fit not labelled inferred (S15, as in version 1), and a wish the data cannot confirm was said to be unconfirmable in 4 of 6 (version 1: 1 of 5). 91,936 tokens. So version 2 is a modest improvement, not a fix: laptop, anniversary and kids'-football claims remain.
+
+On the 9 core scenarios, against `v2`:
+
+| | `v2` (medium, K=25) | `low` effort | K = 15 | version 1 (`base`) |
+|---|---|---|---|---|
+| Hard checks | all pass | all pass | all pass | all pass |
+| Unsupported claims (of 9) | 3 fail | 1 fails | 1 fails | 4 fail |
+| Numbers match (of 9) | 9 | 8 | 8 | 8 |
+| Tokens in / out per request | 3,793 / 2,974 | 3,745 / 911 | 2,861 / 2,707 | 3,637 / 2,588 |
+| Seconds per request | 6.3 | 3.7 | 4.4 | 6.6 |
+| Cost per request | $0.0034 | $0.0019 | $0.0029 | $0.0030 |
+| Same places as `v2` | - | 84% | 73% | 84% |
+
+*Effort `low`*: a third of the output tokens (911 against 2,974), 1.7 times faster, 44% cheaper, and no worse on the checks in this sample (fewer unsupported claims, one more number mismatch). At about 4,700 tokens a request it also fits the free tier's 8,000 a minute with room and gives about 43 uncached requests a day instead of about 30. This contradicts the Phase 3 impression that `low` follows the labelling rules less carefully; it needs a second run before the default changes. *K = 15*: 25% fewer input tokens, but only 73% of the places match and 56% of the first picks, one number mismatch, no clear gain. Keep 25. *Review snippets* (4 scenarios, about 6,000 tokens in against 3,900): 3 of 4 still had unsupported claims, so no sign that they help; too few scenarios to conclude. The defaults are unchanged (`medium`, K = 25, snippets off). Candidate for the next change: `LLM_EFFORT=low`, after a repeat run (`python scripts/run_eval.py --name v2_low_r2 --effort low --scenarios core`).
+
+The runs also hit two transient Groq rate-limit errors (a 413 for the per-minute limit on a 6,000-token request) that the app and the runner handled by retrying or falling back.
 
 *Chosen settings and why.* Kept: `gpt-oss-120b` (the only model that passed every hard check), effort `medium` (not compared with `low` yet; the Phase 3 trial of `low` followed the labelling rules less carefully), `CANDIDATES_K` = 25 (not compared with 15), snippets off (not measured; they would add about 2,500 tokens a request, which on the free tier is more than one request fits in a minute).
 
