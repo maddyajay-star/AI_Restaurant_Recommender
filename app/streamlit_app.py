@@ -81,10 +81,10 @@ K_SEARCH_NOW, K_OUTCOME = "search_now", "outcome"
 def progress_html(ai: bool, candidates_k: int) -> str:
     """Fixed text plus one whole number (int() refuses anything else). No data or model text."""
     if ai:
-        headline = "Curating your shortlist"
+        headline = "Ranking with AI"
         detail = f"Asking the AI to rank {int(candidates_k)} restaurants. This usually takes about 7 seconds."
     else:
-        headline, detail = "Ranking restaurants", "Ranking restaurants by rating."
+        headline, detail = "Ranking restaurants", "Sorting by rating and number of votes."
     return PROGRESS_HTML.format(headline=headline, detail=detail) + SKELETON_HTML
 
 
@@ -170,13 +170,12 @@ def init_state(dataset: Dataset) -> None:
 def render_topbar() -> None:
     with st.container(key="topbar"):  # laid out as one row by styles.css
         st.subheader("Bangalore Restaurant Recommender", anchor=False)
-        st.caption("AI-ranked picks from the Zomato dataset")
+        st.caption("Restaurants in Bangalore, from the Zomato dataset")
 
 
 def render_footer() -> None:
     with st.container(key="footer"):
         st.caption("Data is a snapshot of the Zomato dataset and covers Bangalore only. Ratings and prices may be out of date.")
-        st.caption("AI-ranked picks from the Zomato dataset. Recommendations are generated for informational purposes.")
 
 
 def render_form(dataset: Dataset, settings: Settings) -> bool:
@@ -276,22 +275,19 @@ def render_results(response: RecommendationResponse, prefs: Preferences, setting
     kind, label = pres.source_badge(response)
     with st.container(key="results_head"):
         head, badge = st.columns([3, 2], vertical_alignment="center")
-        head.subheader("Top picks for you", anchor=False)
+        head.subheader("Picks", anchor=False)
         head.caption(
             f"Showing {len(response.picks)} restaurant{'s' if len(response.picks) != 1 else ''} for "
             f"{pres.md_escape(pres.summary_line(prefs))}"
         )
-        if kind == "ai":
-            badge.markdown(f":primary-badge[:material/auto_awesome: {pres.md_escape(label)}]")
-        else:
-            badge.markdown(f":gray-badge[{pres.md_escape(label)}]")
+        badge.caption(pres.md_escape(label))
 
     if kind == "fallback":
         headline, detail = pres.fallback_notice(response.fallback_reason)
         st.info(f"**{headline}**\n\n{detail}", icon=":material/info:")
     if response.relaxations:
         bullets = "\n".join(f"- {pres.md_escape(r.message)}" for r in response.relaxations)
-        st.warning(f"**We widened your search to find enough matches**\n\n{bullets}", icon=":material/warning:")
+        st.warning(f"**Some limits were relaxed to find enough matches**\n\n{bullets}", icon=":material/warning:")
     if note := pres.few_results_note(len(response.picks), settings.results_n):
         st.info(note, icon=":material/info:")
     if kind == "ai" and response.summary:
@@ -307,53 +303,41 @@ def render_card(pick: Recommendation) -> None:
     with st.container(key=f"card_{pick.rank}"):
         left, right = st.columns([5, 3], vertical_alignment="top")
         with left:
-            st.subheader(f":primary[#{pick.rank}] {pres.md_escape(r.name)}", anchor=False)
-            st.caption(f":material/location_on: {pres.md_escape(pres.place_label(r))}")
+            st.subheader(f"{pick.rank}. {pres.md_escape(r.name)}", anchor=False)
+            st.caption(pres.md_escape(pres.place_label(r)))
         with right:
-            rating = pres.md_escape(pres.rating_label(r))
-            st.markdown(f":orange-badge[:material/star: {rating}]" if r.rating is not None else f":gray-badge[{rating}]")
-            cost = f"**{pres.md_escape(pres.cost_label(r))}**"
+            st.markdown(f"**{pres.md_escape(pres.rating_label(r))}**")
             band = pres.band_label(r)
-            st.markdown(cost + (f" :gray-badge[{pres.md_escape(band)}]" if band else ""))
+            st.markdown(pres.md_escape(pres.cost_label(r)) + (f" ({pres.md_escape(band.lower())} budget)" if band else ""))
 
-        chips = [f":gray-badge[{pres.md_escape(c)}]" for c in r.cuisines[:6]]
-        chips += [f":gray-badge[{pres.md_escape(t)}]" for t in r.rest_type[:2]]
-        if chips:
-            st.markdown(" ".join(chips))
+        tags = [*r.cuisines[:6], *r.rest_type[:2]]
+        if tags:
+            st.caption(" · ".join(pres.md_escape(t) for t in tags))
 
-        st.markdown(f"**Why it fits:** {pres.md_escape(pick.explanation)}")
+        st.markdown(pres.md_escape(pick.explanation))
 
-        matches = []
-        for match in pick.matched_preferences[:8]:
-            text = pres.md_escape(match)
-            matches.append(
-                f":gray-badge[:material/info: {text}]" if pres.is_inferred(match)  # a guess, not a fact
-                else f":green-badge[:material/check_circle: {text}]"
-            )
-        if matches:
-            st.markdown(" ".join(matches))
-        if pick.caveats:
-            st.markdown("\n\n".join(f":orange-badge[:material/warning: {pres.md_escape(c)}]" for c in pick.caveats))
-
-
-def empty_icon(icon: str) -> None:
-    with st.container(key="empty_icon"):
-        st.markdown(f":primary[{icon}]")
+        # Matches are facts from the data, except the ones the model says it guessed.
+        facts = [pres.md_escape(m) for m in pick.matched_preferences[:8] if not pres.is_inferred(m)]
+        guesses = [pres.md_escape(m) for m in pick.matched_preferences[:8] if pres.is_inferred(m)]
+        if facts:
+            st.markdown("**Matches:** " + ", ".join(facts))
+        if guesses:
+            st.markdown("**Guessed, not in the data:** " + ", ".join(guesses))
+        for caveat in pick.caveats:
+            st.markdown(f"**Note:** {pres.md_escape(caveat)}")
 
 
 def render_empty_state(response: RecommendationResponse, prefs: Preferences) -> None:
     """No matches, city not covered, unknown place or cuisine (P2-08 to P2-10, P2-29)."""
     with st.container(key="empty_state"):
         if response.status == "city_not_covered":
-            empty_icon(":material/travel_explore:")
             st.subheader("Only Bangalore is covered", anchor=False)
             st.markdown(pres.md_escape(response.message or ""))
             st.button(
-                "Search anywhere in Bangalore", key="act_city", type="primary", icon=":material/arrow_forward:",
+                "Search anywhere in Bangalore", key="act_city", type="primary",
                 on_click=apply_action, args=("anywhere",), width="stretch",
             )
             return
-        empty_icon(":material/search_off:")
         st.subheader(pres.md_escape(response.message or "No restaurants found."), anchor=False)
         if response.relaxations:
             tried = "; ".join(pres.md_escape(r.message) for r in response.relaxations)
@@ -364,11 +348,11 @@ def render_empty_state(response: RecommendationResponse, prefs: Preferences) -> 
                 text = pres.md_escape(suggestion.text)
                 if suggestion.action:
                     st.button(
-                        text, key=f"act_{i}", icon=":material/arrow_forward:",
+                        text, key=f"act_{i}",
                         on_click=apply_action, args=(suggestion.action,), width="stretch",
                     )
                 else:
-                    st.caption(f":material/lightbulb: {text}")
+                    st.caption(text)
 
 
 # --- Page ----------------------------------------------------------------------------------------------

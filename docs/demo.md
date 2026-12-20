@@ -18,7 +18,7 @@ Four searches that show the product: a normal ranking, a search that has to be w
 | Cuisines | Italian |
 | Minimum rating | 4.0 |
 
-Press **Find restaurants**. After about 7 seconds: five cards, an "AI-ranked" badge, a short summary and no banner.
+Press **Find restaurants**. After about 7 seconds: five cards, "AI-ranked" beside the heading, a short summary and no notice.
 
 Point out:
 - The order is not just the rating. The AI is asked to trust a rating more when many people gave it: in the saved evaluation run it put Onesta (4.4 from 9,085 votes) ahead of Sixth Avenue Cafe (4.5 from 210 votes). The rule-based ranking, which weighs votes less, puts Sixth Avenue first. The exact order can differ from run to run.
@@ -34,7 +34,7 @@ Point out:
 | Cuisines | Italian |
 | Minimum rating | 4.5 |
 
-Almost nothing is Italian, cheap and rated 4.5 or more there. Expect an orange banner, **"We widened your search to find enough matches"**: the minimum rating was lowered (to 3.9) and the budget widened to include medium.
+Almost nothing is Italian, cheap and rated 4.5 or more there. Expect a warning, **"Some limits were relaxed to find enough matches"**: the minimum rating was lowered (to 3.9) and the budget widened to include medium.
 
 Point out:
 - The app tells you what it changed instead of quietly showing something else. Cuisine is never relaxed.
@@ -65,7 +65,7 @@ The honest way to show this is to make it happen:
 - **Rate limit:** with the key, search twice within a minute. The second, uncached search gets the free tier's per-minute limit and is answered by the rule-based ranking.
 - **From the terminal:** `python scripts/demo.py --step fallback` simulates the service answering "rate limit" and needs no key.
 
-Use Indiranagar, High, Continental, minimum rating 4.0, extra **Table booking**, text "anniversary dinner". Expect a grey "Ranked by rating" badge, the note "AI explanations are unavailable right now, so these are ranked by rating" with the reason ("The AI service is busy. Try again in a minute ..."), and five cards with fixed, factual reasons ("Rated 4.6 from 3,173 votes; ... ₹1,400 for two; table booking").
+Use Indiranagar, High, Continental, minimum rating 4.0, extra **Table booking**, text "anniversary dinner". Expect "Ranked by rating" beside the heading, the note "AI explanations are unavailable right now, so these are ranked by rating" with the reason ("The AI service is busy. Try again in a minute ..."), and five cards with fixed, factual reasons ("Rated 4.6 from 3,173 votes; ... ₹1,400 for two; table booking").
 
 Point out:
 - The user still gets five answers, never an error page or a stack trace.

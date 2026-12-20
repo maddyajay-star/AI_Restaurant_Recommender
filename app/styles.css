@@ -14,9 +14,9 @@
 /* Top bar */
 .st-key-topbar {
   background: #ffffff;
+  border: 1px solid rgba(225, 191, 182, 0.55);
   border-radius: 16px;
   padding: 0.85rem 1.5rem 1.1rem;
-  box-shadow: 0 4px 16px rgba(32, 27, 24, 0.06);
   margin-bottom: 0.75rem;
 }
 div.st-key-topbar {
@@ -37,7 +37,6 @@ div.st-key-topbar {
   border: 1px solid rgba(225, 191, 182, 0.55);
   border-radius: 16px;
   padding: 1.5rem;
-  box-shadow: 0 4px 16px rgba(32, 27, 24, 0.06);
 }
 .st-key-prefs_panel h3 { padding: 0 0 1.25rem 0; }
 .st-key-prefs_panel div[data-testid="stVerticalBlock"] { gap: 0.7rem; } /* a compact form fits more screens */
@@ -48,11 +47,8 @@ div.st-key-topbar {
   border: 1px solid rgba(225, 191, 182, 0.55);
   border-radius: 16px;
   padding: 1.5rem;
-  box-shadow: 0 4px 16px rgba(32, 27, 24, 0.06);
-  transition: box-shadow 0.2s ease;
   gap: 0.6rem;
 }
-[class*="st-key-card_"]:hover { box-shadow: 0 8px 24px rgba(32, 27, 24, 0.12); }
 [class*="st-key-card_"] h3 { padding: 0 0 0.75rem 0; margin: 0; line-height: 1.25; overflow-wrap: anywhere; }
 
 /* Right-hand columns (rating and price on a card, the source badge) are right-aligned.
@@ -81,7 +77,6 @@ div.st-key-topbar {
   border: 1px solid rgba(225, 191, 182, 0.55);
   border-radius: 16px;
   padding: 1.1rem 1.4rem;
-  box-shadow: 0 4px 16px rgba(32, 27, 24, 0.06);
 }
 .st-progress strong { font-size: 1.05rem; }
 .st-progress div span { color: #59413b; }
@@ -103,7 +98,6 @@ div.st-key-topbar {
   border: 1px solid rgba(225, 191, 182, 0.55);
   border-radius: 16px;
   padding: 2rem 1.5rem;
-  box-shadow: 0 4px 16px rgba(32, 27, 24, 0.06);
   text-align: center;
   align-items: center;
 }
@@ -111,8 +105,6 @@ div.st-key-topbar {
 .st-key-empty_state :is([data-testid="stElementContainer"], [data-testid="stMarkdown"], [data-testid="stHeading"]) {
   text-align: inherit;
 }
-.st-key-empty_icon { align-items: center; }
-.st-key-empty_icon p { font-size: 2.25rem; line-height: 1; margin: 0; }
 .st-key-empty_state [data-testid="stButton"] button { width: 100%; justify-content: center; }
 
 /* Footer */
@@ -126,7 +118,6 @@ div.st-key-topbar {
   border-radius: 16px;
   padding: 1.5rem;
   margin-top: 1rem;
-  box-shadow: 0 4px 16px rgba(32, 27, 24, 0.06);
   animation: sk-pulse 1.6s ease-in-out infinite;
 }
 .sk-row { display: flex; justify-content: space-between; gap: 1rem; }

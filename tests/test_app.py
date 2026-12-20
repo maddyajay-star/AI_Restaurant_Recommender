@@ -117,7 +117,7 @@ def plain(at: AppTest) -> str:
 
 
 def cards(at: AppTest) -> list[str]:
-    return [s.value for s in at.subheader if s.value.startswith(":primary[#")]
+    return [s.value for s in at.subheader if re.match(r"\d+\. ", s.value)]  # "1. Name"
 
 
 def raw_markdown(at: AppTest) -> list[str]:
@@ -218,7 +218,7 @@ def test_ai_results_are_shown_as_cards_in_the_models_order(harness):
     at = harness(ranker=ranker).start()
     search(at, pref_location="Indiranagar", pref_cuisines=["Italian"], pref_min_rating=0.0)
     assert len(ranker.calls) == 1
-    assert [c.split("] ", 1)[1] for c in cards(at)] == [f"Trattoria {i}" for i in (4, 3, 2, 1, 0)]
+    assert [c.split(". ", 1)[1] for c in cards(at)] == [f"Trattoria {i}" for i in (4, 3, 2, 1, 0)]
     text = page(at)
     assert "AI\\-ranked" in text
     assert "Cosy Italian spots" in text
@@ -323,7 +323,7 @@ def test_widened_searches_are_explained(harness):  # P4-13
     rows = [*italian(2, rating=4.0)]  # nothing rated 4.5 or more, and fewer than eight places
     at = harness(rows=rows).start()
     search(at, pref_location="Indiranagar", pref_cuisines=["Italian"], pref_min_rating=4.5)
-    assert any("We widened your search" in w.value for w in at.warning)
+    assert any("Some limits were relaxed" in w.value for w in at.warning)
     assert len(cards(at)) == 2
 
 
@@ -467,7 +467,7 @@ def test_the_anywhere_button_applies_the_suggestion_and_searches_again(harness):
     at.run()
     assert not at.exception, at.exception
     assert at.selectbox(key="pref_location").value == ANYWHERE
-    assert [c.split("] ", 1)[1] for c in cards(at)] == ["Lone Trattoria"]
+    assert [c.split(". ", 1)[1] for c in cards(at)] == ["Lone Trattoria"]
 
 
 @pytest.mark.parametrize(
@@ -606,7 +606,7 @@ def test_every_container_key_has_a_style_rule():
     keys = set(re.findall(r'st\.container\(key="([a-z_]+)"', APP.read_text(encoding="utf-8")))
     keys |= {"card_"}  # f"card_{rank}"
     assert keys >= {"topbar", "prefs_panel", "results_head", "summary_card", "empty_state",
-                    "empty_icon", "footer", "card_"}
+                    "footer", "card_"}
     missing = [k for k in sorted(keys) if f"st-key-{k}" not in css]
     assert missing == [], f"no CSS for container keys: {missing}"
     for cls in ("st-progress", "st-spinner", "sk-card"):  # classes used by the fixed markup
