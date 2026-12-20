@@ -17,7 +17,7 @@ All six phases of the implementation plan are done: setup, data ingestion, filte
 - Each of Phase 5's tuning experiments was run once, so small differences are noise (see [Evaluation results](#evaluation-results)). The shipped defaults are unchanged.
 - Prompt version 2 was checked on 15 scenarios with the shipped model: modestly better wording, not a fix.
 - Developed and tested on **Windows with Python 3.12 only**. macOS, Linux and Python 3.11 are expected to work (the code builds paths with `pathlib`, reads and writes UTF-8 explicitly, and Git fixes line endings; tests check this) but have not been tried.
-- Deployment is documented ([Deploying](#deploying-optional)) but was not carried out.
+- A web page and API for Vercel are built and tested locally ([Web page and API](#web-page-and-api-vercel)), but **nothing is deployed**: the dataset still has to be committed on purpose (licence check), and the Vercel project set up. The Streamlit deployment is documented in [Deploying](#deploying-optional).
 
 ## Quick start
 
@@ -143,6 +143,26 @@ It opens at <http://localhost:8501>. Pick a location, budget, cuisines and a min
 - **Errors** show a friendly message. Details go to the server log only, and `client.showErrorDetails = "none"` keeps Streamlit's own error pages from showing a stack trace.
 - On a narrow screen the form comes first, and the progress view and results appear directly below it.
 
+## Web page and API (Vercel)
+
+A second interface for hosts that cannot run Streamlit: a static page in `public/` and a small JSON API (`api/index.py`, built in `src/recommender/web.py`) that calls the same `recommend()`. The steps and decisions are in [docs/deployment-plan.md](docs/deployment-plan.md).
+
+```powershell
+python scripts/dev_server.py        # the page and the API together at http://localhost:8000, no Node needed
+```
+
+| Route | Does |
+|---|---|
+| `GET /api/health` | Up or not, the dataset version, whether AI is set up (never the key) |
+| `GET /api/options` | The locations, budgets, cuisines and extras the form offers, from the data |
+| `POST /api/recommend` | A search in, the page's data out: picks, the AI or rating label, notices |
+
+- **An AI allowance per visitor.** The Groq allowance is shared by everyone, so each visitor gets `WEB_AI_PER_HOUR` AI searches an hour (default 5). After that the page still answers, ranked by rating, and says so. `WEB_AI_ENABLED=false` turns the AI off for the whole site. Vercel instances share no memory, so the count is per instance unless you set `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` (not yet tried against a real Upstash database).
+- **Nothing from the server becomes HTML.** The page builds everything with `textContent`, a test fails if the script gains `innerHTML` or similar, and `vercel.json` sends a content security policy that only allows this site's own files.
+- **Failures are plain.** A missing dataset or setting is a 503 "not ready" with no path or setting in it, a bad choice is a 422 that names the allowed values without repeating the input, and anything unexpected is a generic 500.
+- **Installing.** Vercel installs only `requirements.txt`: the API without Streamlit, about 188 MB measured on Windows against Vercel's 250 MB limit (confirm on the first build). For the Streamlit app add `requirements-streamlit.txt`; `requirements-dev.txt` installs everything.
+- **Before the first deploy.** `data/processed/` is git-ignored, so a Vercel build from Git has no data and `/api/health` answers 503. Once you have checked that you may publish the dataset: `git add -f data/processed/restaurants.parquet data/processed/data_report.json`. Set `GROQ_API_KEY` (a separate key from your local one) and `REQUIRE_GROQ_API_KEY=true` in the Vercel dashboard, and keep Deployment Protection on until you have tried the limit.
+
 ## Getting recommendations (command line)
 
 After building the dataset:
@@ -216,6 +236,9 @@ All settings are environment variables (or entries in `.env`; [.env.example](.en
 |---|---|---|
 | `GROQ_API_KEY` | none | Groq API key. Empty counts as not set; without it the app uses the rule-based ranking |
 | `REQUIRE_GROQ_API_KEY` | `false` | `true`: the web app and `check_setup.py` refuse to run without a key |
+| `WEB_AI_ENABLED` | `true` | Web API only. `false`: every search is answered from the data, with no AI call |
+| `WEB_AI_PER_HOUR` | `5` | Web API only. AI searches one visitor gets an hour; `0` means none |
+| `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN` | none | Web API only. Both set: the per-visitor count is shared by every Vercel instance |
 | `LLM_MODEL` | `openai/gpt-oss-120b` | Groq model |
 | `LLM_EFFORT` | `medium` | `reasoning_effort`: `low`, `medium` or `high` |
 | `LLM_TIMEOUT_SECONDS` | `60` | Timeout of each Groq call (the whole call has a hard deadline a little later) |
@@ -333,7 +356,8 @@ scripts/           build_dataset.py (ingestion), check_setup.py (is this machine
                    recommend_cli.py, demo.py, smoke_test_llm.py,
                    check_scenarios.py (Phase 3 acceptance check, makes real Groq calls),
                    run_eval.py (Phase 5: run the evaluation scenarios, compare runs),
-                   check_release.py (no secrets or raw data in Git), freeze_requirements.py (regenerate the pins)
+                   check_release.py (no secrets or raw data in Git), freeze_requirements.py (regenerate the pins),
+                   dev_server.py (the page and the API together, locally)
 src/recommender/   application code:
                      config.py, models.py, service.py (recommend)
                      data.py (cleaning rules, dataset loading), ingest.py (build pipeline)
@@ -341,13 +365,17 @@ src/recommender/   application code:
                      prompting.py (system prompt, user message), llm.py (Groq call, errors, retries)
                      validation.py (validate and merge the answer), cache.py (result cache)
                      presentation.py (labels and safe text for the UI; no Streamlit code)
+                     web.py (the FastAPI app), webview.py (what the page shows), limits.py (AI allowance per visitor)
                      evaluation.py (scenarios, automatic checks, resumable runner, cost, comparison)
                      setup_check.py (start-up checks), release_check.py (secret and raw-data check), demo.py (demo scenarios)
 app/               streamlit_app.py (the web app), styles.css (cards and layout)
 .streamlit/        config.toml (theme, error details off)
 .githooks/         pre-commit (optional hook that runs check_release.py)
 tests/             unit tests (test_app.py runs the app headless); tests/eval/ holds the evaluation scenarios and saved runs
-requirements.txt, requirements-dev.txt   exact versions the tests passed with (pyproject.toml has the allowed ranges)
+requirements.txt (the API), requirements-streamlit.txt, requirements-dev.txt   exact versions the tests passed with (pyproject.toml has the allowed ranges)
+api/               index.py (Vercel entrypoint)
+public/            index.html, app.js, styles.css (the static page)
+vercel.json, .vercelignore, .python-version   Vercel settings
 ```
 
 ## Decisions

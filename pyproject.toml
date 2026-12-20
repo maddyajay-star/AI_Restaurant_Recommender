@@ -13,15 +13,17 @@ requires-python = ">=3.11"
 dependencies = [
     "pandas>=3.1,<4",
     "pyarrow>=26,<27",
-    "huggingface_hub>=2.7,<3",
     "ftfy>=6.3,<7",
     "pydantic>=2.14,<3",
     "groq>=1.7,<2",
-    "streamlit>=1.68,<2",
     "python-dotenv>=1.2,<2",
+    "fastapi>=0.168,<1",
 ]
 
+# The core above is what the web API needs, and is all that Vercel installs (requirements.txt).
 [project.optional-dependencies]
+ui = ["streamlit>=1.68,<2"]  # the Streamlit interface (requirements-streamlit.txt)
+build = ["huggingface_hub>=2.7,<3"]  # downloads the dataset (scripts/build_dataset.py)
 dev = ["pytest>=9,<10"]
 
 [tool.setuptools.packages.find]

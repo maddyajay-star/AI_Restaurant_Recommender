@@ -225,3 +225,8 @@ def test_suggestions_are_kept_and_the_actionable_ones_marked():
     ])
     assert [s.action for s in got] == [None, "anywhere", "unrated", None]
     assert got[1].text.startswith('Choose "Anywhere in Bangalore"')  # the service's own wording is shown
+
+
+def test_tags_list_each_word_once_cuisines_first():
+    r = restaurant(cuisines=["Bakery", "Cafe", "Italian"], rest_type=["Cafe", "Casual Dining", "Bakery"])
+    assert pres.tag_labels(r) == ["Bakery", "Cafe", "Italian", "Casual Dining"]

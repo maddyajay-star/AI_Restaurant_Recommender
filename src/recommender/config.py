@@ -60,6 +60,8 @@ class Settings:
     cache_max_entries: int
     log_free_text: bool
     require_groq_key: bool = False  # deployments: stop at start-up instead of serving rule-based results
+    web_ai_enabled: bool = True  # WEB_AI_ENABLED=false: the web API answers every search from the data, with no AI call
+    web_ai_per_hour: int = 5  # AI searches one visitor of the web API gets an hour; after that, rating-ranked results
 
     def __repr__(self) -> str:  # never print the API key
         key = "set" if self.groq_api_key else "not set"
@@ -149,6 +151,8 @@ def load_settings(env: Mapping[str, str] | None = None) -> Settings:
         cache_max_entries=get_int("CACHE_MAX_ENTRIES", 256, minimum=1),
         log_free_text=get_bool("LOG_FREE_TEXT", False),
         require_groq_key=get_bool("REQUIRE_GROQ_API_KEY", False),
+        web_ai_enabled=get_bool("WEB_AI_ENABLED", True),
+        web_ai_per_hour=get_int("WEB_AI_PER_HOUR", 5, minimum=0),
     )
 
     # Cross-field rules, checked only when both values are individually valid.

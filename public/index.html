@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bangalore Restaurant Recommender</title>
+  <meta name="description" content="Find restaurants in Bangalore by area, budget, cuisine and rating, from the Zomato dataset.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Bangalore Restaurant Recommender</h1>
+    <p>Restaurants in Bangalore, from the Zomato dataset</p>
+  </header>
+
+  <main class="layout">
+    <section aria-labelledby="form-title" class="panel">
+      <h2 id="form-title">Your preferences</h2>
+      <noscript><p class="note">This page needs JavaScript to run a search.</p></noscript>
+      <form id="search-form" novalidate>
+        <div class="field">
+          <label for="location">Location</label>
+          <select id="location" name="location" disabled><option>Loading…</option></select>
+        </div>
+
+        <fieldset class="field">
+          <legend>Budget (cost for two people)</legend>
+          <div id="budgets" class="choices"></div>
+        </fieldset>
+
+        <div class="field">
+          <label for="cuisine-input">Cuisines</label>
+          <div class="inline">
+            <input id="cuisine-input" list="cuisine-list" placeholder="Any cuisine" autocomplete="off">
+            <button type="button" id="add-cuisine" class="plain">Add cuisine</button>
+          </div>
+          <datalist id="cuisine-list"></datalist>
+          <ul id="chosen-cuisines" class="chosen" aria-label="Chosen cuisines"></ul>
+          <p id="cuisine-hint" class="hint" hidden></p>
+        </div>
+
+        <div class="field">
+          <label for="rating">Minimum rating: <output id="rating-out" for="rating">3.5</output> out of 5</label>
+          <input id="rating" name="min_rating" type="range" min="0" max="5" step="0.1" value="3.5">
+        </div>
+
+        <div class="field">
+          <label class="check"><input id="unrated" type="checkbox"> Include new restaurants that aren't rated yet</label>
+        </div>
+
+        <fieldset class="field">
+          <legend>Extras</legend>
+          <div id="extras" class="choices two"></div>
+          <p class="hint">Family-friendly and Quick service are guessed from the restaurant type.</p>
+        </fieldset>
+
+        <div class="field">
+          <label for="free-text">Anything else?</label>
+          <textarea id="free-text" rows="3" maxlength="500" placeholder="e.g. a quiet place for a birthday dinner"></textarea>
+          <p class="hint">Treated as a wish. The data can't confirm things like ambience or parking.</p>
+        </div>
+
+        <button type="submit" id="submit" class="primary" disabled>Find restaurants</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="results-title" class="results">
+      <h2 id="results-title" class="visually-hidden">Results</h2>
+      <div id="results" tabindex="-1" aria-live="polite">
+        <p class="note">Choose your preferences and press <strong>Find restaurants</strong>. Only Bangalore is covered.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Data is a snapshot of the Zomato dataset and covers Bangalore only. Ratings and prices may be out of date.</p>
+  </footer>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

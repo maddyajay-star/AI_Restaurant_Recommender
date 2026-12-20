@@ -310,7 +310,7 @@ def render_card(pick: Recommendation) -> None:
             band = pres.band_label(r)
             st.markdown(pres.md_escape(pres.cost_label(r)) + (f" ({pres.md_escape(band.lower())} budget)" if band else ""))
 
-        tags = [*r.cuisines[:6], *r.rest_type[:2]]
+        tags = pres.tag_labels(r)
         if tags:
             st.caption(" · ".join(pres.md_escape(t) for t in tags))
 

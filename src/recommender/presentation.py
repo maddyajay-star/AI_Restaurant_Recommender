@@ -99,6 +99,17 @@ def band_label(r: Restaurant) -> str | None:
     return r.budget_band.capitalize() if r.budget_band else None
 
 
+def tag_labels(r: Restaurant) -> list[str]:
+    """Cuisines, then the restaurant type, each word once (the data lists "Cafe" under both)."""
+    seen: set[str] = set()
+    tags = []
+    for tag in [*r.cuisines[:6], *r.rest_type[:2]]:
+        if tag.casefold() not in seen:
+            seen.add(tag.casefold())
+            tags.append(tag)
+    return tags
+
+
 def place_label(r: Restaurant) -> str:
     """The locality, which tells apart two branches with the same name (P4-10)."""
     return r.location or (r.areas[0] if r.areas else "Location not listed")

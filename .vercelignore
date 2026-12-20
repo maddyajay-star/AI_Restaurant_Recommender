@@ -1,0 +1,19 @@
+# Keep the function bundle small (docs/deployment-plan.md, 5.1). src/ and data/processed/ must stay in.
+.venv/
+.git/
+.github/
+.githooks/
+.streamlit/
+.env
+.env.*
+app/
+docs/
+tests/
+scripts/
+data/raw/
+data/eval/
+**/__pycache__/
+*.pyc
+requirements-dev.txt
+requirements-streamlit.txt
+README.md

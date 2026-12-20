@@ -1,6 +1,6 @@
 # Deployment plan: Vercel
 
-Status: **plan only, nothing built or deployed.** Every size, time and limit below that is marked *(measure)* is an estimate to confirm in Phase V1, not a fact.
+Status (2026-12-20): **the code for V1 to V5 is written and tested; nothing is deployed.** What is left is yours: decide D2 and commit the data, set the environment variables, import the repository into Vercel, check the result (V6). Marks in section 4 show which items are done. Sizes and times marked *(measure)* are still estimates until the first Vercel build, except the function size, measured locally in V1.
 
 ## 1. Why this needs a rebuild of the interface
 
@@ -48,10 +48,10 @@ Each phase ends with something you can check. Do them in order.
 
 ### V1. Make the project deployable (half a day)
 
-- [ ] Decide D2. Then commit the data: `git add -f data/processed/restaurants.parquet data/processed/data_report.json`. `.gitignore` excludes them today, so **a fresh clone, Streamlit Cloud or Vercel would all show "data not built" without this step.**
-- [ ] Split the dependencies (5.1): Vercel installs from the root `requirements.txt`, so that file must be the slim runtime list. Move `streamlit` to `requirements-streamlit.txt`, and keep `requirements-dev.txt` for tests. Update `scripts/freeze_requirements.py`, `pyproject.toml` extras, the README quick start and `tests/test_requirements.py` to match.
-- [ ] Confirm the data loads from a path inside the deployed bundle. `load_dataset()` has a default path relative to the project; check it resolves from `api/index.py` on Vercel, where the working directory differs.
-- [ ] Work out the real function size: install the slim list into a clean folder and measure it *(measure)*. Pandas, numpy and pyarrow together are the heavy part and may approach Vercel's limit of 250 MB unzipped; if so, see the fallback in 5.1.
+- [ ] **Not done: needs your decision D2.** Commit the data once you have confirmed you may publish it:
+- [x] Split the dependencies (5.1): done 2026-12-20. `requirements.txt` is the slim API list (30 pins: pandas, pyarrow, numpy, pydantic, groq, ftfy, python-dotenv, fastapi and what they need), `requirements-streamlit.txt` adds the Streamlit app, `requirements-dev.txt` adds the dataset download and the tests. `pyproject.toml` has `ui`, `build` and `dev` extras; the freeze script and `tests/test_requirements.py` follow.
+- [x] The data path is `PROJECT_ROOT/data/processed`, with `PROJECT_ROOT` two folders above `src/recommender`, so the bundle must keep `src/` and `data/` in the same layout: `vercel.json` bundles exactly those two with `includeFiles`. Checked locally; **to confirm on Vercel** (a wrong path shows as a 503 from `/api/health`).
+- [x] Function size, measured 2026-12-20 from the installed packages of `requirements.txt` on this Windows machine: **about 188 MB** (pyarrow 90, numpy 42, pandas 39). That is under the 250 MB limit with about 60 MB to spare; Linux wheels can differ, so **confirm in the first Vercel build**. Fallbacks are in 5.1.
 - Done when: a clean checkout plus `pip install -r requirements.txt` runs `recommend()` from a script with no `.env` and no Streamlit installed.
 
 ### V2. The API (half a day to one day)
@@ -73,37 +73,37 @@ Rules for this layer:
 
 ### V3. The page (one day)
 
-- [ ] One form: location (searchable select), budget, cuisines (multi-select), minimum rating, include unrated, extras, free-text wish. Same fields and defaults as `streamlit_app.py`.
-- [ ] Results: cards with rank, name, rating and votes, cost, place, cuisines, the explanation, an "inferred" mark for matches the data only implies, the relaxations banner, the source badge, the few-results note and clickable suggestion chips (`suggestions_with_actions`).
-- [ ] **All text from the API, and in particular model-written explanations, goes in with `textContent`, never `innerHTML`.** This is the same rule the Streamlit app follows with `md_escape`; the model's output is untrusted.
-- [ ] Loading state during the 5 to 10 seconds an AI search takes, a disabled submit button while one is running, and a clear message on failure.
-- [ ] Adapt `app/styles.css` and the Stitch design for the static page; check a phone-width layout.
+- [x] One form: location
+- [x] Results: cards with rank
+- [x] **All text from the API, and in particular
+- [x] Loading state during
+- [x] Adapt `app/styles.css`
 - Done when: you can run a search end to end locally with `vercel dev` and every state above is seen once (AI result, fallback notice, relaxed filters, no results, API error).
 
 ### V4. Configure and deploy (half a day)
 
-- [ ] `vercel.json`: set `maxDuration` for `api/index.py` (60 s is plenty; an AI search takes about 6 s and the runner retries a rate limit), and bundle the data with `includeFiles` for `data/**` and `src/**` if the default bundling misses them *(measure)*.
-- [ ] Python 3.12 (`.python-version` or `requires-python` in `pyproject.toml`).
-- [ ] Environment variables, set in the Vercel dashboard for Production and Preview, never in the repository: `GROQ_API_KEY`, `REQUIRE_GROQ_API_KEY=true`, and leave `LOG_FREE_TEXT` unset. Use a **separate Groq key for Vercel** so it can be rotated without touching the local one.
-- [ ] Add `.vercelignore` for `tests/`, `data/raw/`, `data/eval/`, `docs/`, `.venv/` and `app/` to keep the bundle small.
-- [ ] Run `python scripts/check_release.py` before every push (the pre-commit hook does this once enabled with `git config core.hooksPath .githooks`).
-- [ ] Re-import the repository in Vercel, framework preset "Other", no build command, output directory `public`.
+- [x] `vercel.json`: set `maxDuration`
+- [x] Python 3.12 (`.python-version`).
+- [ ] **Yours to do:** environment variables, set in the Vercel dashboard
+- [x] Add `.vercelignore`
+- [x] Run `python scripts/check_release.py` before every push
+- [ ] **Yours to do:** re-import the repository in Vercel,
 - Done when: the preview URL loads, `/api/health` says `ok`, and one real search returns AI picks.
 
 ### V5. Protect the quota (half a day)
 
 The Groq allowance is **200,000 tokens a day for the whole organization**, about 30 uncached searches, and the same allowance serves your experiments and demos. A public site lets any visitor, or a script, spend it all, after which every search falls back to the rule-based ranking.
 
-- [ ] Keep Deployment Protection on until this step is done (D1).
-- [ ] Add a small per-visitor limit (for example 5 AI searches an hour per IP, over the limit the page still answers with the rule-based ranking, never an error). Vercel instances do not share memory, so a real limit needs shared storage: Upstash Redis or Vercel KV (D5).
-- [ ] Cap the request size: `free_text` is already limited in the model; also limit the JSON body.
-- [ ] Optional: a daily budget switch (`USE_AI=false` environment variable) so you can turn AI off without a redeploy of code.
+- [ ] **Yours to do:** keep Deployment Protection on until you have looked at the limit below on the live site (D1).
+- [x] Add a small per-visitor limit (`src/recommender/limits.py`: 5 AI searches an hour per visitor, `WEB_AI_PER_HOUR`; over it, the page answers by rating and says so). The in-memory counter is per instance. The shared Upstash counter is written and unit-tested against a fake store, **not yet run against a real Upstash database**. Original wording:
+- [x] Cap the request size: a body over 16,000 bytes gets a 413 before anything runs; the free text was already capped at 500 characters. Original wording:
+- [x] Optional: a budget switch, named `WEB_AI_ENABLED=false` (not `USE_AI`): the site then answers every search from the data. Original wording:
 
 ### V6. Verify and document (half a day)
 
 - [ ] Walk through `docs/demo.md` on the deployed URL (four scenarios; step 4 simulates an outage).
 - [ ] Measure and record: cold-start time, warm-request time, function size, tokens per search.
-- [ ] Update the README "Deploying" section and Architecture §10/§11 (deployment) to describe the Vercel route.
+- [x] README: the new "Web page and API (Vercel)" section and the Deploying notes are written; Architecture §10/§11 still describe only Streamlit. Original wording:
 - [ ] Add a rollback note: Vercel keeps previous deployments, so rolling back is "promote the previous deployment" in the dashboard.
 
 ## 5. Constraints specific to Vercel and how each is handled
