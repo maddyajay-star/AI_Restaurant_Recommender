@@ -1,5 +1,6 @@
 # Secrets (a Streamlit host keeps its secrets in its own store; this is the local equivalent)
 .env
+.env*.local
 .streamlit/secrets.toml
 
 # Data (raw CSV is ~574 MB; rebuild with scripts/build_dataset.py)

@@ -195,11 +195,17 @@ def prepare_environment(dotenv_path: Path | None = None) -> None:
 
     An empty GROQ_API_KEY is removed from the environment, so it counts as unset
     and the missing key is reported clearly instead of as a failed login (P0-01).
-    Values already set in the real environment win over .env.
+    Values already set in the real environment win over .env. Without an explicit
+    path, .env.development.local (written by `vercel env pull` and v0 from the
+    project's environment variables) is read too; .env wins over it.
     """
     from dotenv import load_dotenv
 
-    load_dotenv(dotenv_path or PROJECT_ROOT / ".env", override=False)
+    if dotenv_path is not None:
+        load_dotenv(dotenv_path, override=False)
+    else:
+        load_dotenv(PROJECT_ROOT / ".env", override=False)
+        load_dotenv(PROJECT_ROOT / ".env.development.local", override=False)
     if "GROQ_API_KEY" in os.environ and not os.environ["GROQ_API_KEY"].strip():
         del os.environ["GROQ_API_KEY"]
 
